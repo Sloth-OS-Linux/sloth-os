@@ -14,6 +14,9 @@ A Linux desktop for everyday use and gaming that an average user can use just li
 [Sloth-OS-Linux/sloth-os-linux.github.io](https://github.com/Sloth-OS-Linux/sloth-os-linux.github.io)). The
 installer ISO is hosted on [SourceForge](https://sourceforge.net/projects/sloth-os/files/).
 
+**Wiki: [github.com/Sloth-OS-Linux/sloth-os/wiki](https://github.com/Sloth-OS-Linux/sloth-os/wiki)**: installation, Sloth Center,
+updates, games, troubleshooting, and the extras (wallpapers, logos, color schemes) to download.
+
 **Current release: Sloth OS 2.1** (November 2026). Machines already running Sloth OS get it as a normal
 update. Download: [sloth-os-2.1-x86_64.iso](https://sourceforge.net/projects/sloth-os/files/2.1/sloth-os-2.1-x86_64.iso/download) (5.4 GB, also as a
 [torrent](https://sourceforge.net/projects/sloth-os/files/2.1/sloth-os-2.1-x86_64.iso.torrent/download)), SHA-256 `423b0c8c6b58e28db20fba3a0ce9b98ea358117db394bb55ec8b4617875c8671`. What changed:
