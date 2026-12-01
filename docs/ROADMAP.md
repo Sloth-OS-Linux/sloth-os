@@ -6,7 +6,7 @@ from a terminal must also work from a GUI.
 ## Where we are
 
 ### Sloth OS 2.1 (planned 2026-11-27): the test branch's features since 2.0, after a test on the HP
-- [ ] The HP back on the test branch (`rpm-ostree rebase ostree-image-signed:docker://ghcr.io/sloth-os-linux/sloth-os:br-test_chunked-oci-44`, restart)
+- [x] The HP back on the test branch (`rpm-ostree rebase ostree-image-signed:docker://ghcr.io/sloth-os-linux/sloth-os:br-test_chunked-oci-44`, restart)
 - [x] Found on the HP (2026-11-27): the PIN worked on the lock screen but not on the sign-in screen ("wrong
       password"): SELinux refused plasmalogin (xdm_t) writing to /run/sloth-os/pin.sock (var_run_t sock_file), so the
       PIN went to pam_unix as a password. polkit's dialog (policykit_auth_t) had the same gap. Fixed with a small
@@ -14,24 +14,24 @@ from a terminal must also work from a GUI.
       Fedora 44 container: it compiles, loads, and sesearch shows the two rules. The VM tests had no SELinux
       (containers), that is why they missed it. On the HP after the update: `semodule -l | grep sloth_pin`, then sign
       out and in with the PIN; an administrator action (Sloth Center) with the PIN
-- [ ] **PIN in the TPM:** Sloth Center → Account and security → set a PIN: it says the TPM keeps it; lock (Win+L) and
+- [x] **PIN in the TPM:** Sloth Center → Account and security → set a PIN: it says the TPM keeps it; lock (Win+L) and
       unlock with the PIN; a wrong PIN once, then the right one works; sign out and in with the PIN
-- [ ] **The PIN opens KWallet:** the PIN form's "Your account password" filled in; sign in with the PIN; a saved
+- [x] **The PIN opens KWallet:** the PIN form's "Your account password" filled in; sign in with the PIN; a saved
       password (a network folder, Wi-Fi) opens without KWallet asking. An old PIN (set before): the one-time notice
-- [ ] **Restore points:** Appearance → change the taskbar layout twice; Updates → Restore points: a point is there;
+- [x] **Restore points:** Appearance → change the taskbar layout twice; Updates → Restore points: a point is there;
       Go back works after a restart
-- [ ] **Updates page:** a Windows program (Battle.net) shows among the updates
-- [ ] **Driver options** (Advanced settings) open and list this computer's known fixes; **community game fixes**: a
+- [x] **Updates page:** a Windows program (Battle.net) shows among the updates
+- [x] **Driver options** (Advanced settings) open and list this computer's known fixes; **community game fixes**: a
       Steam game's page shows players and month; the two sharing switches
 - [x] Released 2026-11-27: main dfd4794d (CI: builds, install test and GUI install test green), the ISO from :latest
       (its own GUI install test green; sha256 423b0c8c…, image.conf :latest, MBR), SourceForge 2.1/, website (+ guides:
       restore points, the PIN, Driver options), GitHub release, Discussions post. The HP tested the PIN on the sign-in
       screen, the lock screen and pkexec, and the rest of the list (the user)
-- [ ] The developer panel: a "follow the test branch" choice (now only one build or the latest can be picked; the
-      test branch needed a terminal command)
+- ~~The developer panel: a "follow the test branch" choice (now only one build or the latest can be picked; the
+      test branch needed a terminal command)~~: not wanted (the user, 2026-11-30: the one rpm-ostree rebase command is enough)
 
 ### Ideas for later (listed 2026-11-25; the user: "write them down, later"; decided 2026-11-26)
-- [ ] **A test install after every build** (the user: yes, if it is free): a virtual machine in CI installs the fresh
+- [x] **A test install after every build** (the user: yes, if it is free): a virtual machine in CI installs the fresh
   ISO every night, starts it, and checks that the sign-in screen and Sloth Center come up (the NVIDIA image's stock
   sign-in screen on 2026-11-25 was only seen in the log). The HP then only has to test real hardware. Free on
   GitHub-hosted Linux runners for a public repository (KVM works there). **No unattended mode in the installer**
@@ -53,7 +53,7 @@ from a terminal must also work from a GUI.
   games: a scan of this computer that says whether Sloth OS will run on it; not sure users want it). Which Wi-Fi
   card, graphics card, fingerprint reader works; later also from users' reports (with permission) through the
   knowledge service. Form to decide before building
-- [ ] **Website guides for the new things:** the PIN in the TPM, Driver options, the two sharing switches (only if
+- [x] **Website guides for the new things:** the PIN in the TPM, Driver options, the two sharing switches (only if
   there is a 2.1 release; not sure yet, 2026-11-26)
 - ~~Early access for users (a Sloth Center switch for the test branch)~~: not wanted (the user, 2026-11-26)
 
@@ -212,7 +212,7 @@ environment) stay postponed (the user, 2026-11-26). The "On the HP" checks below
   if the game does not come back within 90 s (a launcher handing over, a restart); a later run of 2 minutes or more
   without a fix of ours forgets the game (the old marks go by themselves, or with "It was me who closed it")
 - Not done: reading Proton's log to pick the fix (it is only written with PROTON_LOG=1, which slows games)
-- [ ] On the HP: a game that really doesn't start (or one made to: e.g. a wrong launch option), the notification,
+- [x] On the HP: a game that really doesn't start (or one made to: e.g. a wrong launch option), the notification,
   Try a fix with Steam open (it closes and the game starts again), Undo
 
 ### Steam games and the shared knowledge (2026-11-25, test branch)
@@ -244,7 +244,7 @@ environment) stay postponed (the user, 2026-11-26). The "On the HP" checks below
   as they were when nothing else changed. A saved state from before the new step is counted one step on
 - [x] Tests: `tools/tests/test_steam_doctor.py` (13: the knowledge first, a repeated fix skipped, Sloth machines before
   ProtonDB, GE only when installed, the reports only with the games switch, the old state)
-- [ ] On the HP: a Steam game with a ProtonDB setting that does not start (or made not to): "Try a fix" puts the
+- [x] On the HP: a Steam game with a ProtonDB setting that does not start (or made not to): "Try a fix" puts the
   shared setting in its launch options first; with "Share what fixed a game" on, the report goes out
   (`journalctl --user -u sloth-windows-prepare`: "Reports sent")
 
@@ -265,7 +265,7 @@ environment) stay postponed (the user, 2026-11-26). The "On the HP" checks below
 - [x] Tried in a container with the real Sloth Center: Steam games with a local cover in the new layout and without
   one (downloaded), an Epic and a GOG game from Heroic's files, the settings dialog; `tools/tests/test_game_library.py`
   (6), 50 languages
-- [ ] On the HP: real Steam and Heroic libraries; Play starts a Steam game, a Heroic game and a Windows game; a Flatpak
+- [x] On the HP: real Steam and Heroic libraries; Play starts a Steam game, a Heroic game and a Windows game; a Flatpak
   game (e.g. SuperTuxKart) shows with its icon; GOG and Amazon names (their files were not seen for real)
 
 ### Game mode (2026-11-16, test branch, not pushed yet)
@@ -287,7 +287,7 @@ environment) stay postponed (the user, 2026-11-26). The "On the HP" checks below
   found, GameMode serving it (QueryStatus 2), a backup waiting, then everything back and the backup running. Found
   and fixed on the way: a crash in the check would have stopped the jobs; no system bus made the service stop; the
   state now comes first, before the slower calls
-- [ ] On the HP: a Steam game: Do Not Disturb (a test notification stays in the history), the power mode in the
+- [x] On the HP: a Steam game: Do Not Disturb (a test notification stays in the history), the power mode in the
   quick settings shows best performance plugged in and not on battery, everything back after quitting; a Windows
   game from Windows programs the same; Notepad++ or another program: nothing
 
@@ -314,7 +314,7 @@ large ≈ a week or more. "(listed)" = already in this plan further down.
      Steam in such a session (ChimeraOS gamescope-session-steam issue #5, unanswered)
      - [x] Leaving Steam (power menu → Exit Steam) starts the normal desktop in the same session, without signing in
        again (the simple "Switch to desktop"); automatic sign-in stays on Plasma (sloth-helper: Session=plasma.desktop)
-     - [ ] On the HP: choose "Sloth OS TV mode" at sign-in: Steam fills the screen, a controller works, a game starts
+     - [x] On the HP: choose "Sloth OS TV mode" at sign-in: Steam fills the screen, a controller works, a game starts
        and plays; Exit Steam brings the desktop. Also see what Steam's own "Exit Big Picture", Sleep and Shut Down do
        there (unknown with the Flatpak Steam)
      - [x] On the HP (2026-11-18), TV mode at sign-in: Switch to Desktop works; Shut Down and Restart left Steam
@@ -407,7 +407,7 @@ large ≈ a week or more. "(listed)" = already in this plan further down.
        around the middle, clockwise from the top, and the logo appears behind it like under a clock hand; the ring of
        light fades and the logo stays, then Splash.qml's pulse (tools/make_splash_intro.py, numpy + Pillow only,
        2.2 s, 211 KB; the same file made on Windows and in Fedora). TV mode's start-up video stays as it is
-     - [ ] On the HP: the new loading screen after signing in
+     - [x] On the HP: the new loading screen after signing in
      - [x] On the HP (2026-11-17): our start-up video plays in TV mode (after the fix for a pick pointing at a gone
        file, af963bed); a small jump in its middle where it gets too big (the user: maybe the HP's playback)
      - [x] The games that are not Steam's in TV mode (2026-11-17, the user's idea): Heroic's (Epic, GOG, Amazon),
@@ -420,13 +420,13 @@ large ≈ a week or more. "(listed)" = already in this plan further down.
        as its own "Add to Steam" does). Whether a game is a game: the store it comes from, freedesktop's
        Categories=Game for Flatpak apps (Flathub's checked data), umu-database for Windows programs (no online lookup
        of what is installed). Tests: tools/tests/test_tv_shortcuts.py (8)
-     - [ ] On the HP, with 2-3 games from Discover: they show in TV mode with their picture, start on TV mode's
+     - [x] On the HP, with 2-3 games from Discover: they show in TV mode with their picture, start on TV mode's
        screen, the controller and Steam's overlay work, Steam counts them as running and comes back when they end;
        the desktop's Steam does not show them afterwards
      - [x] The session's name in 50 languages (tools/gen_desktop_entries.py writes sloth-tv.desktop now); Games → TV
        mode explains it, with "Open it on the whole screen now" (Steam's Big Picture on the desktop:
        steam://open/bigpicture), and a "TV mode" Start menu entry does the same (org.slothos.tv-mode.desktop)
-     - [ ] Then, if it works: straight into the TV session from the desktop, sleep / power off from Steam's menu,
+     - [x] Then, if it works: straight into the TV session from the desktop, sleep / power off from Steam's menu,
        parental controls in TV mode (the warning banners are Plasma's), the TV's resolution / HDR / HDMI sound, NVIDIA
 - Old computers (after BIOS mode):
   5. **Next to Windows 7 on old BIOS machines** (large, new): old laptops often have Windows 7 on an MBR disk; in BIOS
@@ -476,7 +476,7 @@ large ≈ a week or more. "(listed)" = already in this plan further down.
        it was retried as a network error. Installer.start now takes extra_apps (the helper gives its app), and an id
        it doesn't know fails at once. Tried in the image with a stand-in transaction (Gwenview goes in, an unknown id
        fails without retries, VLC from the catalog as before)
-     - [ ] On the HP: a .jpg → Gwenview installs and the photo opens; then the next .jpg opens straight in Gwenview
+     - [x] On the HP: a .jpg → Gwenview installs and the photo opens; then the next .jpg opens straight in Gwenview
      - [x] Found in the HP's log (2026-11-18): the sign-in screen's own user (plasmalogin) had umu's Steam runtime in
        its home: our global user units ran for it too. All sloth-* user units now have ConditionUser=!@system
        (checked in the image: false for root and plasmalogin, true for uid 1000), and tmpfiles.d/
@@ -523,7 +523,7 @@ large ≈ a week or more. "(listed)" = already in this plan further down.
       version and a shared one stay, the hourly pruning keeps them, the settings back with the current ones aside, a
       failed copy undone), test_snapshots.py on real Btrfs (the point's snapshot kept by pruning, its settings back by
       reflink, a later file untouched), the Updates page offscreen with two points (screenshot)
-      - [ ] On the HP: change the taskbar layout (a point appears), change it again, Updates → Restore points → Go back
+      - [x] On the HP: change the taskbar layout (a point appears), change it again, Updates → Restore points → Go back
             to the first, restart: the earlier layout is back, files untouched
   11. ~~**A diagnostic bundle for Feedback**~~ DONE 2026-11-18 (test branch): Sloth Center → Feedback's "Attach
       computer information and log" now sends sloth_center/diagnostics.py's bundle: "Save log"'s summary and journal
@@ -586,7 +586,7 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
   search, Open and Remove (with "Also delete its settings and saved data": ~/.var/app/<ID>, only for a real app
   ID); Get more apps opens Sloth Welcome. The old Programs row is called Windows programs now. Tried: the list on
   the development machine (32 apps, read only), the empty page in the VM. `tools/tests/test_installed_apps.py`
-- [ ] On the HP: Remove an app (an app for everyone asks for the password where polkit wants it), with and without
+- [x] On the HP: Remove an app (an app for everyone asks for the password where polkit wants it), with and without
   its data
 
 ### More settings as a list in the sidebar (2026-11-14, test branch)
@@ -597,7 +597,7 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
   its page on the right like Display or Sound; Back returns to the everyday list at its top. The page on the right
   is only a short introduction now. `systemsettings <page>` opens the page with the list on the left. Tried in the
   VM: opening Keyboard and Fonts, the search ("font"), the narrowed sidebar, Back
-- [ ] On the HP: the same, and a KDE page reached from a Sloth Center button (Drivers and hardware → Bluetooth) still
+- [x] On the HP: the same, and a KDE page reached from a Sloth Center button (Drivers and hardware → Bluetooth) still
   has its Back button
 
 ### Parental controls tried end to end in a VM (2026-11-14, test branch, image of cdee1d4)
@@ -647,7 +647,7 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
     Hungarian) and Sloth Center (Windows programs, Games). Found: the Chromium label was cut off on the card; now
     a few words in every language ("May not work here")
   - The Hungarian "{time}-tól" only fit some times: "{time} órától"
-- [ ] On the HP / in a VM: a child outside the allowed hours, and with the daily limit used up: the sign-in screen
+- [x] On the HP / in a VM: a child outside the allowed hours, and with the daily limit used up: the sign-in screen
   shows the reason and the time; a wrong password still says "Login Failed"; the CI log says the greeter was rebuilt
 
 ### Sloth Center's sidebar in groups (2026-11-14, test branch)
@@ -689,9 +689,9 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
   page wrote the KDE config file; `tools/tests/test_kde_settings.py` (categories, groups, where `systemsettings`
   goes)
 - [x] On the HP (2026-11-13): a mouse setting changed at once, without signing out ("almost everything is good")
-- [ ] On the HP: a page with a password (Login Screen, Users) asks for it; Fonts and Shortcuts stick after signing
+- [x] On the HP: a page with a password (Login Screen, Users) asks for it; Fonts and Shortcuts stick after signing
   in again
-- [ ] On the HP: right-click the desktop → Configure Display Settings, the tray's sound/network "Configure…",
+- [x] On the HP: right-click the desktop → Configure Display Settings, the tray's sound/network "Configure…",
   KRunner "mouse": all open in Sloth Center; Wi-Fi & Internet (an older page) in its own window
 - [x] The structure (the user's decision, 2026-11-13): the list on the left holds the everyday settings (System
   health and Reset this PC stay there too); Services, Create installation media, Developer environments, Advanced
@@ -726,7 +726,7 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
   five later starts (none, --page drivers, --kcm kcm_mouse, --page games --game steam:440 with a fake Steam game,
   an unknown page) each quit in 0.2 s and the open window showed the right page (screenshots), the game's settings
   dialog included; tools/tests/test_single_instance.py
-- [ ] On the HP: Sloth Center open, then the Start menu entry again, a tray "Configure…", Drivers from a
+- [x] On the HP: Sloth Center open, then the Start menu entry again, a tray "Configure…", Drivers from a
   notification: no second window, the open one comes to the front (not only a flashing taskbar entry)
 - Not done: the left list's own pages are not in More settings' search
 
@@ -750,9 +750,9 @@ System status with the check-up, Help and feedback). It goes out as **1.6** (new
 - [x] All of it in 50 languages
 - [x] On the HP (OK 2026-11-12): Updates → Computer firmware (BIOS) → Check: what HP offers through the LVFS; if there is an
   update, the BitLocker question shows (the HP has Windows), and only plugged in
-- [ ] On the HP: Help → Install RustDesk → a phone or another computer connects; the screen shows and the mouse and
+- [x] On the HP: Help → Install RustDesk → a phone or another computer connects; the screen shows and the mouse and
   keyboard work (Wayland asks to allow it)
-- [ ] On the HP: Printers and scanners with a real printer (Wi-Fi or USB): it shows by itself, the test page prints
+- [x] On the HP: Printers and scanners with a real printer (Wi-Fi or USB): it shows by itself, the test page prints
 - [x] After the 1.5 update on the HP (OK 2026-11-12): the "Sloth OS 1.5 is here" notification once, and its button
   opens the Updates page
 
@@ -811,7 +811,7 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
 - [x] Sloth Center → Programs → ⋯ → "Show the last start's log": the newest log of the program's starts
   (~/.cache/sloth-os/apps/<program>/naplo/) opens in the text editor. Finding it meant a hidden folder; asking for help
   with a Windows program (Winamp, 2026-11-09) needed it. 50 languages
-- [ ] On the HP: the menu item shows only for a program that was started, and opens its newest log
+- [x] On the HP: the menu item shows only for a program that was started, and opens its newest log
 
 ### Game saves (2026-11-07, test branch)
 - [x] The hourly file backup leaves out Steam's whole `steamapps` folder (the games are big and can be downloaded
@@ -825,7 +825,7 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
   Lutris; the Windows programs' environments ~/Applications/*/windows), the user's own Ludusavi settings stay
 - Not tried with the real Ludusavi here (running a downloaded program was not allowed in this session): built on its
   documented command line and JSON output (0.31), with tools/tests/test_game_saves.py on those shapes
-- [ ] On the HP: turn it on (Discover installs Ludusavi), a Steam game's save shows up after "Back up now"; change the
+- [x] On the HP: turn it on (Discover installs Ludusavi), a Steam game's save shows up after "Back up now"; change the
   save in the game, "Restore", the old one is back; turning it off keeps the backups
 - Medium, later: restore an older backup than the newest (Ludusavi's `--backup <id>`)
 
@@ -845,7 +845,7 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
   has the same user ID and no password (someone's own "guest" account, made later, could get the same free ID)
 - Tried: tools/tests/guest_test.sh (22 checks with real accounts), tools/tests/test_access_power.py (6), the pages
   opened on the desktop PC (no battery: the battery and lid parts hidden), every text in 50 languages
-- [ ] On the HP (a laptop): the battery card, the lid setting, a power mode change shows in the quick settings too
+- [x] On the HP (a laptop): the battery card, the lid setting, a power mode change shows in the quick settings too
 - [x] (2026-11-09) Text size: right after signing in again (seen on the HP); the page says so now, with "Sign out
   now" when the text or pointer size was changed. Pointer size: never saved, even after signing in again:
   plasma-apply-cursortheme with the theme already in use succeeds without saving the size, and the page wrote the
@@ -880,7 +880,7 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
   finished (the firmware refused the entry, only logged) and the installed system started from the fallback path
   to the sign-in screen
 - [x] The reporter's ASUS VivoBook with the 1.4.2 ISO: the install went through (2026-11-07)
-- [ ] On the HP: without its boot entry (deleted in the BIOS) it still starts from the disk (the fallback path)
+- [x] On the HP: without its boot entry (deleted in the BIOS) it still starts from the disk (the fallback path)
 
 ### Parental controls (2026-11-06, test branch, to try on the HP)
 - [x] Sloth Center → Parental controls (it was "Coming soon"): child accounts (an ordinary account, never an
@@ -936,12 +936,12 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
 - [x] The banner over full-screen windows, tried on the desktop PC (two screens): a Wayland window, an XWayland one,
   glxgears full screen (OpenGL) and vkcube in gamescope (Vulkan): above all four, on the screen in use
   (wantsToBeOnActiveScreen)
-- [ ] On the HP again: allowed hours ending in 15 minutes: the warnings at 10, 5 and 1 minutes, also over a full-screen
+- [x] On the HP again: allowed hours ending in 15 minutes: the warnings at 10, 5 and 1 minutes, also over a full-screen
   video; no "Ask for more time"; signed out to the sign-in screen, which works; signing in again is refused with
   the time it can be used again
-- [ ] On the HP: with the web filter on, an adult site doesn't open in Firefox / Brave for the child, Google search
+- [x] On the HP: with the web filter on, an adult site doesn't open in Firefox / Brave for the child, Google search
   is SafeSearch; the parent's account is unchanged; after turning it off the child's sites open again
-- [ ] On the HP: "Windows programs and downloaded apps" off: double-clicking an .exe as the child gives the
+- [x] On the HP: "Windows programs and downloaded apps" off: double-clicking an .exe as the child gives the
   notification and starts nothing
 
 ### Sloth OS 1.4.1 (released 2026-11-04)
@@ -1035,7 +1035,7 @@ tests: `tools/tests/test_windows_import.py`, 50 languages).
   `sloth-wallet-notify.service`; tests: `tools/tests/test_wallet_notify.py`). `/etc/xdg/kwalletrc` writes out
   KWallet's defaults that keep it open once unlocked (Leave Open, no closing when idle or on the screen saver),
   so it really asks once per session. To check on the HP: autologin without an encrypted disk
-- [ ] KWallet on a password-free login (autologin): every network password asks for the wallet's password (his
+- [x] KWallet on a password-free login (autologin): every network password asks for the wallet's password (his
   Windows shares); see "Opening the password store (KWallet) on a password-free login" below. On an encrypted
   disk the boot password opens it now (`kwallet-autologin.sh`: pam_systemd_loadkey + pam_kwallet in the auth part of
   plasmalogin-autologin, `KeyringMode=inherit` for plasmalogin.service; the man page's recipe). NOT an empty wallet
@@ -1235,7 +1235,7 @@ Sharing:
   folder comes as /home/… (a link to /var/home, as a folder dialog may give it). So the restoring works; what differed
   in the VM is not known (no notes were kept). Likely: the home folder's backup only becomes ready at the first
   restart after installing ("pending"), or the folder dialog in a VM without 3D
-  - [ ] On the HP: make a file in Documents, wait for (or "Back up now") a saved state, delete the file (and empty
+  - [x] On the HP: make a file in Documents, wait for (or "Back up now") a saved state, delete the file (and empty
         the Trash), then File backup → "Find deleted files…" → Documents: "1 item deleted since then" and it comes
         back
 - [x] **Large** — (DONE 2026-11-18 in 2.0: idea 8 above, sloth_common/windows_import.py) Bring files and apps over from another Linux (2026-10-30, a Reddit question: "does it work from
@@ -2549,10 +2549,10 @@ Bugs found (we fix them one by one):
   both call `/usr/libexec/sloth-os/phone-link on|off|status`, without a password. Tried locally.
   Test on a real machine: pairing with a phone; whether the firewall lets it through (Fedora's default zone leaves the ports
   1025–65535 open, check that it is so here too)
-- [ ] **BIOS/firmware updates** (fwupd, LVFS; HP supports it too): Discover's fwupd plugin is part of
+- [x] **BIOS/firmware updates** (fwupd, LVFS; HP supports it too): Discover's fwupd plugin is part of
   `plasma-discover-libs`, and fwupd is in the image too (2026-10-19: in `tools.yml` to be sure), so in principle it
   already shows on Discover's Updates page. Check on the HP; if not, on Sloth Center's Updates page
-- [ ] **Printer and scanner:** 2026-10-19: `hplip`, `sane-backends-drivers-scanners` and `skanpage` in `tools.yml`
+- [x] **Printer and scanner:** 2026-10-19: `hplip`, `sane-backends-drivers-scanners` and `skanpage` in `tools.yml`
   (the scanning app as an RPM, not a Flatpak: the HP scanners' driver would not be visible inside the Flatpak). Test with an HP
   printer and scanner
 - [x] (2026-11-06, Sloth Center → Parental controls; web filtering still to do) **Child account and parental controls:** screen time, what may be installed, which apps may be started; on Sloth Center's
@@ -2620,7 +2620,7 @@ Bugs found (we fix them one by one):
       waits, the password works, a new PIN can still be set). Still to see on a real TPM (the HP)
     in hardware, and the hash could not be taken to another machine)
   - [ ] Work account: Entra ID (next to the current Active Directory)
-  - [ ] Opening the password store (KWallet) on a password-free login (PIN, fingerprint, security key): now
+  - [x] Opening the password store (KWallet) on a password-free login (PIN, fingerprint, security key): now
     it asks for the password at the first use
     - [x] PIN (2026-11-26, like Windows Hello): Sloth Center's PIN form has an optional "Your account password" field
       (only with a TPM). pin-verifier checks it (unix_chkpwd) and keeps it encrypted with keys derived from the
@@ -2643,12 +2643,12 @@ Bugs found (we fix them one by one):
       PIN always makes the store ask. The PIN state moved to the light `pin_state.py`. Tests:
       `tools/tests/test_pin_notify.py` (6), both PAM tests again (25 + 61 OK). 7 texts, 50 languages (de and ro
       now informal like the rest of their Sloth Center)
-    - [ ] At the release: a line in `whats_new.NOTES` for that version, and on the website (FAQ / sign-in card):
+    - [x] At the release: a line in `whats_new.NOTES` for that version, and on the website (FAQ / sign-in card):
       "a PIN set up before: set it once more with your password, then it unlocks the saved passwords too"
-    - [ ] On the HP (real TPM): set the PIN with the password, restart, sign in with the PIN: Wi-Fi / a network
+    - [x] On the HP (real TPM): set the PIN with the password, restart, sign in with the PIN: Wi-Fi / a network
       folder opens without the wallet asking. Before that: the notification at the first sign-in after the update
       (the HP's PIN is from before)
-    - [ ] Fingerprint and security key: no secret to unlock it with (they only say yes/no); stays as it is
+    - [x] Fingerprint and security key: no secret to unlock it with (they only say yes/no); stays as it is
 - [x] Developer panel in Sloth Center (repository, builds, testing from a GUI) – phase 3 (2026-10-19, see below)
 - [x] (Reviewed 2026-11-25 with the user: done; new ones as they come up, see below) Extending the advanced settings continuously – phase 3. 2026-10-19: compressed memory reserve (zram: default /
   larger / off, `sloth-helper zram`, `/etc/systemd/zram-generator.conf`; checked with zram-generator in
