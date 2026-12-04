@@ -227,5 +227,18 @@
   "sharing.text_all": "Kui Windowsi programm või Steami mäng kohe ei käivitu, otsib Sloth OS ise töötava seade. Kui lubad, jagame toiminud seadet anonüümselt, et see käivituks esimesel katsel ka teistes Sloth OS-iga arvutites.",
   "sharing.what_all": "Saadetakse ainult seade (näiteks „vanem graafikarežiim“) ja sinu graafikakaardi tootja koos sellega, millise programmi või mänguga oli tegu, nagu allpool kirjeldatud. Midagi muud sinu arvutist ei lahku: mitte sinu nimi, failid ega kontod ega see, millal või kui palju sa seda kasutad.",
   "sharing.programs": "Windowsi programmid ja mängud, mis pole Steamist (Battle.net, EA app, allalaaditud paigaldaja…): saadetakse ainult programmi sõrmejälg, millest selle nime ei saa taastada",
-  "sharing.games": "Steami mängud: saadetakse mängu avalik Steami number, nii et seade saab siduda mänguga, aga mitte kunagi sinuga"
+  "sharing.games": "Steami mängud: saadetakse mängu avalik Steami number, nii et seade saab siduda mänguga, aga mitte kunagi sinuga",
+  "category.everyday.name": "Igapäevased programmid",
+  "category.everyday.hint": "Sloth OS sisaldab ainult seda, mida süsteem töötamiseks vajab, seega igapäevased programmid nagu kalkulaator, pildivaatur või Paint jäeti välja. Kui sul neid vaja on, pane need sellest loendist tagasi.",
+  "app.org.kde.kcalc": "Kalkulaator",
+  "app.org.kde.gwenview": "Vaata oma fotosid ja pilte",
+  "app.org.kde.okular": "Avab PDF-faile; saad ka vorme täita ja allkirjastada",
+  "app.org.kde.kolourpaint": "Lihtne joonistamine, nagu Paint",
+  "app.org.kde.kclock": "Äratus, taimer ja stopper",
+  "app.org.kde.kweather": "Ilmaprognoos",
+  "app.org.kde.kamoso": "Fotod ja videod veebikaameraga",
+  "app.org.kde.krecorder": "Heli salvestamine mikrofoniga",
+  "app.com.github.johnfactotum.Foliate": "E-raamatute lugemine",
+  "app.org.kde.kpat": "Pasjanss ja teised kaardimängud",
+  "app.org.kde.kmines": "Miinijahtija"
 }

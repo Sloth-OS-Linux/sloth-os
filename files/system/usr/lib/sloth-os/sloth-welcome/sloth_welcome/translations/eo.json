@@ -227,5 +227,18 @@
   "sharing.text_all": "Kiam Windows-programo aŭ Steam-ludo ne ekfunkcias tuj, Sloth OS mem serĉas funkciantan agordon. Se vi permesas, ni anonime kunhavigas la agordon, kiu funkciis, por ke ĝi ekfunkciu je la unua provo ankaŭ en aliaj Sloth OS-komputiloj.",
   "sharing.what_all": "Nur la agordo (ekzemple «pli malnova grafika reĝimo») kaj la fabrikanto de via grafika karto estas senditaj, kune kun tio, pri kiu programo aŭ ludo temis, kiel priskribite sube. Nenio alia forlasas vian komputilon: nek via nomo, nek viaj dosieroj, nek viaj kontoj, nek kiam aŭ kiom vi uzas ĝin.",
   "sharing.programs": "Windows-programoj kaj ludoj ne el Steam (Battle.net, EA app, elŝutita instalilo…): nur fingrospuro de la programo estas sendita, el kiu ĝia nomo ne retroveblas",
-  "sharing.games": "Steam-ludoj: la publika Steam-numero de la ludo estas sendita, do la agordo ligeblas al la ludo, sed neniam al vi"
+  "sharing.games": "Steam-ludoj: la publika Steam-numero de la ludo estas sendita, do la agordo ligeblas al la ludo, sed neniam al vi",
+  "category.everyday.name": "Ĉiutagaj iloj",
+  "category.everyday.hint": "Sloth OS enhavas nur tion, kion la sistemo bezonas por funkcii, do ĉiutagaj programoj kiel kalkulilo, bildomontrilo aŭ Paint estis ellasitaj. Se vi bezonas ilin, remetu ilin el ĉi tiu listo.",
+  "app.org.kde.kcalc": "Kalkulilo",
+  "app.org.kde.gwenview": "Rigardu viajn fotojn kaj bildojn",
+  "app.org.kde.okular": "Malfermas PDF-dosierojn; vi ankaŭ povas plenigi formularojn kaj subskribi ilin",
+  "app.org.kde.kolourpaint": "Simpla desegnado, kiel Paint",
+  "app.org.kde.kclock": "Vekhorloĝo, tempumilo kaj kronometro",
+  "app.org.kde.kweather": "Veterprognozo",
+  "app.org.kde.kamoso": "Fotoj kaj filmetoj per la retkamerao",
+  "app.org.kde.krecorder": "Registru sonon per la mikrofono",
+  "app.com.github.johnfactotum.Foliate": "Legu e-librojn",
+  "app.org.kde.kpat": "Pacienco kaj aliaj kartludoj",
+  "app.org.kde.kmines": "Minserĉilo"
 }

@@ -34,6 +34,25 @@ CATEGORIES = [
         ],
     },
     {
+        # The everyday little programs Windows comes with (calculator, photos, Paint, …). Sloth OS comes with only what
+        # the system needs, so these are not there until picked here (the page says so). KDE's own, so they look like
+        # the rest of the desktop. Brand names stay as they are (KClock, not "Clock"), like the other apps' names
+        "id": "everyday", "icon": "applications-accessories", "fallback_icon": "applications-utilities",
+        "apps": [
+            {"id": "org.kde.kcalc", "name": "KCalc"},
+            {"id": "org.kde.gwenview", "name": "Gwenview"},
+            {"id": "org.kde.okular", "name": "Okular"},
+            {"id": "org.kde.kolourpaint", "name": "KolourPaint"},
+            {"id": "org.kde.kclock", "name": "KClock"},
+            {"id": "org.kde.kweather", "name": "KWeather"},
+            {"id": "org.kde.kamoso", "name": "Kamoso"},
+            {"id": "org.kde.krecorder", "name": "KRecorder"},
+            {"id": "com.github.johnfactotum.Foliate", "name": "Foliate"},
+            {"id": "org.kde.kpat", "name": "KPatience"},
+            {"id": "org.kde.kmines", "name": "KMines"},
+        ],
+    },
+    {
         "id": "office", "icon": "applications-office",
         "apps": [
             {"id": "org.libreoffice.LibreOffice", "name": "LibreOffice"},

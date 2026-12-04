@@ -227,5 +227,18 @@
   "sharing.text_all": "Als een Windows-programma of een Steam-game niet meteen start, zoekt Sloth OS zelf een instelling die werkt. Als je het toestaat, delen we de instelling die werkte anoniem, zodat het ook op andere Sloth OS-computers in één keer start.",
   "sharing.what_all": "Alleen de instelling (bijvoorbeeld \"oudere grafische modus\") en de fabrikant van je grafische kaart worden verstuurd, samen met welk programma of welke game het was, zoals hieronder beschreven. Niets anders verlaat je computer: niet je naam, niet je bestanden, niet je accounts en niet wanneer of hoeveel je hem gebruikt.",
   "sharing.programs": "Windows-programma's en games die niet van Steam zijn (Battle.net, EA app, een installatieprogramma dat je hebt gedownload…): alleen een vingerafdruk van het programma wordt verstuurd, de naam is daar niet uit te halen",
-  "sharing.games": "Steam-games: het openbare Steam-nummer van de game wordt verstuurd, dus de instelling kan aan de game worden gekoppeld, maar nooit aan jou"
+  "sharing.games": "Steam-games: het openbare Steam-nummer van de game wordt verstuurd, dus de instelling kan aan de game worden gekoppeld, maar nooit aan jou",
+  "category.everyday.name": "Dagelijkse hulpmiddelen",
+  "category.everyday.hint": "Sloth OS bevat alleen wat het systeem nodig heeft om te werken, dus alledaagse programma's zoals een rekenmachine, een fotoviewer of Paint zijn weggelaten. Heb je ze nodig, zet ze dan terug vanuit deze lijst.",
+  "app.org.kde.kcalc": "Rekenmachine",
+  "app.org.kde.gwenview": "Je foto's en afbeeldingen bekijken",
+  "app.org.kde.okular": "Opent pdf-bestanden; je kunt er ook formulieren mee invullen en ondertekenen",
+  "app.org.kde.kolourpaint": "Eenvoudig tekenen, zoals Paint",
+  "app.org.kde.kclock": "Wekker, timer en stopwatch",
+  "app.org.kde.kweather": "Weersverwachting",
+  "app.org.kde.kamoso": "Foto's en video's met je webcam",
+  "app.org.kde.krecorder": "Geluid opnemen met je microfoon",
+  "app.com.github.johnfactotum.Foliate": "E-books lezen",
+  "app.org.kde.kpat": "Patience en andere kaartspellen",
+  "app.org.kde.kmines": "Mijnenveger"
 }

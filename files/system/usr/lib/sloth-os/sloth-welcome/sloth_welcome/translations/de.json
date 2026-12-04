@@ -227,5 +227,18 @@
   "sharing.text_all": "Wenn ein Windows-Programm oder ein Steam-Spiel nicht gleich startet, sucht Sloth OS selbst nach einer Einstellung, die funktioniert. Wenn du es erlaubst, teilen wir die funktionierende Einstellung anonym, damit es auch auf anderen Sloth-OS-Computern beim ersten Versuch startet.",
   "sharing.what_all": "Gesendet werden nur die Einstellung (zum Beispiel „älterer Grafikmodus“) und der Hersteller deiner Grafikkarte, zusammen mit dem Programm oder Spiel, wie unten beschrieben. Sonst verlässt nichts deinen Computer: nicht dein Name, nicht deine Dateien, nicht deine Konten und nicht, wann oder wie viel du etwas nutzt.",
   "sharing.programs": "Windows-Programme und Spiele, die nicht von Steam sind (Battle.net, EA app, ein heruntergeladenes Installationsprogramm…): nur ein Fingerabdruck des Programms wird gesendet, aus dem sich sein Name nicht ermitteln lässt",
-  "sharing.games": "Steam-Spiele: die öffentliche Steam-Nummer des Spiels wird gesendet, so lässt sich die Einstellung dem Spiel zuordnen, aber nie dir"
+  "sharing.games": "Steam-Spiele: die öffentliche Steam-Nummer des Spiels wird gesendet, so lässt sich die Einstellung dem Spiel zuordnen, aber nie dir",
+  "category.everyday.name": "Alltagsprogramme",
+  "category.everyday.hint": "Sloth OS bringt nur mit, was das System zum Laufen braucht. Alltagsprogramme wie Taschenrechner, Bildbetrachter oder Paint sind deshalb nicht dabei. Wenn du sie brauchst, hol sie dir aus dieser Liste zurück.",
+  "app.org.kde.kcalc": "Taschenrechner",
+  "app.org.kde.gwenview": "Fotos und Bilder ansehen",
+  "app.org.kde.okular": "Öffnet PDF-Dateien; Formulare ausfüllen und unterschreiben geht auch",
+  "app.org.kde.kolourpaint": "Einfaches Zeichnen, wie Paint",
+  "app.org.kde.kclock": "Wecker, Timer und Stoppuhr",
+  "app.org.kde.kweather": "Wettervorhersage",
+  "app.org.kde.kamoso": "Fotos und Videos mit der Webcam",
+  "app.org.kde.krecorder": "Ton mit dem Mikrofon aufnehmen",
+  "app.com.github.johnfactotum.Foliate": "E-Books lesen",
+  "app.org.kde.kpat": "Solitär und andere Kartenspiele",
+  "app.org.kde.kmines": "Minesweeper"
 }

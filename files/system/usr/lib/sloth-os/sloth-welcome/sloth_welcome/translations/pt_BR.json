@@ -227,5 +227,18 @@
   "sharing.text_all": "Quando um programa do Windows ou um jogo da Steam não abre logo, o Sloth OS procura sozinho uma configuração que funcione. Se você permitir, compartilhamos de forma anônima a configuração que funcionou, para que abra de primeira também em outros computadores com Sloth OS.",
   "sharing.what_all": "Só são enviados a configuração (por exemplo, \"modo gráfico antigo\") e o fabricante da sua placa de vídeo, junto com qual programa ou jogo era, como descrito abaixo. Nada mais sai do seu computador: nem seu nome, nem seus arquivos, nem suas contas, nem quando ou quanto você o usa.",
   "sharing.programs": "Programas do Windows e jogos que não são da Steam (Battle.net, EA app, um instalador que você baixou…): só é enviada uma impressão digital do programa, da qual não dá para descobrir o nome",
-  "sharing.games": "Jogos da Steam: é enviado o número público do jogo na Steam, então a configuração pode ser associada ao jogo, mas nunca a você"
+  "sharing.games": "Jogos da Steam: é enviado o número público do jogo na Steam, então a configuração pode ser associada ao jogo, mas nunca a você",
+  "category.everyday.name": "Ferramentas do dia a dia",
+  "category.everyday.hint": "O Sloth OS vem só com o que o sistema precisa para funcionar, então os programas do dia a dia, como calculadora, visualizador de fotos ou Paint, ficaram de fora. Se você precisar deles, coloque-os de volta a partir desta lista.",
+  "app.org.kde.kcalc": "Calculadora",
+  "app.org.kde.gwenview": "Veja suas fotos e imagens",
+  "app.org.kde.okular": "Abre arquivos PDF; também dá para preencher formulários e assiná-los",
+  "app.org.kde.kolourpaint": "Desenho simples, como o Paint",
+  "app.org.kde.kclock": "Alarme, timer e cronômetro",
+  "app.org.kde.kweather": "Previsão do tempo",
+  "app.org.kde.kamoso": "Fotos e vídeos com a webcam",
+  "app.org.kde.krecorder": "Grave som com o microfone",
+  "app.com.github.johnfactotum.Foliate": "Leia e-books",
+  "app.org.kde.kpat": "Paciência e outros jogos de cartas",
+  "app.org.kde.kmines": "Campo minado"
 }

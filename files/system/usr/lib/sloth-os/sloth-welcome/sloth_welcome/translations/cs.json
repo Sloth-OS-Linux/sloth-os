@@ -227,5 +227,18 @@
   "sharing.text_all": "Když se program pro Windows nebo hra ze Steamu hned nespustí, Sloth OS sám hledá nastavení, které funguje. Pokud to dovolíš, anonymně sdílíme nastavení, které zabralo, aby se napoprvé spustil i na jiných počítačích se Sloth OS.",
   "sharing.what_all": "Odesílá se jen nastavení (například „starší grafický režim“) a výrobce tvé grafické karty, spolu s tím, o jaký program nebo hru šlo, jak je popsáno níže. Nic jiného tvůj počítač neopustí: ani tvé jméno, ani tvé soubory, ani tvé účty, ani kdy a kolik ho používáš.",
   "sharing.programs": "Programy pro Windows a hry mimo Steam (Battle.net, EA app, stažený instalátor…): odesílá se jen otisk programu, ze kterého nejde zjistit jeho název",
-  "sharing.games": "Hry ze Steamu: odesílá se veřejné číslo hry ve Steamu, takže nastavení jde přiřadit ke hře, ale nikdy k tobě"
+  "sharing.games": "Hry ze Steamu: odesílá se veřejné číslo hry ve Steamu, takže nastavení jde přiřadit ke hře, ale nikdy k tobě",
+  "category.everyday.name": "Programy pro každý den",
+  "category.everyday.hint": "Sloth OS obsahuje jen to, co systém potřebuje ke svému chodu, takže běžné programy jako kalkulačka, prohlížeč fotek nebo Malování byly vynechány. Pokud je potřebujete, vraťte je z tohoto seznamu.",
+  "app.org.kde.kcalc": "Kalkulačka",
+  "app.org.kde.gwenview": "Prohlížení fotek a obrázků",
+  "app.org.kde.okular": "Otevírá soubory PDF; umí i vyplnit formuláře a podepsat je",
+  "app.org.kde.kolourpaint": "Jednoduché kreslení, jako Malování",
+  "app.org.kde.kclock": "Budík, časovač a stopky",
+  "app.org.kde.kweather": "Předpověď počasí",
+  "app.org.kde.kamoso": "Fotky a videa z webkamery",
+  "app.org.kde.krecorder": "Nahrávání zvuku z mikrofonu",
+  "app.com.github.johnfactotum.Foliate": "Čtení e-knih",
+  "app.org.kde.kpat": "Solitaire a další karetní hry",
+  "app.org.kde.kmines": "Hledání min"
 }

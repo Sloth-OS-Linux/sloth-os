@@ -227,5 +227,18 @@
   "sharing.text_all": "Cuant che un program di Windows o un zûc di Steam nol partìs subit, Sloth OS al cîr di bessôl une impostazion che e funzione. Se tu lu permetis, o condividìn in mût anonim la impostazion che e à funzionât, par che al partissi al prin colp ancje su altris computers cun Sloth OS.",
   "sharing.what_all": "A vegnin mandâts dome la impostazion (par esempli «modalitât grafiche plui vecje») e il produtôr de tô schede grafiche, adun cun di cuâl program o zûc che si trate, come che al è scrit chi sot. Nuie altri nol jes dal to computer: no il to non, no i tiei files, no i tiei account e no cuant o trop che tu lu dopris.",
   "sharing.programs": "Programs di Windows e zûcs no di Steam (Battle.net, EA app, un program di instalazion discjamât…): e ven mandade dome une impronte dal program, che di jê nol è pussibil tirâ fûr il so non",
-  "sharing.games": "Zûcs di Steam: al ven mandât il numar public dal zûc su Steam, duncje la impostazion si pues leâ al zûc, ma mai a ti"
+  "sharing.games": "Zûcs di Steam: al ven mandât il numar public dal zûc su Steam, duncje la impostazion si pues leâ al zûc, ma mai a ti",
+  "category.everyday.name": "Struments di ogni dì",
+  "category.everyday.hint": "Sloth OS al à dome ce che i covente al sisteme par funzionâ, duncje i programs di ogni dì, come une calcoladore, un visualizadôr di fotos o Paint, a son stâts lassâts fûr. Se ti coventin, torne meti ju di cheste liste.",
+  "app.org.kde.kcalc": "Calcoladore",
+  "app.org.kde.gwenview": "Cjale lis tôs fotos e imagjins",
+  "app.org.kde.okular": "Al vierç i files PDF; tu puedis ancje compilâ modui e firmâju",
+  "app.org.kde.kolourpaint": "Dissen sempliç, come Paint",
+  "app.org.kde.kclock": "Svee, temporizadôr e cronometri",
+  "app.org.kde.kweather": "Previsions dal timp",
+  "app.org.kde.kamoso": "Fotos e videos cu la webcam",
+  "app.org.kde.krecorder": "Regjistre il sun cul microfon",
+  "app.com.github.johnfactotum.Foliate": "Lei libris eletronics",
+  "app.org.kde.kpat": "Solitari e altris zûcs di cjartis",
+  "app.org.kde.kmines": "Cjamp di minis"
 }

@@ -227,5 +227,18 @@
   "sharing.text_all": "Ko se program za Windows ali igra iz Steama ne zažene takoj, Sloth OS sam poišče nastavitev, ki deluje. Če dovoliš, nastavitev, ki je delovala, anonimno delimo, da se v prvo zažene tudi na drugih računalnikih s Sloth OS.",
   "sharing.what_all": "Pošljeta se samo nastavitev (na primer »starejši grafični način«) in proizvajalec tvoje grafične kartice, skupaj s tem, za kateri program ali igro je šlo, kot je opisano spodaj. Nič drugega ne zapusti tvojega računalnika: ne tvoje ime, ne tvoje datoteke, ne tvoji računi in ne kdaj ali koliko ga uporabljaš.",
   "sharing.programs": "Programi za Windows in igre, ki niso iz Steama (Battle.net, EA app, prenesen namestitveni program…): pošlje se samo prstni odtis programa, iz katerega ni mogoče ugotoviti njegovega imena",
-  "sharing.games": "Igre iz Steama: pošlje se javna številka igre na Steamu, zato je nastavitev mogoče povezati z igro, nikoli pa s tabo"
+  "sharing.games": "Igre iz Steama: pošlje se javna številka igre na Steamu, zato je nastavitev mogoče povezati z igro, nikoli pa s tabo",
+  "category.everyday.name": "Vsakdanji programi",
+  "category.everyday.hint": "Sloth OS vsebuje le tisto, kar sistem potrebuje za delovanje, zato so vsakdanji programi, kot so kalkulator, pregledovalnik fotografij ali Slikar, izpuščeni. Če jih potrebujete, jih vrnite s tega seznama.",
+  "app.org.kde.kcalc": "Kalkulator",
+  "app.org.kde.gwenview": "Ogled fotografij in slik",
+  "app.org.kde.okular": "Odpira datoteke PDF; z njim lahko tudi izpolnjujete obrazce in jih podpišete",
+  "app.org.kde.kolourpaint": "Preprosto risanje, kot Slikar",
+  "app.org.kde.kclock": "Budilka, časovnik in štoparica",
+  "app.org.kde.kweather": "Vremenska napoved",
+  "app.org.kde.kamoso": "Fotografije in videi s spletno kamero",
+  "app.org.kde.krecorder": "Snemanje zvoka z mikrofonom",
+  "app.com.github.johnfactotum.Foliate": "Branje e-knjig",
+  "app.org.kde.kpat": "Pasjansa in druge igre s kartami",
+  "app.org.kde.kmines": "Minolovec"
 }

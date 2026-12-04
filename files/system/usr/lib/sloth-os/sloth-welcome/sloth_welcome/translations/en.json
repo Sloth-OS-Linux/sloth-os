@@ -227,5 +227,18 @@
   "sharing.text_all": "When a Windows program or a Steam game doesn't start right away, Sloth OS looks for a setting that works on its own. If you allow it, we share the setting that worked anonymously, so it starts on the first try on other Sloth OS computers too.",
   "sharing.what_all": "Only the setting (for example \"older graphics mode\") and your graphics card's manufacturer are sent, together with which program or game it was, as described below. Nothing else leaves your computer: not your name, not your files, not your accounts, and not when or how much you use it.",
   "sharing.programs": "Windows programs and games not from Steam (Battle.net, EA app, an installer you downloaded…): only a fingerprint of the program is sent, its name cannot be recovered from it",
-  "sharing.games": "Steam games: the game's public Steam number is sent, so the setting can be matched to the game, but never to you"
+  "sharing.games": "Steam games: the game's public Steam number is sent, so the setting can be matched to the game, but never to you",
+  "category.everyday.name": "Everyday tools",
+  "category.everyday.hint": "Sloth OS comes with only what the system needs to work, so everyday programs like a calculator, a photo viewer or Paint were left out. If you need them, put them back from this list.",
+  "app.org.kde.kcalc": "Calculator",
+  "app.org.kde.gwenview": "Look at your photos and pictures",
+  "app.org.kde.okular": "Opens PDF files; fill in forms and sign them too",
+  "app.org.kde.kolourpaint": "Simple drawing, like Paint",
+  "app.org.kde.kclock": "Alarm, timer and stopwatch",
+  "app.org.kde.kweather": "Weather forecast",
+  "app.org.kde.kamoso": "Photos and videos with your webcam",
+  "app.org.kde.krecorder": "Record sound with your microphone",
+  "app.com.github.johnfactotum.Foliate": "Read e-books",
+  "app.org.kde.kpat": "Solitaire and other card games",
+  "app.org.kde.kmines": "Minesweeper"
 }

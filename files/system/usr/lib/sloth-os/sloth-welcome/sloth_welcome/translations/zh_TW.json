@@ -227,5 +227,18 @@
   "sharing.text_all": "當某個 Windows 程式或 Steam 遊戲無法馬上啟動時，Sloth OS 會自己尋找可用的設定。如果你允許，我們會匿名分享發揮作用的設定，讓它在其他 Sloth OS 電腦上也能一次啟動。",
   "sharing.what_all": "只會傳送設定（例如「舊版繪圖模式」）和你的顯示卡製造商，以及下方所述方式的程式或遊戲資訊。其他任何內容都不會離開你的電腦：不包括你的名字、檔案、帳號，也不包括你何時、用了多久。",
   "sharing.programs": "Windows 程式和非 Steam 遊戲（Battle.net、EA app、你下載的安裝程式等）：只傳送程式的指紋，無法從中還原它的名稱",
-  "sharing.games": "Steam 遊戲：會傳送遊戲公開的 Steam 編號，因此設定可以對應到遊戲，但永遠不會對應到你"
+  "sharing.games": "Steam 遊戲：會傳送遊戲公開的 Steam 編號，因此設定可以對應到遊戲，但永遠不會對應到你",
+  "category.everyday.name": "日常工具",
+  "category.everyday.hint": "Sloth OS 只包含系統運作所需的內容，因此計算機、看圖程式、小畫家等日常程式沒有預先安裝。如果需要，可以從這份清單裝回來。",
+  "app.org.kde.kcalc": "計算機",
+  "app.org.kde.gwenview": "檢視照片和圖片",
+  "app.org.kde.okular": "開啟 PDF 檔案；也能填寫表單並簽名",
+  "app.org.kde.kolourpaint": "簡單繪圖，就像小畫家",
+  "app.org.kde.kclock": "鬧鐘、計時器和碼錶",
+  "app.org.kde.kweather": "天氣預報",
+  "app.org.kde.kamoso": "用網路攝影機拍照和錄影",
+  "app.org.kde.krecorder": "用麥克風錄音",
+  "app.com.github.johnfactotum.Foliate": "閱讀電子書",
+  "app.org.kde.kpat": "接龍等撲克牌遊戲",
+  "app.org.kde.kmines": "踩地雷"
 }

@@ -227,5 +227,18 @@
   "sharing.text_all": "Quando un programma Windows o un gioco di Steam non si avvia subito, Sloth OS cerca da solo un'impostazione che funzioni. Se lo permetti, condividiamo in forma anonima l'impostazione che ha funzionato, così si avvia al primo colpo anche su altri computer con Sloth OS.",
   "sharing.what_all": "Vengono inviati solo l'impostazione (per esempio «modalità grafica più vecchia») e il produttore della tua scheda grafica, insieme al programma o al gioco in questione, come descritto sotto. Nient'altro lascia il tuo computer: né il tuo nome, né i tuoi file, né i tuoi account, né quando o quanto lo usi.",
   "sharing.programs": "Programmi Windows e giochi non di Steam (Battle.net, EA app, un programma di installazione scaricato…): viene inviata solo un'impronta del programma, da cui non si può risalire al nome",
-  "sharing.games": "Giochi di Steam: viene inviato il numero pubblico del gioco su Steam, quindi l'impostazione si può collegare al gioco, ma mai a te"
+  "sharing.games": "Giochi di Steam: viene inviato il numero pubblico del gioco su Steam, quindi l'impostazione si può collegare al gioco, ma mai a te",
+  "category.everyday.name": "Strumenti di tutti i giorni",
+  "category.everyday.hint": "Sloth OS contiene solo ciò che serve al sistema per funzionare, quindi i programmi di tutti i giorni come la calcolatrice, il visualizzatore di foto o Paint sono stati lasciati fuori. Se ti servono, rimettili da questo elenco.",
+  "app.org.kde.kcalc": "Calcolatrice",
+  "app.org.kde.gwenview": "Guarda foto e immagini",
+  "app.org.kde.okular": "Apre i PDF; puoi anche compilare moduli e firmarli",
+  "app.org.kde.kolourpaint": "Disegno semplice, come Paint",
+  "app.org.kde.kclock": "Sveglia, timer e cronometro",
+  "app.org.kde.kweather": "Previsioni meteo",
+  "app.org.kde.kamoso": "Foto e video con la webcam",
+  "app.org.kde.krecorder": "Registra l'audio dal microfono",
+  "app.com.github.johnfactotum.Foliate": "Leggi libri elettronici",
+  "app.org.kde.kpat": "Solitario e altri giochi di carte",
+  "app.org.kde.kmines": "Campo minato"
 }

@@ -227,5 +227,18 @@
   "sharing.text_all": "Windows のプログラムや Steam のゲームがすぐに起動しないとき、Sloth OS は動く設定を自分で探します。許可すると、うまくいった設定を匿名で共有し、ほかの Sloth OS のコンピューターでも一度で起動するようにします。",
   "sharing.what_all": "送られるのは設定 (たとえば「古いグラフィックモード」) とグラフィックカードのメーカー、そして下に書いた形でのプログラムやゲームの情報だけです。それ以外は何もコンピューターから出ません。名前、ファイル、アカウント、いつどれだけ使ったかも送られません。",
   "sharing.programs": "Windows のプログラムと Steam 以外のゲーム (Battle.net、EA app、ダウンロードしたインストーラーなど): プログラムの指紋だけが送られ、そこから名前はわかりません",
-  "sharing.games": "Steam のゲーム: ゲームの公開 Steam 番号が送られるので、設定はゲームと結び付けられますが、あなたとは決して結び付けられません"
+  "sharing.games": "Steam のゲーム: ゲームの公開 Steam 番号が送られるので、設定はゲームと結び付けられますが、あなたとは決して結び付けられません",
+  "category.everyday.name": "日常のツール",
+  "category.everyday.hint": "Sloth OS にはシステムの動作に必要なものだけが入っています。電卓、写真ビューアー、ペイントのような日常のプログラムは含まれていません。必要なものはこの一覧から戻せます。",
+  "app.org.kde.kcalc": "電卓",
+  "app.org.kde.gwenview": "写真や画像を見る",
+  "app.org.kde.okular": "PDF を開きます。フォームへの入力や署名もできます",
+  "app.org.kde.kolourpaint": "ペイントのような簡単なお絵かき",
+  "app.org.kde.kclock": "アラーム、タイマー、ストップウォッチ",
+  "app.org.kde.kweather": "天気予報",
+  "app.org.kde.kamoso": "Web カメラで写真と動画",
+  "app.org.kde.krecorder": "マイクで録音",
+  "app.com.github.johnfactotum.Foliate": "電子書籍を読む",
+  "app.org.kde.kpat": "ソリティアなどのトランプゲーム",
+  "app.org.kde.kmines": "マインスイーパー"
 }

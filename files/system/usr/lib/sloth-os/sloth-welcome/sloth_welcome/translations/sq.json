@@ -227,5 +227,18 @@
   "sharing.text_all": "Kur një program Windows ose një lojë Steam nuk niset menjëherë, Sloth OS kërkon vetë një cilësim që funksionon. Nëse e lejon, e ndajmë në mënyrë anonime cilësimin që funksionoi, që të niset që herën e parë edhe në kompjuterë të tjerë me Sloth OS.",
   "sharing.what_all": "Dërgohen vetëm cilësimi (për shembull «mënyrë grafike më e vjetër») dhe prodhuesi i kartës tënde grafike, bashkë me programin ose lojën për të cilën bëhet fjalë, siç përshkruhet më poshtë. Asgjë tjetër nuk largohet nga kompjuteri yt: as emri yt, as skedarët e tu, as llogaritë e tua, as kur apo sa e përdor.",
   "sharing.programs": "Programe Windows dhe lojëra jo nga Steam (Battle.net, EA app, një instalues që shkarkove…): dërgohet vetëm një gjurmë e programit, nga e cila emri i tij nuk mund të gjendet",
-  "sharing.games": "Lojëra Steam: dërgohet numri publik i lojës në Steam, kështu që cilësimi mund të lidhet me lojën, por kurrë me ty"
+  "sharing.games": "Lojëra Steam: dërgohet numri publik i lojës në Steam, kështu që cilësimi mund të lidhet me lojën, por kurrë me ty",
+  "category.everyday.name": "Programe të përditshme",
+  "category.everyday.hint": "Sloth OS përmban vetëm atë që i duhet sistemit për të punuar, prandaj programet e përditshme si makina llogaritëse, shikuesi i fotove apo Paint u lanë jashtë. Nëse ju duhen, rikthejini nga kjo listë.",
+  "app.org.kde.kcalc": "Makinë llogaritëse",
+  "app.org.kde.gwenview": "Shikoni fotot dhe figurat tuaja",
+  "app.org.kde.okular": "Hap skedarë PDF; mund edhe të plotësoni formularë dhe t'i nënshkruani",
+  "app.org.kde.kolourpaint": "Vizatim i thjeshtë, si Paint",
+  "app.org.kde.kclock": "Zile, kohëmatës dhe kronometër",
+  "app.org.kde.kweather": "Parashikimi i motit",
+  "app.org.kde.kamoso": "Foto dhe video me kamerën e uebit",
+  "app.org.kde.krecorder": "Regjistroni zë me mikrofonin",
+  "app.com.github.johnfactotum.Foliate": "Lexoni libra elektronikë",
+  "app.org.kde.kpat": "Solitaire dhe lojëra të tjera me letra",
+  "app.org.kde.kmines": "Fushë me mina"
 }

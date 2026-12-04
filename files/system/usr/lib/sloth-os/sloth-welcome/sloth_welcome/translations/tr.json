@@ -227,5 +227,18 @@
   "sharing.text_all": "Bir Windows programı veya Steam oyunu hemen açılmadığında Sloth OS çalışan bir ayarı kendisi arar. İzin verirsen, işe yarayan ayarı anonim olarak paylaşırız; böylece diğer Sloth OS bilgisayarlarında da ilk denemede açılır.",
   "sharing.what_all": "Yalnızca ayar (örneğin \"eski grafik modu\") ve ekran kartının üreticisi, aşağıda açıklandığı şekilde hangi program veya oyun olduğuyla birlikte gönderilir. Bilgisayarından başka hiçbir şey çıkmaz: ne adın, ne dosyaların, ne hesapların, ne de onu ne zaman ve ne kadar kullandığın.",
   "sharing.programs": "Windows programları ve Steam dışı oyunlar (Battle.net, EA app, indirdiğin bir yükleyici…): yalnızca programın bir parmak izi gönderilir, adı bundan çıkarılamaz",
-  "sharing.games": "Steam oyunları: oyunun herkese açık Steam numarası gönderilir; böylece ayar oyunla ilişkilendirilebilir ama asla seninle değil"
+  "sharing.games": "Steam oyunları: oyunun herkese açık Steam numarası gönderilir; böylece ayar oyunla ilişkilendirilebilir ama asla seninle değil",
+  "category.everyday.name": "Günlük programlar",
+  "category.everyday.hint": "Sloth OS yalnızca sistemin çalışması için gerekenleri içerir; bu yüzden hesap makinesi, fotoğraf görüntüleyici veya Paint gibi günlük programlar dışarıda bırakıldı. Bunlara ihtiyacın varsa bu listeden geri ekleyebilirsin.",
+  "app.org.kde.kcalc": "Hesap makinesi",
+  "app.org.kde.gwenview": "Fotoğraflarına ve resimlerine bak",
+  "app.org.kde.okular": "PDF dosyalarını açar; formları doldurup imzalayabilirsin de",
+  "app.org.kde.kolourpaint": "Paint gibi basit çizim",
+  "app.org.kde.kclock": "Alarm, zamanlayıcı ve kronometre",
+  "app.org.kde.kweather": "Hava durumu tahmini",
+  "app.org.kde.kamoso": "Web kamerasıyla fotoğraf ve video",
+  "app.org.kde.krecorder": "Mikrofonla ses kaydı",
+  "app.com.github.johnfactotum.Foliate": "E-kitap oku",
+  "app.org.kde.kpat": "Solitaire ve diğer kart oyunları",
+  "app.org.kde.kmines": "Mayın tarlası"
 }

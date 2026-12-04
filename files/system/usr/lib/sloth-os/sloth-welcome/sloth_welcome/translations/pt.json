@@ -227,5 +227,18 @@
   "sharing.text_all": "Quando um programa do Windows ou um jogo do Steam não arranca logo, o Sloth OS procura sozinho uma definição que funcione. Se permitires, partilhamos de forma anónima a definição que funcionou, para que arranque à primeira também noutros computadores com Sloth OS.",
   "sharing.what_all": "Só são enviados a definição (por exemplo, «modo gráfico antigo») e o fabricante da tua placa gráfica, junto com o programa ou jogo em causa, como descrito abaixo. Nada mais sai do teu computador: nem o teu nome, nem os teus ficheiros, nem as tuas contas, nem quando ou quanto o usas.",
   "sharing.programs": "Programas do Windows e jogos que não são do Steam (Battle.net, EA app, um instalador que transferiste…): só é enviada uma impressão digital do programa, da qual não se consegue recuperar o nome",
-  "sharing.games": "Jogos do Steam: é enviado o número público do jogo no Steam, por isso a definição pode ser associada ao jogo, mas nunca a ti"
+  "sharing.games": "Jogos do Steam: é enviado o número público do jogo no Steam, por isso a definição pode ser associada ao jogo, mas nunca a ti",
+  "category.everyday.name": "Ferramentas do dia a dia",
+  "category.everyday.hint": "O Sloth OS traz apenas o que o sistema precisa para funcionar, por isso os programas do dia a dia, como uma calculadora, um visualizador de fotografias ou o Paint, ficaram de fora. Se precisar deles, volte a colocá-los a partir desta lista.",
+  "app.org.kde.kcalc": "Calculadora",
+  "app.org.kde.gwenview": "Ver as suas fotografias e imagens",
+  "app.org.kde.okular": "Abre ficheiros PDF; também permite preencher formulários e assiná-los",
+  "app.org.kde.kolourpaint": "Desenho simples, como o Paint",
+  "app.org.kde.kclock": "Alarme, temporizador e cronómetro",
+  "app.org.kde.kweather": "Previsão do tempo",
+  "app.org.kde.kamoso": "Fotografias e vídeos com a câmara web",
+  "app.org.kde.krecorder": "Gravar som com o microfone",
+  "app.com.github.johnfactotum.Foliate": "Ler livros digitais",
+  "app.org.kde.kpat": "Paciência e outros jogos de cartas",
+  "app.org.kde.kmines": "Campo minado"
 }

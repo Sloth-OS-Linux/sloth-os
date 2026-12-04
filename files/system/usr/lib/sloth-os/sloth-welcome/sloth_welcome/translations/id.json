@@ -227,5 +227,18 @@
   "sharing.text_all": "Saat program Windows atau game Steam tidak langsung berjalan, Sloth OS mencari sendiri pengaturan yang berhasil. Jika kamu mengizinkan, kami membagikan pengaturan yang berhasil secara anonim, agar di komputer Sloth OS lain juga langsung jalan di percobaan pertama.",
   "sharing.what_all": "Hanya pengaturan (misalnya \"mode grafis lama\") dan produsen kartu grafismu yang dikirim, bersama program atau game mana itu, seperti dijelaskan di bawah. Tidak ada hal lain yang keluar dari komputermu: bukan namamu, file-mu, akunmu, atau kapan dan seberapa banyak kamu memakainya.",
   "sharing.programs": "Program Windows dan game di luar Steam (Battle.net, EA app, penginstal yang kamu unduh…): hanya sidik jari program yang dikirim, namanya tidak bisa diketahui dari situ",
-  "sharing.games": "Game Steam: nomor Steam publik game itu dikirim, jadi pengaturannya bisa dikaitkan dengan game itu, tetapi tidak pernah denganmu"
+  "sharing.games": "Game Steam: nomor Steam publik game itu dikirim, jadi pengaturannya bisa dikaitkan dengan game itu, tetapi tidak pernah denganmu",
+  "category.everyday.name": "Alat sehari-hari",
+  "category.everyday.hint": "Sloth OS hanya berisi apa yang dibutuhkan sistem untuk bekerja, jadi program sehari-hari seperti kalkulator, penampil foto, atau Paint tidak disertakan. Jika Anda membutuhkannya, tambahkan kembali dari daftar ini.",
+  "app.org.kde.kcalc": "Kalkulator",
+  "app.org.kde.gwenview": "Lihat foto dan gambar Anda",
+  "app.org.kde.okular": "Membuka berkas PDF; juga bisa mengisi formulir dan menandatanganinya",
+  "app.org.kde.kolourpaint": "Menggambar sederhana, seperti Paint",
+  "app.org.kde.kclock": "Alarm, pengatur waktu, dan stopwatch",
+  "app.org.kde.kweather": "Prakiraan cuaca",
+  "app.org.kde.kamoso": "Foto dan video dengan webcam",
+  "app.org.kde.krecorder": "Rekam suara dengan mikrofon",
+  "app.com.github.johnfactotum.Foliate": "Baca e-book",
+  "app.org.kde.kpat": "Solitaire dan permainan kartu lainnya",
+  "app.org.kde.kmines": "Minesweeper"
 }

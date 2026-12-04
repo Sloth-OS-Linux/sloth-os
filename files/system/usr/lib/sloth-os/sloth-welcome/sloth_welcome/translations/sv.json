@@ -227,5 +227,18 @@
   "sharing.text_all": "När ett Windows-program eller ett Steam-spel inte startar direkt letar Sloth OS själv efter en inställning som fungerar. Om du tillåter det delar vi inställningen som fungerade anonymt, så att det startar på första försöket på andra Sloth OS-datorer också.",
   "sharing.what_all": "Bara inställningen (till exempel ”äldre grafikläge”) och tillverkaren av ditt grafikkort skickas, tillsammans med vilket program eller spel det gällde, som beskrivs nedan. Inget annat lämnar din dator: inte ditt namn, inte dina filer, inte dina konton och inte när eller hur mycket du använder den.",
   "sharing.programs": "Windows-program och spel som inte är från Steam (Battle.net, EA app, ett installationsprogram du laddat ner…): bara ett fingeravtryck av programmet skickas, namnet kan inte tas fram ur det",
-  "sharing.games": "Steam-spel: spelets offentliga Steam-nummer skickas, så inställningen kan kopplas till spelet, men aldrig till dig"
+  "sharing.games": "Steam-spel: spelets offentliga Steam-nummer skickas, så inställningen kan kopplas till spelet, men aldrig till dig",
+  "category.everyday.name": "Vardagsprogram",
+  "category.everyday.hint": "Sloth OS innehåller bara det som systemet behöver för att fungera, så vardagsprogram som en miniräknare, en bildvisare eller Paint har utelämnats. Om du behöver dem kan du lägga tillbaka dem från den här listan.",
+  "app.org.kde.kcalc": "Miniräknare",
+  "app.org.kde.gwenview": "Titta på dina foton och bilder",
+  "app.org.kde.okular": "Öppnar PDF-filer; du kan också fylla i formulär och signera dem",
+  "app.org.kde.kolourpaint": "Enkel ritning, som Paint",
+  "app.org.kde.kclock": "Väckarklocka, timer och stoppur",
+  "app.org.kde.kweather": "Väderprognos",
+  "app.org.kde.kamoso": "Foton och videor med webbkameran",
+  "app.org.kde.krecorder": "Spela in ljud med mikrofonen",
+  "app.com.github.johnfactotum.Foliate": "Läs e-böcker",
+  "app.org.kde.kpat": "Patiens och andra kortspel",
+  "app.org.kde.kmines": "Minröjning"
 }

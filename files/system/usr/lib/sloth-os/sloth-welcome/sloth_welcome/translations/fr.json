@@ -227,5 +227,18 @@
   "sharing.text_all": "Quand un programme Windows ou un jeu Steam ne démarre pas tout de suite, Sloth OS cherche tout seul un réglage qui fonctionne. Si tu l'autorises, nous partageons anonymement le réglage qui a fonctionné, pour qu'il démarre aussi du premier coup sur d'autres ordinateurs Sloth OS.",
   "sharing.what_all": "Seuls le réglage (par exemple « ancien mode graphique ») et le fabricant de ta carte graphique sont envoyés, avec le programme ou le jeu concerné, comme décrit ci-dessous. Rien d'autre ne quitte ton ordinateur : ni ton nom, ni tes fichiers, ni tes comptes, ni quand ou combien tu l'utilises.",
   "sharing.programs": "Programmes Windows et jeux hors Steam (Battle.net, EA app, un programme d'installation téléchargé…) : seule une empreinte du programme est envoyée, son nom ne peut pas en être retrouvé",
-  "sharing.games": "Jeux Steam : le numéro Steam public du jeu est envoyé, le réglage peut donc être relié au jeu, mais jamais à toi"
+  "sharing.games": "Jeux Steam : le numéro Steam public du jeu est envoyé, le réglage peut donc être relié au jeu, mais jamais à toi",
+  "category.everyday.name": "Outils du quotidien",
+  "category.everyday.hint": "Sloth OS ne contient que ce dont le système a besoin pour fonctionner : les programmes du quotidien comme une calculatrice, une visionneuse de photos ou Paint ont donc été laissés de côté. Si vous en avez besoin, remettez-les depuis cette liste.",
+  "app.org.kde.kcalc": "Calculatrice",
+  "app.org.kde.gwenview": "Regarder vos photos et images",
+  "app.org.kde.okular": "Ouvre les PDF ; permet aussi de remplir des formulaires et de les signer",
+  "app.org.kde.kolourpaint": "Dessin simple, comme Paint",
+  "app.org.kde.kclock": "Alarme, minuteur et chronomètre",
+  "app.org.kde.kweather": "Prévisions météo",
+  "app.org.kde.kamoso": "Photos et vidéos avec votre webcam",
+  "app.org.kde.krecorder": "Enregistrer le son du micro",
+  "app.com.github.johnfactotum.Foliate": "Lire des livres numériques",
+  "app.org.kde.kpat": "Solitaire et autres jeux de cartes",
+  "app.org.kde.kmines": "Démineur"
 }

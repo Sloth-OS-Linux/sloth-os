@@ -227,5 +227,18 @@
   "sharing.text_all": "Mi ara yili wahil n Windows neɣ urar n Steam ur yekkir ara imir-nni, Sloth OS ad yenadi s yiman-is ɣef uɣewwar yettedun. Ma tsurfeḍ, ad nebḍu s war isem aɣewwar i yeddan, akken ad yekker seg tikkelt tamezwarut ula deg yiselkimen-nniḍen n Sloth OS.",
   "sharing.what_all": "Ttwaznen kan uɣewwar (amedya \"askar udlif aqbur\") d umfaras n tkarḍa-k tudlift, akked wahil neɣ urar i d-yettwamlen, akken i d-yettwaglem ddaw-a. Ulac ayen-nniḍen ara yeffɣen seg uselkim-ik: ula d isem-ik, ula d ifuyla-k, ula d imiḍanen-ik, ula d melmi neɣ acḥal i t-tesseqdaceḍ.",
   "sharing.programs": "Ihilen n Windows d wuraren ur nelli ara seg Steam (Battle.net, EA app, asebded i d-tessadreḍ…): tettwazen kan tdekkart n wahil, ur yezmir ara ad d-yettwaf yisem-is seg-s",
-  "sharing.games": "Uraren n Steam: yettwazen wuṭṭun azayez n wurar deg Steam, ihi aɣewwar yezmer ad yettwaqqen ɣer wurar, maca ɣur-k werǧin"
+  "sharing.games": "Uraren n Steam: yettwazen wuṭṭun azayez n wurar deg Steam, ihi aɣewwar yezmer ad yettwaqqen ɣer wurar, maca ɣur-k werǧin",
+  "category.everyday.name": "Ifecka n yal ass",
+  "category.everyday.hint": "Sloth OS yegber kan ayen i ilaq i unagraw akken ad iteddu, ihi ahilen n yal ass am tmasiḍent, ameskan n tewlafin neɣ Paint ur llin ara. Ma tesriḍ-ten, err-iten-id seg tebdart-a.",
+  "app.org.kde.kcalc": "Tamasiḍent",
+  "app.org.kde.gwenview": "Wali tiwlafin d tugniwin-ik",
+  "app.org.kde.okular": "Yeldi ifuyla PDF; tzemreḍ daɣen ad teččareḍ tiferkiwin u ad tezmleḍ fell-asent",
+  "app.org.kde.kolourpaint": "Asuneɣ fessusen, am Paint",
+  "app.org.kde.kclock": "Aṭenṭen, amesmekti n wakud d usmektay",
+  "app.org.kde.kweather": "Tagnawt n wass",
+  "app.org.kde.kamoso": "Tiwlafin d tvidyutin s tkamiṛat n web",
+  "app.org.kde.krecorder": "Asekles n umeslay s usawaḍ",
+  "app.com.github.johnfactotum.Foliate": "Ɣer idlisen inumiḍanen",
+  "app.org.kde.kpat": "Solitaire d wuraren nniḍen n tkarḍiwin",
+  "app.org.kde.kmines": "Adem n tmines"
 }

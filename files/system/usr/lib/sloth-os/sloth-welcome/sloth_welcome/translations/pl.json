@@ -227,5 +227,18 @@
   "sharing.text_all": "Gdy program dla Windows albo gra ze Steama nie uruchamia się od razu, Sloth OS sam szuka ustawienia, które działa. Jeśli pozwolisz, anonimowo udostępnimy ustawienie, które zadziałało, żeby uruchamiało się za pierwszym razem także na innych komputerach z Sloth OS.",
   "sharing.what_all": "Wysyłane są tylko ustawienie (na przykład „starszy tryb grafiki”) i producent twojej karty graficznej, razem z tym, o jaki program lub grę chodziło, jak opisano poniżej. Nic innego nie opuszcza twojego komputera: ani twoje imię, ani pliki, ani konta, ani to, kiedy i ile go używasz.",
   "sharing.programs": "Programy dla Windows i gry spoza Steama (Battle.net, EA app, pobrany instalator…): wysyłany jest tylko odcisk programu, z którego nie da się odczytać jego nazwy",
-  "sharing.games": "Gry ze Steama: wysyłany jest publiczny numer gry na Steamie, więc ustawienie da się powiązać z grą, ale nigdy z tobą"
+  "sharing.games": "Gry ze Steama: wysyłany jest publiczny numer gry na Steamie, więc ustawienie da się powiązać z grą, ale nigdy z tobą",
+  "category.everyday.name": "Programy na co dzień",
+  "category.everyday.hint": "Sloth OS zawiera tylko to, czego system potrzebuje do działania, więc programy na co dzień, takie jak kalkulator, przeglądarka zdjęć czy Paint, zostały pominięte. Jeśli ich potrzebujesz, przywróć je z tej listy.",
+  "app.org.kde.kcalc": "Kalkulator",
+  "app.org.kde.gwenview": "Oglądaj swoje zdjęcia i obrazy",
+  "app.org.kde.okular": "Otwiera pliki PDF; możesz też wypełniać formularze i je podpisywać",
+  "app.org.kde.kolourpaint": "Proste rysowanie, jak w Paincie",
+  "app.org.kde.kclock": "Budzik, minutnik i stoper",
+  "app.org.kde.kweather": "Prognoza pogody",
+  "app.org.kde.kamoso": "Zdjęcia i filmy z kamery internetowej",
+  "app.org.kde.krecorder": "Nagrywaj dźwięk z mikrofonu",
+  "app.com.github.johnfactotum.Foliate": "Czytaj e-booki",
+  "app.org.kde.kpat": "Pasjans i inne gry karciane",
+  "app.org.kde.kmines": "Saper"
 }

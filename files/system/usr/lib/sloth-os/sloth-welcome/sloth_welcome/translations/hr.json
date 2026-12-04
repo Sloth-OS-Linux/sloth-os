@@ -227,5 +227,18 @@
   "sharing.text_all": "Kad se Windows program ili Steam igra ne pokrene odmah, Sloth OS sam traži postavku koja radi. Ako dopustiš, anonimno dijelimo postavku koja je uspjela, kako bi se iz prve pokretala i na drugim računalima sa Sloth OS-om.",
   "sharing.what_all": "Šalju se samo postavka (na primjer „stariji grafički način”) i proizvođač tvoje grafičke kartice, zajedno s time o kojem je programu ili igri riječ, kako je opisano ispod. Ništa drugo ne napušta tvoje računalo: ni tvoje ime, ni tvoje datoteke, ni tvoji računi, ni kada i koliko ga koristiš.",
   "sharing.programs": "Windows programi i igre koje nisu sa Steama (Battle.net, EA app, preuzeti instalacijski program…): šalje se samo otisak programa, iz kojeg se ne može doznati njegovo ime",
-  "sharing.games": "Steam igre: šalje se javni Steam broj igre, pa se postavka može povezati s igrom, ali nikad s tobom"
+  "sharing.games": "Steam igre: šalje se javni Steam broj igre, pa se postavka može povezati s igrom, ali nikad s tobom",
+  "category.everyday.name": "Svakodnevni programi",
+  "category.everyday.hint": "Sloth OS sadrži samo ono što je sustavu potrebno za rad, pa su svakodnevni programi poput kalkulatora, preglednika fotografija ili Painta izostavljeni. Ako ti trebaju, vrati ih s ovog popisa.",
+  "app.org.kde.kcalc": "Kalkulator",
+  "app.org.kde.gwenview": "Pregledavanje fotografija i slika",
+  "app.org.kde.okular": "Otvara PDF datoteke; možeš i ispunjavati obrasce i potpisivati ih",
+  "app.org.kde.kolourpaint": "Jednostavno crtanje, kao Paint",
+  "app.org.kde.kclock": "Alarm, mjerač vremena i štoperica",
+  "app.org.kde.kweather": "Vremenska prognoza",
+  "app.org.kde.kamoso": "Fotografije i videozapisi web-kamerom",
+  "app.org.kde.krecorder": "Snimanje zvuka mikrofonom",
+  "app.com.github.johnfactotum.Foliate": "Čitanje e-knjiga",
+  "app.org.kde.kpat": "Pasijans i druge kartaške igre",
+  "app.org.kde.kmines": "Minolovac"
 }

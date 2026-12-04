@@ -227,5 +227,18 @@
   "sharing.text_all": "Når eit Windows-program eller eit Steam-spel ikkje startar med ein gong, leitar Sloth OS sjølv etter ei innstilling som verkar. Viss du tillèt det, deler vi innstillinga som verka anonymt, så det òg startar på første forsøk på andre Sloth OS-datamaskiner.",
   "sharing.what_all": "Berre innstillinga (til dømes «eldre grafikkmodus») og produsenten av grafikkortet ditt blir sende, saman med kva program eller spel det gjaldt, som skildra nedanfor. Ingenting anna forlèt datamaskina di: ikkje namnet ditt, ikkje filene dine, ikkje kontoane dine og ikkje når eller kor mykje du brukar ho.",
   "sharing.programs": "Windows-program og spel som ikkje er frå Steam (Battle.net, EA app, eit installasjonsprogram du lasta ned…): berre eit fingeravtrykk av programmet blir sendt, namnet kan ikkje finnast ut frå det",
-  "sharing.games": "Steam-spel: det offentlege Steam-nummeret til spelet blir sendt, så innstillinga kan knytast til spelet, men aldri til deg"
+  "sharing.games": "Steam-spel: det offentlege Steam-nummeret til spelet blir sendt, så innstillinga kan knytast til spelet, men aldri til deg",
+  "category.everyday.name": "Kvardagsprogram",
+  "category.everyday.hint": "Sloth OS inneheld berre det systemet treng for å fungere, så kvardagsprogram som ein kalkulator, ein biletvisar eller Paint er utelatne. Treng du dei, kan du leggje dei tilbake frå denne lista.",
+  "app.org.kde.kcalc": "Kalkulator",
+  "app.org.kde.gwenview": "Sjå på bileta dine",
+  "app.org.kde.okular": "Opnar PDF-filer; du kan òg fylle ut skjema og signere dei",
+  "app.org.kde.kolourpaint": "Enkel teikning, som Paint",
+  "app.org.kde.kclock": "Vekkjarklokke, tidtakar og stoppeklokke",
+  "app.org.kde.kweather": "Vêrmelding",
+  "app.org.kde.kamoso": "Bilete og videoar med webkameraet",
+  "app.org.kde.krecorder": "Ta opp lyd med mikrofonen",
+  "app.com.github.johnfactotum.Foliate": "Les e-bøker",
+  "app.org.kde.kpat": "Kabal og andre kortspel",
+  "app.org.kde.kmines": "Minesveipar"
 }

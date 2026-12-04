@@ -227,5 +227,18 @@
   "sharing.text_all": "Când un program Windows sau un joc Steam nu pornește imediat, Sloth OS caută singur o setare care funcționează. Dacă permiți, partajăm anonim setarea care a mers, ca să pornească din prima și pe alte calculatoare cu Sloth OS.",
   "sharing.what_all": "Se trimit doar setarea (de exemplu „mod grafic mai vechi”) și producătorul plăcii tale video, împreună cu programul sau jocul despre care e vorba, așa cum e descris mai jos. Nimic altceva nu părăsește calculatorul tău: nici numele tău, nici fișierele tale, nici conturile tale, nici când sau cât îl folosești.",
   "sharing.programs": "Programe Windows și jocuri care nu sunt de pe Steam (Battle.net, EA app, un program de instalare descărcat…): se trimite doar o amprentă a programului, din care numele lui nu poate fi aflat",
-  "sharing.games": "Jocuri Steam: se trimite numărul public al jocului pe Steam, așa că setarea poate fi legată de joc, dar niciodată de tine"
+  "sharing.games": "Jocuri Steam: se trimite numărul public al jocului pe Steam, așa că setarea poate fi legată de joc, dar niciodată de tine",
+  "category.everyday.name": "Programe de zi cu zi",
+  "category.everyday.hint": "Sloth OS vine doar cu ce îi trebuie sistemului ca să funcționeze, așa că programele de zi cu zi, ca un calculator, un vizualizator de poze sau Paint, au fost lăsate deoparte. Dacă ai nevoie de ele, pune-le înapoi din această listă.",
+  "app.org.kde.kcalc": "Calculator",
+  "app.org.kde.gwenview": "Uită-te la pozele și imaginile tale",
+  "app.org.kde.okular": "Deschide fișiere PDF; poți și completa formulare și le poți semna",
+  "app.org.kde.kolourpaint": "Desen simplu, ca Paint",
+  "app.org.kde.kclock": "Alarmă, cronometru invers și cronometru",
+  "app.org.kde.kweather": "Prognoza meteo",
+  "app.org.kde.kamoso": "Poze și clipuri cu camera web",
+  "app.org.kde.krecorder": "Înregistrează sunet cu microfonul",
+  "app.com.github.johnfactotum.Foliate": "Citește cărți electronice",
+  "app.org.kde.kpat": "Solitaire și alte jocuri de cărți",
+  "app.org.kde.kmines": "Minesweeper"
 }

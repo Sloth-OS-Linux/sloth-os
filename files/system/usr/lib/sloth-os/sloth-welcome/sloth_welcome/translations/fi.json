@@ -227,5 +227,18 @@
   "sharing.text_all": "Kun Windows-ohjelma tai Steam-peli ei käynnisty heti, Sloth OS etsii itse toimivan asetuksen. Jos sallit, jaamme toimineen asetuksen nimettömästi, jotta se käynnistyy ensimmäisellä yrityksellä myös muissa Sloth OS -tietokoneissa.",
   "sharing.what_all": "Vain asetus (esimerkiksi ”vanhempi grafiikkatila”) ja näytönohjaimesi valmistaja lähetetään yhdessä tiedon kanssa siitä, mistä ohjelmasta tai pelistä oli kyse, kuten alla kuvataan. Mikään muu ei lähde tietokoneeltasi: ei nimesi, ei tiedostosi, ei tilisi eikä se, milloin tai kuinka paljon käytät sitä.",
   "sharing.programs": "Windows-ohjelmat ja muut kuin Steamin pelit (Battle.net, EA app, lataamasi asennusohjelma…): vain ohjelman sormenjälki lähetetään, eikä sen nimeä voi selvittää siitä",
-  "sharing.games": "Steam-pelit: pelin julkinen Steam-numero lähetetään, joten asetus voidaan yhdistää peliin mutta ei koskaan sinuun"
+  "sharing.games": "Steam-pelit: pelin julkinen Steam-numero lähetetään, joten asetus voidaan yhdistää peliin mutta ei koskaan sinuun",
+  "category.everyday.name": "Arkiohjelmat",
+  "category.everyday.hint": "Sloth OS sisältää vain sen, mitä järjestelmä tarvitsee toimiakseen, joten arkiohjelmat, kuten laskin, kuvankatselin tai Paint, jätettiin pois. Jos tarvitset niitä, lisää ne takaisin tästä luettelosta.",
+  "app.org.kde.kcalc": "Laskin",
+  "app.org.kde.gwenview": "Katsele valokuviasi ja kuviasi",
+  "app.org.kde.okular": "Avaa PDF-tiedostot; voit myös täyttää lomakkeita ja allekirjoittaa ne",
+  "app.org.kde.kolourpaint": "Yksinkertainen piirtäminen, kuten Paint",
+  "app.org.kde.kclock": "Herätys, ajastin ja sekuntikello",
+  "app.org.kde.kweather": "Sääennuste",
+  "app.org.kde.kamoso": "Kuvia ja videoita verkkokameralla",
+  "app.org.kde.krecorder": "Äänitä mikrofonilla",
+  "app.com.github.johnfactotum.Foliate": "Lue e-kirjoja",
+  "app.org.kde.kpat": "Pasianssi ja muita korttipelejä",
+  "app.org.kde.kmines": "Miinaharava"
 }

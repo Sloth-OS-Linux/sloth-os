@@ -227,5 +227,18 @@
   "sharing.text_all": "Cuando un programa de Windows o un juego de Steam no arranca enseguida, Sloth OS busca por sí mismo un ajuste que funcione. Si lo permites, compartimos de forma anónima el ajuste que funcionó, para que también arranque a la primera en otros ordenadores con Sloth OS.",
   "sharing.what_all": "Solo se envía el ajuste (por ejemplo, «modo gráfico antiguo») y el fabricante de tu tarjeta gráfica, junto con qué programa o juego era, como se describe abajo. Nada más sale de tu ordenador: ni tu nombre, ni tus archivos, ni tus cuentas, ni cuándo o cuánto lo usas.",
   "sharing.programs": "Programas de Windows y juegos que no son de Steam (Battle.net, EA app, un instalador que descargaste…): solo se envía una huella del programa, de la que no se puede recuperar su nombre",
-  "sharing.games": "Juegos de Steam: se envía el número público del juego en Steam, así que el ajuste se puede relacionar con el juego, pero nunca contigo"
+  "sharing.games": "Juegos de Steam: se envía el número público del juego en Steam, así que el ajuste se puede relacionar con el juego, pero nunca contigo",
+  "category.everyday.name": "Herramientas del día a día",
+  "category.everyday.hint": "Sloth OS trae solo lo que el sistema necesita para funcionar, así que los programas del día a día, como una calculadora, un visor de fotos o Paint, se quedaron fuera. Si los necesitas, vuelve a ponerlos desde esta lista.",
+  "app.org.kde.kcalc": "Calculadora",
+  "app.org.kde.gwenview": "Mira tus fotos e imágenes",
+  "app.org.kde.okular": "Abre archivos PDF; también puedes rellenar formularios y firmarlos",
+  "app.org.kde.kolourpaint": "Dibujo sencillo, como Paint",
+  "app.org.kde.kclock": "Alarma, temporizador y cronómetro",
+  "app.org.kde.kweather": "Previsión del tiempo",
+  "app.org.kde.kamoso": "Fotos y vídeos con tu cámara web",
+  "app.org.kde.krecorder": "Graba sonido con el micrófono",
+  "app.com.github.johnfactotum.Foliate": "Leer libros electrónicos",
+  "app.org.kde.kpat": "Solitario y otros juegos de cartas",
+  "app.org.kde.kmines": "Buscaminas"
 }

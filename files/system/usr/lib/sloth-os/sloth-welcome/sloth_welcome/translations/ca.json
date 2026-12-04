@@ -227,5 +227,18 @@
   "sharing.text_all": "Quan un programa de Windows o un joc de Steam no s'obre de seguida, Sloth OS busca tot sol una configuració que funcioni. Si ho permets, compartim de manera anònima la configuració que ha funcionat, perquè també s'obri al primer intent en altres ordinadors amb Sloth OS.",
   "sharing.what_all": "Només s'envia la configuració (per exemple, «mode gràfic antic») i el fabricant de la teva targeta gràfica, juntament amb quin programa o joc era, tal com es descriu a sota. Res més surt del teu ordinador: ni el teu nom, ni els teus fitxers, ni els teus comptes, ni quan o quant l'utilitzes.",
   "sharing.programs": "Programes de Windows i jocs que no són de Steam (Battle.net, EA app, un instal·lador que has baixat…): només s'envia una empremta del programa, de la qual no es pot recuperar el nom",
-  "sharing.games": "Jocs de Steam: s'envia el número públic del joc a Steam, de manera que la configuració es pot relacionar amb el joc, però mai amb tu"
+  "sharing.games": "Jocs de Steam: s'envia el número públic del joc a Steam, de manera que la configuració es pot relacionar amb el joc, però mai amb tu",
+  "category.everyday.name": "Eines del dia a dia",
+  "category.everyday.hint": "Sloth OS només porta el que el sistema necessita per funcionar, així que els programes del dia a dia, com una calculadora, un visualitzador de fotos o el Paint, s'han deixat fora. Si els necessites, torna'ls a posar des d'aquesta llista.",
+  "app.org.kde.kcalc": "Calculadora",
+  "app.org.kde.gwenview": "Mira les teves fotos i imatges",
+  "app.org.kde.okular": "Obre fitxers PDF; també pots omplir formularis i signar-los",
+  "app.org.kde.kolourpaint": "Dibuix senzill, com el Paint",
+  "app.org.kde.kclock": "Alarma, temporitzador i cronòmetre",
+  "app.org.kde.kweather": "Previsió del temps",
+  "app.org.kde.kamoso": "Fotos i vídeos amb la càmera web",
+  "app.org.kde.krecorder": "Enregistra so amb el micròfon",
+  "app.com.github.johnfactotum.Foliate": "Llegeix llibres electrònics",
+  "app.org.kde.kpat": "Solitari i altres jocs de cartes",
+  "app.org.kde.kmines": "Buscamines"
 }

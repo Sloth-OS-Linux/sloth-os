@@ -227,5 +227,18 @@
   "sharing.text_all": "Wanneer 'n Windows-program of 'n Steam-speletjie nie dadelik begin nie, soek Sloth OS self na 'n instelling wat werk. As jy dit toelaat, deel ons die instelling wat gewerk het anoniem, sodat dit ook op ander Sloth OS-rekenaars met die eerste probeerslag begin.",
   "sharing.what_all": "Net die instelling (byvoorbeeld \"ouer grafiese modus\") en jou grafiese kaart se vervaardiger word gestuur, saam met watter program of speletjie dit was, soos hieronder beskryf. Niks anders verlaat jou rekenaar nie: nie jou naam, jou lêers of jou rekeninge nie, en nie wanneer of hoeveel jy dit gebruik nie.",
   "sharing.programs": "Windows-programme en speletjies wat nie van Steam is nie (Battle.net, EA app, 'n installeerder wat jy afgelaai het…): net 'n vingerafdruk van die program word gestuur, die naam kan nie daaruit herwin word nie",
-  "sharing.games": "Steam-speletjies: die speletjie se openbare Steam-nommer word gestuur, sodat die instelling aan die speletjie gekoppel kan word, maar nooit aan jou nie"
+  "sharing.games": "Steam-speletjies: die speletjie se openbare Steam-nommer word gestuur, sodat die instelling aan die speletjie gekoppel kan word, maar nooit aan jou nie",
+  "category.everyday.name": "Alledaagse programme",
+  "category.everyday.hint": "Sloth OS bevat net wat die stelsel nodig het om te werk, dus is alledaagse programme soos 'n sakrekenaar, 'n fotokyker of Paint uitgelaat. As jy hulle nodig het, sit hulle terug uit hierdie lys.",
+  "app.org.kde.kcalc": "Sakrekenaar",
+  "app.org.kde.gwenview": "Kyk na jou foto's en prente",
+  "app.org.kde.okular": "Maak PDF-lêers oop; jy kan ook vorms invul en onderteken",
+  "app.org.kde.kolourpaint": "Eenvoudige tekenwerk, soos Paint",
+  "app.org.kde.kclock": "Wekker, tydhouer en stophorlosie",
+  "app.org.kde.kweather": "Weervoorspelling",
+  "app.org.kde.kamoso": "Foto's en video's met jou webkamera",
+  "app.org.kde.krecorder": "Neem klank op met jou mikrofoon",
+  "app.com.github.johnfactotum.Foliate": "Lees e-boeke",
+  "app.org.kde.kpat": "Solitaire en ander kaartspeletjies",
+  "app.org.kde.kmines": "Mynveër"
 }

@@ -227,5 +227,18 @@
   "sharing.text_all": "Windows 프로그램이나 Steam 게임이 바로 시작되지 않으면 Sloth OS가 스스로 작동하는 설정을 찾아요. 허락하면 효과가 있었던 설정을 익명으로 공유해서, 다른 Sloth OS 컴퓨터에서도 한 번에 시작되게 해요.",
   "sharing.what_all": "설정(예: \"예전 그래픽 모드\")과 그래픽 카드 제조사, 그리고 아래에 설명된 방식의 프로그램이나 게임 정보만 보내요. 그 밖에는 아무것도 컴퓨터를 떠나지 않아요. 이름, 파일, 계정, 언제 얼마나 사용하는지도 보내지 않아요.",
   "sharing.programs": "Windows 프로그램과 Steam이 아닌 게임(Battle.net, EA app, 내려받은 설치 프로그램…): 프로그램의 지문만 보내며, 여기서 이름을 알아낼 수 없어요",
-  "sharing.games": "Steam 게임: 게임의 공개 Steam 번호를 보내므로 설정을 게임과 연결할 수는 있지만, 당신과는 절대 연결할 수 없어요"
+  "sharing.games": "Steam 게임: 게임의 공개 Steam 번호를 보내므로 설정을 게임과 연결할 수는 있지만, 당신과는 절대 연결할 수 없어요",
+  "category.everyday.name": "일상 도구",
+  "category.everyday.hint": "Sloth OS에는 시스템이 작동하는 데 필요한 것만 들어 있어서 계산기, 사진 뷰어, 그림판 같은 일상 프로그램은 빠져 있습니다. 필요하면 이 목록에서 다시 추가하세요.",
+  "app.org.kde.kcalc": "계산기",
+  "app.org.kde.gwenview": "사진과 그림 보기",
+  "app.org.kde.okular": "PDF 파일을 엽니다. 양식을 채우고 서명할 수도 있습니다",
+  "app.org.kde.kolourpaint": "그림판 같은 간단한 그리기",
+  "app.org.kde.kclock": "알람, 타이머, 스톱워치",
+  "app.org.kde.kweather": "일기 예보",
+  "app.org.kde.kamoso": "웹캠으로 사진과 동영상",
+  "app.org.kde.krecorder": "마이크로 녹음",
+  "app.com.github.johnfactotum.Foliate": "전자책 읽기",
+  "app.org.kde.kpat": "솔리테어와 다른 카드 게임",
+  "app.org.kde.kmines": "지뢰 찾기"
 }

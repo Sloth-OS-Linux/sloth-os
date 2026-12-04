@@ -227,5 +227,18 @@
   "sharing.text_all": "Quando un programma de Windows o un joco de Steam non initia immediatemente, Sloth OS cerca per se un configuration que functiona. Si tu lo permitte, nos comparti anonymemente le configuration que functionava, de modo que illo initia al prime tentativa anque sur altere computatores con Sloth OS.",
   "sharing.what_all": "Solmente le configuration (per exemplo \"modo graphic plus vetule\") e le fabricante de tu carta graphic es inviate, insimul con le programma o joco de que se tractava, como describite infra. Nihil altere lassa tu computator: non tu nomine, non tu files, non tu contos, e non quando o quanto tu lo usa.",
   "sharing.programs": "Programmas de Windows e jocos non de Steam (Battle.net, EA app, un installator que tu discargava…): solmente un impression digital del programma es inviate, ex le qual su nomine non pote esser recuperate",
-  "sharing.games": "Jocos de Steam: le numero public de Steam del joco es inviate, assi le configuration pote esser ligate al joco, ma jammais a te"
+  "sharing.games": "Jocos de Steam: le numero public de Steam del joco es inviate, assi le configuration pote esser ligate al joco, ma jammais a te",
+  "category.everyday.name": "Instrumentos quotidian",
+  "category.everyday.hint": "Sloth OS contine solmente lo que le systema require pro functionar, dunque le programmas quotidian como un calculator, un visor de photos o Paint esseva omittite. Si tu los require, remitte los ab iste lista.",
+  "app.org.kde.kcalc": "Calculator",
+  "app.org.kde.gwenview": "Reguarda tu photos e imagines",
+  "app.org.kde.okular": "Aperi files PDF; tu pote etiam completar formularios e signar los",
+  "app.org.kde.kolourpaint": "Designo simple, como Paint",
+  "app.org.kde.kclock": "Alarma, temporisator e chronometro",
+  "app.org.kde.kweather": "Previsiones del tempore",
+  "app.org.kde.kamoso": "Photos e videos con tu webcam",
+  "app.org.kde.krecorder": "Registra sono con le microphono",
+  "app.com.github.johnfactotum.Foliate": "Lege libros electronic",
+  "app.org.kde.kpat": "Solitario e altere jocos de cartas",
+  "app.org.kde.kmines": "Cercator de minas"
 }
