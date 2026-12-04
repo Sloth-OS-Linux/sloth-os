@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS do të instalohet në ndarjen {partition}.",
   "confirm.summary.manual_esp": "Skedarët e nisjes: në ndarjen EFI {partition} (formatohet vetëm nëse është bosh).",
   "error.manual_esp": "Ndarja EFI e zgjedhur nuk mund të përdoret. Zgjidhni një tjetër ose krijoni një të re te redaktori i ndarjeve.",
-  "error.manual_small": "Ndarja e sistemit e zgjedhur është shumë e vogël. Zgjidhni një më të madhe."
+  "error.manual_small": "Ndarja e sistemit e zgjedhur është shumë e vogël. Zgjidhni një më të madhe.",
+  "hw.ok": "Gjithçka që kontrolluam në këtë kompjuter do të funksionojë me Sloth OS.",
+  "hw.problem": "Sloth OS nuk ka drejtues për disa pjesë të këtij kompjuteri, ndaj ato me gjasë nuk do të funksionojnë: {parts}. Gjithçka tjetër po.",
+  "hw.details": "Hollësi",
+  "hw.hide": "Fshihi hollësitë",
+  "hw.works": "funksionon",
+  "hw.no_driver": "pa drejtues",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Rrjet me kabllo",
+  "hw.part.sound": "Zëri",
+  "hw.part.storage": "Kontrollues disku",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

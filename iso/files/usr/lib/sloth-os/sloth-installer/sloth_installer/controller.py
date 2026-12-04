@@ -76,6 +76,11 @@ class InstallerController(QObject):
         self._confirmed = False
         # What to know about the computer before installing (first page): legacy BIOS mode blocks
         self._check = system.machine_check()
+        try:
+            self._hardware = system.hardware()
+        except Exception:  # noqa: BLE001  a strange /sys must never stop the installer
+            log.exception("hardware check")
+            self._hardware = []
         # Checked again while the first page is open: plugging in the charger removes the battery warning
         self._check_timer = QTimer(self, interval=3000)
         self._check_timer.timeout.connect(self._refresh_check)
@@ -121,6 +126,7 @@ class InstallerController(QObject):
 
     page = Property(str, lambda self: self._page, notify=changed)
     machineCheck = Property("QVariantList", lambda self: list(self._check), notify=changed)
+    hardware = Property("QVariantList", lambda self: self._hardware, constant=True)
     canInstall = Property(bool, lambda self: not any(c["level"] == "block" for c in self._check), notify=changed)
     languages = Property("QVariantList", lambda self: self._languages, constant=True)
     keyboards = Property("QVariantList", lambda self: self._keyboards, constant=True)

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS가 {partition} 파티션에 설치됩니다.",
   "confirm.summary.manual_esp": "부팅 파일: EFI 파티션 {partition}에 저장됩니다(비어 있을 때만 포맷합니다).",
   "error.manual_esp": "선택한 EFI 파티션을 사용할 수 없습니다. 다른 파티션을 고르거나 파티션 편집기에서 새로 만드세요.",
-  "error.manual_small": "선택한 시스템 파티션이 너무 작습니다. 더 큰 파티션을 고르세요."
+  "error.manual_small": "선택한 시스템 파티션이 너무 작습니다. 더 큰 파티션을 고르세요.",
+  "hw.ok": "이 컴퓨터에서 확인한 모든 것이 Sloth OS에서 작동합니다.",
+  "hw.problem": "이 컴퓨터의 일부 부품에는 Sloth OS 드라이버가 없어서 작동하지 않을 가능성이 높습니다: {parts}. 나머지는 모두 작동합니다.",
+  "hw.details": "자세히",
+  "hw.hide": "자세히 숨기기",
+  "hw.works": "작동함",
+  "hw.no_driver": "드라이버 없음",
+  "hw.part.graphics": "그래픽",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "유선 네트워크",
+  "hw.part.sound": "사운드",
+  "hw.part.storage": "디스크 컨트롤러",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "카메라"
 }

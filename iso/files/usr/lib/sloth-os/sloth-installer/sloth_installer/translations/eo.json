@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS estos instalita sur la subdisko {partition}.",
   "confirm.summary.manual_esp": "Startdosieroj: sur la EFI-subdisko {partition} (ĝi estas formatita nur se ĝi estas malplena).",
   "error.manual_esp": "La elektita EFI-subdisko ne uzeblas. Elektu alian aŭ kreu novan en la subdiska redaktilo.",
-  "error.manual_small": "La elektita sistema subdisko estas tro malgranda. Elektu pli grandan."
+  "error.manual_small": "La elektita sistema subdisko estas tro malgranda. Elektu pli grandan.",
+  "hw.ok": "Ĉio, kion ni kontrolis en ĉi tiu komputilo, funkcios kun Sloth OS.",
+  "hw.problem": "Sloth OS ne havas pelilon por kelkaj partoj de ĉi tiu komputilo, do ili verŝajne ne funkcios: {parts}. Ĉio alia funkcios.",
+  "hw.details": "Detaloj",
+  "hw.hide": "Kaŝi detalojn",
+  "hw.works": "funkcias",
+  "hw.no_driver": "neniu pelilo",
+  "hw.part.graphics": "Grafiko",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Drata reto",
+  "hw.part.sound": "Sono",
+  "hw.part.storage": "Diskregilo",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamerao"
 }

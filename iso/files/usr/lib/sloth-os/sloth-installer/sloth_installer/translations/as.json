@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS {partition} পাৰ্টিচনত ইনষ্টল কৰা হ'ব।",
   "confirm.summary.manual_esp": "বুট ফাইল: EFI পাৰ্টিচন {partition}-ত (খালী হ'লেহে ফৰমেট কৰা হয়)।",
   "error.manual_esp": "বাছনি কৰা EFI পাৰ্টিচন ব্যৱহাৰ কৰিব নোৱাৰি। আন এটা বাছক বা পাৰ্টিচন সম্পাদকত নতুন এটা সৃষ্টি কৰক।",
-  "error.manual_small": "বাছনি কৰা চিষ্টেম পাৰ্টিচন বৰ সৰু। ডাঙৰ এটা বাছক।"
+  "error.manual_small": "বাছনি কৰা চিষ্টেম পাৰ্টিচন বৰ সৰু। ডাঙৰ এটা বাছক।",
+  "hw.ok": "এই কম্পিউটাৰত আমি পৰীক্ষা কৰা সকলোবোৰ Sloth OS-ত চলিব।",
+  "hw.problem": "এই কম্পিউটাৰৰ কিছুমান অংশৰ বাবে Sloth OS-ত কোনো ড্ৰাইভাৰ নাই, সেয়েহে সেইবোৰ সম্ভৱতঃ নচলিব: {parts}। বাকী সকলোবোৰ চলিব।",
+  "hw.details": "সবিশেষ",
+  "hw.hide": "সবিশেষ লুকুৱাওক",
+  "hw.works": "চলে",
+  "hw.no_driver": "ড্ৰাইভাৰ নাই",
+  "hw.part.graphics": "গ্ৰাফিক্স",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "তাঁৰযুক্ত নেটৱৰ্ক",
+  "hw.part.sound": "শব্দ",
+  "hw.part.storage": "ডিস্ক নিয়ন্ত্ৰক",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "কেমেৰা"
 }

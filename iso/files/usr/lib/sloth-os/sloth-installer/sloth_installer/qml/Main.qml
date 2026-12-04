@@ -155,6 +155,73 @@ Kirigami.ApplicationWindow {
                             text: root.t("check." + modelData.id)
                         }
                     }
+                    // Will Sloth OS work on this computer (system.hardware: the live system has the installed one's
+                    // drivers): one line, naming the parts without a driver; "Details" lists every part found
+                    Kirigami.InlineMessage {
+                        id: hwMessage
+                        objectName: "hardwareCheck"
+                        property bool details: false
+                        readonly property var missing: installer.hardware.filter(p => !p.ok)
+                        Layout.alignment: Qt.AlignHCenter
+                        Layout.preferredWidth: Kirigami.Units.gridUnit * 34
+                        Layout.maximumWidth: root.width - Kirigami.Units.gridUnit * 4
+                        visible: installer.hardware.length > 0
+                        type: missing.length ? Kirigami.MessageType.Warning : Kirigami.MessageType.Positive
+                        text: missing.length
+                            ? root.t("hw.problem", { parts: Array.from(new Set(missing.map(p => root.t("hw.part." + p.id)))).join(", ") })
+                            : root.t("hw.ok")
+                        actions: [
+                            Kirigami.Action {
+                                text: hwMessage.details ? root.t("hw.hide") : root.t("hw.details")
+                                icon.name: hwMessage.details ? "go-up" : "go-down"
+                                onTriggered: hwMessage.details = !hwMessage.details
+                            }
+                        ]
+                    }
+                    GridLayout {
+                        Layout.alignment: Qt.AlignHCenter
+                        Layout.maximumWidth: root.width - Kirigami.Units.gridUnit * 4
+                        visible: hwMessage.visible && hwMessage.details
+                        columns: 3
+                        columnSpacing: Kirigami.Units.largeSpacing
+                        rowSpacing: Kirigami.Units.smallSpacing
+                        Repeater {
+                            model: hwMessage.details ? installer.hardware : []
+                            delegate: Kirigami.Icon {
+                                required property var modelData
+                                Layout.row: index
+                                Layout.column: 0
+                                required property int index
+                                source: modelData.ok ? "emblem-ok-symbolic" : "emblem-warning"
+                                color: modelData.ok ? Kirigami.Theme.positiveTextColor : Kirigami.Theme.neutralTextColor
+                                implicitWidth: Kirigami.Units.iconSizes.small
+                                implicitHeight: Kirigami.Units.iconSizes.small
+                            }
+                        }
+                        Repeater {
+                            model: hwMessage.details ? installer.hardware : []
+                            delegate: QQC2.Label {
+                                required property var modelData
+                                required property int index
+                                Layout.row: index
+                                Layout.column: 1
+                                Layout.maximumWidth: Kirigami.Units.gridUnit * 24
+                                elide: Text.ElideRight
+                                text: root.t("hw.part." + modelData.id) + ": " + modelData.name
+                            }
+                        }
+                        Repeater {
+                            model: hwMessage.details ? installer.hardware : []
+                            delegate: QQC2.Label {
+                                required property var modelData
+                                required property int index
+                                Layout.row: index
+                                Layout.column: 2
+                                opacity: 0.7
+                                text: modelData.ok ? root.t("hw.works") : root.t("hw.no_driver")
+                            }
+                        }
+                    }
                     RowLayout {
                         Layout.alignment: Qt.AlignHCenter
                         spacing: Kirigami.Units.largeSpacing

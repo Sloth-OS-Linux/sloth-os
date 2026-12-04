@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS bo nameščen na razdelek {partition}.",
   "confirm.summary.manual_esp": "Zagonske datoteke: na razdelek EFI {partition} (formatira se le, če je prazen).",
   "error.manual_esp": "Izbranega razdelka EFI ni mogoče uporabiti. Izberite drugega ali ustvarite novega v urejevalniku razdelkov.",
-  "error.manual_small": "Izbrani sistemski razdelek je premajhen. Izberite večjega."
+  "error.manual_small": "Izbrani sistemski razdelek je premajhen. Izberite večjega.",
+  "hw.ok": "Vse, kar smo preverili na tem računalniku, bo delovalo s Sloth OS.",
+  "hw.problem": "Sloth OS nima gonilnika za nekatere dele tega računalnika, zato verjetno ne bodo delovali: {parts}. Vse drugo bo.",
+  "hw.details": "Podrobnosti",
+  "hw.hide": "Skrij podrobnosti",
+  "hw.works": "deluje",
+  "hw.no_driver": "ni gonilnika",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Žično omrežje",
+  "hw.part.sound": "Zvok",
+  "hw.part.storage": "Krmilnik diska",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

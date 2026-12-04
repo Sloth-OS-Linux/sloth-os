@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS bliver installeret på partitionen {partition}.",
   "confirm.summary.manual_esp": "Opstartsfiler: på EFI-partitionen {partition} (den formateres kun, hvis den er tom).",
   "error.manual_esp": "Den valgte EFI-partition kan ikke bruges. Vælg en anden, eller opret en ny i partitionseditoren.",
-  "error.manual_small": "Den valgte systempartition er for lille. Vælg en større."
+  "error.manual_small": "Den valgte systempartition er for lille. Vælg en større.",
+  "hw.ok": "Alt, hvad vi har tjekket på denne computer, vil virke med Sloth OS.",
+  "hw.problem": "Sloth OS har ingen driver til nogle dele af denne computer, så de virker sandsynligvis ikke: {parts}. Alt andet virker.",
+  "hw.details": "Detaljer",
+  "hw.hide": "Skjul detaljer",
+  "hw.works": "virker",
+  "hw.no_driver": "ingen driver",
+  "hw.part.graphics": "Grafik",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Kablet netværk",
+  "hw.part.sound": "Lyd",
+  "hw.part.storage": "Diskcontroller",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS sa nainštaluje na oddiel {partition}.",
   "confirm.summary.manual_esp": "Zavádzacie súbory: na oddiel EFI {partition} (naformátuje sa, len ak je prázdny).",
   "error.manual_esp": "Vybraný oddiel EFI sa nedá použiť. Vyberte iný alebo vytvorte nový v editore oddielov.",
-  "error.manual_small": "Vybraný systémový oddiel je príliš malý. Vyberte väčší."
+  "error.manual_small": "Vybraný systémový oddiel je príliš malý. Vyberte väčší.",
+  "hw.ok": "Všetko, čo sme na tomto počítači skontrolovali, bude so Sloth OS fungovať.",
+  "hw.problem": "Sloth OS nemá ovládač pre niektoré časti tohto počítača, takže pravdepodobne nebudú fungovať: {parts}. Všetko ostatné áno.",
+  "hw.details": "Podrobnosti",
+  "hw.hide": "Skryť podrobnosti",
+  "hw.works": "funguje",
+  "hw.no_driver": "chýba ovládač",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Káblová sieť",
+  "hw.part.sound": "Zvuk",
+  "hw.part.storage": "Radič disku",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

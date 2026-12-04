@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS sal op die partisie {partition} geïnstalleer word.",
   "confirm.summary.manual_esp": "Selflaailêers: op die EFI-partisie {partition} (dit word net geformateer as dit leeg is).",
   "error.manual_esp": "Die gekose EFI-partisie kan nie gebruik word nie. Kies 'n ander een of skep 'n nuwe een in die partisieredigeerder.",
-  "error.manual_small": "Die gekose stelselpartisie is te klein. Kies 'n groter een."
+  "error.manual_small": "Die gekose stelselpartisie is te klein. Kies 'n groter een.",
+  "hw.ok": "Alles wat ons op hierdie rekenaar nagegaan het, sal met Sloth OS werk.",
+  "hw.problem": "Sloth OS het geen drywer vir sommige dele van hierdie rekenaar nie, dus sal hulle waarskynlik nie werk nie: {parts}. Alles anders sal werk.",
+  "hw.details": "Besonderhede",
+  "hw.hide": "Versteek besonderhede",
+  "hw.works": "werk",
+  "hw.no_driver": "geen drywer",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Bedrade netwerk",
+  "hw.part.sound": "Klank",
+  "hw.part.storage": "Skyfbeheerder",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS akan dipasang di partisi {partition}.",
   "confirm.summary.manual_esp": "Berkas boot: di partisi EFI {partition} (hanya diformat jika kosong).",
   "error.manual_esp": "Partisi EFI yang dipilih tidak dapat dipakai. Pilih yang lain atau buat yang baru di penyunting partisi.",
-  "error.manual_small": "Partisi sistem yang dipilih terlalu kecil. Pilih yang lebih besar."
+  "error.manual_small": "Partisi sistem yang dipilih terlalu kecil. Pilih yang lebih besar.",
+  "hw.ok": "Semua yang kami periksa di komputer ini akan berfungsi dengan Sloth OS.",
+  "hw.problem": "Sloth OS tidak punya driver untuk beberapa bagian komputer ini, jadi kemungkinan tidak akan berfungsi: {parts}. Selebihnya akan berfungsi.",
+  "hw.details": "Rincian",
+  "hw.hide": "Sembunyikan rincian",
+  "hw.works": "berfungsi",
+  "hw.no_driver": "tidak ada driver",
+  "hw.part.graphics": "Grafis",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Jaringan kabel",
+  "hw.part.sound": "Suara",
+  "hw.part.storage": "Pengontrol disk",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS va fi instalat pe partiția {partition}.",
   "confirm.summary.manual_esp": "Fișiere de pornire: pe partiția EFI {partition} (este formatată doar dacă e goală).",
   "error.manual_esp": "Partiția EFI aleasă nu poate fi folosită. Alege alta sau creează una nouă în editorul de partiții.",
-  "error.manual_small": "Partiția de sistem aleasă este prea mică. Alege una mai mare."
+  "error.manual_small": "Partiția de sistem aleasă este prea mică. Alege una mai mare.",
+  "hw.ok": "Tot ce am verificat la acest calculator va funcționa cu Sloth OS.",
+  "hw.problem": "Sloth OS nu are driver pentru unele componente ale acestui calculator, așa că probabil nu vor funcționa: {parts}. Restul vor funcționa.",
+  "hw.details": "Detalii",
+  "hw.hide": "Ascunde detaliile",
+  "hw.works": "funcționează",
+  "hw.no_driver": "fără driver",
+  "hw.part.graphics": "Grafică",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Rețea prin cablu",
+  "hw.part.sound": "Sunet",
+  "hw.part.storage": "Controler de disc",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Cameră"
 }

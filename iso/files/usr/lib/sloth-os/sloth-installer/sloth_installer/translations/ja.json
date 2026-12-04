@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS はパーティション {partition} にインストールされます。",
   "confirm.summary.manual_esp": "起動ファイル: EFI パーティション {partition} に置きます (空の場合のみフォーマットします)。",
   "error.manual_esp": "選択した EFI パーティションは使用できません。別のものを選ぶか、パーティションエディターで新しく作成してください。",
-  "error.manual_small": "選択したシステムパーティションが小さすぎます。もっと大きいものを選んでください。"
+  "error.manual_small": "選択したシステムパーティションが小さすぎます。もっと大きいものを選んでください。",
+  "hw.ok": "このコンピューターで確認したものはすべて Sloth OS で動作します。",
+  "hw.problem": "このコンピューターの一部の部品には Sloth OS のドライバーがないため、おそらく動作しません: {parts}。それ以外はすべて動作します。",
+  "hw.details": "詳細",
+  "hw.hide": "詳細を隠す",
+  "hw.works": "動作します",
+  "hw.no_driver": "ドライバーなし",
+  "hw.part.graphics": "グラフィックス",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "有線ネットワーク",
+  "hw.part.sound": "サウンド",
+  "hw.part.storage": "ディスクコントローラー",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "カメラ"
 }

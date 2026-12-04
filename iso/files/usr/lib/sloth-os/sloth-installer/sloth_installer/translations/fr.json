@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS sera installé sur la partition {partition}.",
   "confirm.summary.manual_esp": "Fichiers de démarrage : sur la partition EFI {partition} (elle n'est formatée que si elle est vide).",
   "error.manual_esp": "La partition EFI choisie ne peut pas être utilisée. Choisissez-en une autre ou créez-en une nouvelle dans l'éditeur de partitions.",
-  "error.manual_small": "La partition système choisie est trop petite. Choisissez-en une plus grande."
+  "error.manual_small": "La partition système choisie est trop petite. Choisissez-en une plus grande.",
+  "hw.ok": "Tout ce que nous avons vérifié sur cet ordinateur fonctionnera avec Sloth OS.",
+  "hw.problem": "Sloth OS n'a pas de pilote pour certains éléments de cet ordinateur, ils ne fonctionneront donc probablement pas : {parts}. Tout le reste fonctionnera.",
+  "hw.details": "Détails",
+  "hw.hide": "Masquer les détails",
+  "hw.works": "fonctionne",
+  "hw.no_driver": "pas de pilote",
+  "hw.part.graphics": "Graphismes",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Réseau filaire",
+  "hw.part.sound": "Son",
+  "hw.part.storage": "Contrôleur de disque",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Caméra"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS ਪਾਰਟੀਸ਼ਨ {partition} 'ਤੇ ਇੰਸਟਾਲ ਕੀਤਾ ਜਾਵੇਗਾ।",
   "confirm.summary.manual_esp": "ਬੂਟ ਫ਼ਾਈਲਾਂ: EFI ਪਾਰਟੀਸ਼ਨ {partition} 'ਤੇ (ਇਹ ਸਿਰਫ਼ ਖਾਲੀ ਹੋਣ 'ਤੇ ਫਾਰਮੈਟ ਹੁੰਦਾ ਹੈ)।",
   "error.manual_esp": "ਚੁਣਿਆ EFI ਪਾਰਟੀਸ਼ਨ ਵਰਤਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਕੋਈ ਹੋਰ ਚੁਣੋ ਜਾਂ ਪਾਰਟੀਸ਼ਨ ਸੰਪਾਦਕ ਵਿੱਚ ਨਵਾਂ ਬਣਾਓ।",
-  "error.manual_small": "ਚੁਣਿਆ ਸਿਸਟਮ ਪਾਰਟੀਸ਼ਨ ਬਹੁਤ ਛੋਟਾ ਹੈ। ਵੱਡਾ ਚੁਣੋ।"
+  "error.manual_small": "ਚੁਣਿਆ ਸਿਸਟਮ ਪਾਰਟੀਸ਼ਨ ਬਹੁਤ ਛੋਟਾ ਹੈ। ਵੱਡਾ ਚੁਣੋ।",
+  "hw.ok": "ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਅਸੀਂ ਜੋ ਵੀ ਜਾਂਚਿਆ, ਉਹ ਸਭ Sloth OS ਨਾਲ ਕੰਮ ਕਰੇਗਾ।",
+  "hw.problem": "ਇਸ ਕੰਪਿਊਟਰ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਲਈ Sloth OS ਵਿੱਚ ਕੋਈ ਡਰਾਈਵਰ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਉਹ ਸ਼ਾਇਦ ਕੰਮ ਨਹੀਂ ਕਰਨਗੇ: {parts}। ਬਾਕੀ ਸਭ ਕੰਮ ਕਰੇਗਾ।",
+  "hw.details": "ਵੇਰਵੇ",
+  "hw.hide": "ਵੇਰਵੇ ਲੁਕਾਓ",
+  "hw.works": "ਕੰਮ ਕਰਦਾ ਹੈ",
+  "hw.no_driver": "ਕੋਈ ਡਰਾਈਵਰ ਨਹੀਂ",
+  "hw.part.graphics": "ਗ੍ਰਾਫ਼ਿਕਸ",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "ਤਾਰ ਵਾਲਾ ਨੈੱਟਵਰਕ",
+  "hw.part.sound": "ਆਵਾਜ਼",
+  "hw.part.storage": "ਡਿਸਕ ਕੰਟਰੋਲਰ",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "ਕੈਮਰਾ"
 }

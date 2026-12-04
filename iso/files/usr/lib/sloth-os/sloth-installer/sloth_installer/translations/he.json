@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS יותקן במחיצה {partition}.",
   "confirm.summary.manual_esp": "קובצי אתחול: במחיצת ה־EFI ‏{partition} (היא מפורמטת רק אם היא ריקה).",
   "error.manual_esp": "לא ניתן להשתמש במחיצת ה־EFI שנבחרה. בחרו אחרת או צרו חדשה בעורך המחיצות.",
-  "error.manual_small": "מחיצת המערכת שנבחרה קטנה מדי. בחרו גדולה יותר."
+  "error.manual_small": "מחיצת המערכת שנבחרה קטנה מדי. בחרו גדולה יותר.",
+  "hw.ok": "כל מה שבדקנו במחשב הזה יעבוד עם Sloth OS.",
+  "hw.problem": "ל־Sloth OS אין מנהל התקן לחלק מרכיבי המחשב הזה, ולכן כנראה שהם לא יעבדו: {parts}. כל השאר יעבוד.",
+  "hw.details": "פרטים",
+  "hw.hide": "הסתרת הפרטים",
+  "hw.works": "עובד",
+  "hw.no_driver": "אין מנהל התקן",
+  "hw.part.graphics": "גרפיקה",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "רשת קווית",
+  "hw.part.sound": "שמע",
+  "hw.part.storage": "בקר דיסק",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "מצלמה"
 }

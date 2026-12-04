@@ -84,6 +84,8 @@ def installer_keys():
     keys |= {f"disk.beside.{p}" for p in literal(INSTALL_HELPER, "BESIDE_PROBLEMS")}
     # What the first page says about the computer (system.machine_check, "check." + id in the UI)
     keys |= {f"check.{c}" for c in literal(INSTALLER / "system.py", "CHECKS")}
+    # The parts the hardware check names (system.hardware, "hw.part." + id in the UI)
+    keys |= {f"hw.part.{p}" for p in literal(INSTALLER / "system.py", "HW_PARTS")}
     return keys | {f"disk.contents.{c}" for c in ("empty", "windows", "linux", "other")} | DESKTOP_KEYS["sloth-installer"]
 
 

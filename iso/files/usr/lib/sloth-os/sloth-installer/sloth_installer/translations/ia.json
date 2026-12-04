@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS essera installate sur le partition {partition}.",
   "confirm.summary.manual_esp": "Files de initio: sur le partition EFI {partition} (illo es formatate solmente si illo es vacue).",
   "error.manual_esp": "Le partition EFI eligite non pote esser usate. Elige un altere o crea un nove in le editor de partitiones.",
-  "error.manual_small": "Le partition de systema eligite es troppo parve. Elige un plus grande."
+  "error.manual_small": "Le partition de systema eligite es troppo parve. Elige un plus grande.",
+  "hw.ok": "Toto lo que nos verificava in iste computator functionara con Sloth OS.",
+  "hw.problem": "Sloth OS non ha un driver pro alcun partes de iste computator, dunque illos probabilemente non functionara: {parts}. Toto le resto functionara.",
+  "hw.details": "Detalios",
+  "hw.hide": "Celar le detalios",
+  "hw.works": "functiona",
+  "hw.no_driver": "nulle driver",
+  "hw.part.graphics": "Graphica",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Rete con cablo",
+  "hw.part.sound": "Sono",
+  "hw.part.storage": "Controlator de disco",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Camera"
 }

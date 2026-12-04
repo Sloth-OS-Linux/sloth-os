@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS {partition} bölümüne kurulacak.",
   "confirm.summary.manual_esp": "Önyükleme dosyaları: {partition} EFI bölümüne (yalnızca boşsa biçimlendirilir).",
   "error.manual_esp": "Seçilen EFI bölümü kullanılamıyor. Başka birini seç veya bölüm düzenleyicisinde yenisini oluştur.",
-  "error.manual_small": "Seçilen sistem bölümü çok küçük. Daha büyük birini seç."
+  "error.manual_small": "Seçilen sistem bölümü çok küçük. Daha büyük birini seç.",
+  "hw.ok": "Bu bilgisayarda kontrol ettiğimiz her şey Sloth OS ile çalışacak.",
+  "hw.problem": "Sloth OS'ta bu bilgisayarın bazı parçaları için sürücü yok, bu yüzden muhtemelen çalışmayacaklar: {parts}. Geri kalan her şey çalışacak.",
+  "hw.details": "Ayrıntılar",
+  "hw.hide": "Ayrıntıları gizle",
+  "hw.works": "çalışıyor",
+  "hw.no_driver": "sürücü yok",
+  "hw.part.graphics": "Grafik",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Kablolu ağ",
+  "hw.part.sound": "Ses",
+  "hw.part.storage": "Disk denetleyicisi",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS 將安裝到分割區 {partition}。",
   "confirm.summary.manual_esp": "開機檔案：放在 EFI 分割區 {partition}（僅在其為空時格式化）。",
   "error.manual_esp": "無法使用所選的 EFI 分割區。請選擇其他分割區，或在分割區編輯器中建立新的。",
-  "error.manual_small": "所選的系統分割區太小。請選擇更大的分割區。"
+  "error.manual_small": "所選的系統分割區太小。請選擇更大的分割區。",
+  "hw.ok": "我們檢查過的這台電腦上的所有元件都能在 Sloth OS 中正常運作。",
+  "hw.problem": "Sloth OS 沒有這台電腦某些元件的驅動程式，因此它們可能無法運作：{parts}。其他元件都能正常運作。",
+  "hw.details": "詳細資訊",
+  "hw.hide": "隱藏詳細資訊",
+  "hw.works": "正常",
+  "hw.no_driver": "無驅動程式",
+  "hw.part.graphics": "顯示卡",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "有線網路",
+  "hw.part.sound": "聲音",
+  "hw.part.storage": "磁碟控制器",
+  "hw.part.bluetooth": "藍牙",
+  "hw.part.camera": "攝影機"
 }

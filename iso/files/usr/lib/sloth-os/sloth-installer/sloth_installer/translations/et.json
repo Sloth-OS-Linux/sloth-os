@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS paigaldatakse partitsioonile {partition}.",
   "confirm.summary.manual_esp": "Käivitusfailid: EFI-partitsioonile {partition} (see vormindatakse ainult siis, kui see on tühi).",
   "error.manual_esp": "Valitud EFI-partitsiooni ei saa kasutada. Vali mõni teine või loo partitsiooniredaktoris uus.",
-  "error.manual_small": "Valitud süsteemipartitsioon on liiga väike. Vali suurem."
+  "error.manual_small": "Valitud süsteemipartitsioon on liiga väike. Vali suurem.",
+  "hw.ok": "Kõik, mida selles arvutis kontrollisime, töötab Sloth OS-iga.",
+  "hw.problem": "Sloth OS-il pole draiverit selle arvuti mõne osa jaoks, nii et need tõenäoliselt ei tööta: {parts}. Kõik muu töötab.",
+  "hw.details": "Üksikasjad",
+  "hw.hide": "Peida üksikasjad",
+  "hw.works": "töötab",
+  "hw.no_driver": "draiver puudub",
+  "hw.part.graphics": "Graafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Juhtmega võrk",
+  "hw.part.sound": "Heli",
+  "hw.part.storage": "Kettakontroller",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kaamera"
 }

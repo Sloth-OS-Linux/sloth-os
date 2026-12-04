@@ -358,3 +358,103 @@ def machine_check(firmware="/sys/firmware/efi", pci="/sys/bus/pci/devices", powe
     if secure_boot_on(firmware) and has_nvidia(pci):
         out.append({"id": "secureboot_nvidia", "level": "info"})
     return out
+
+
+# --- Will Sloth OS work on this computer? ----------------------------------------------------------------------------
+# The live system runs the same kernel, drivers and firmware as the installed one, so whether a part has a driver here
+# is whether it will work after installing. Only the parts people notice are listed (graphics, network, sound, disks,
+# Bluetooth, camera); each with its name from the hardware database, and whether a driver took it.
+# The texts are "hw.part.<id>" in the translations.
+HW_PARTS = ("graphics", "wifi", "ethernet", "sound", "storage", "bluetooth", "camera")
+# PCI class (the first four hex digits of 0xCCSSPP) -> part
+PCI_PARTS = {"0300": "graphics", "0302": "graphics", "0380": "graphics", "0280": "wifi", "0200": "ethernet",
+             "0401": "sound", "0403": "sound", "0101": "storage", "0104": "storage", "0106": "storage",
+             "0107": "storage", "0108": "storage"}
+# USB interface (class, subclass, protocol) -> part; the camera matches on class and subclass (video control)
+USB_PARTS = {("e0", "01", "01"): "bluetooth", ("0e", "01"): "camera"}
+SHORT_VENDORS = {"0x8086": "Intel", "0x1002": "AMD", "0x1022": "AMD", "0x10de": "NVIDIA", "0x10ec": "Realtek",
+                 "0x14e4": "Broadcom", "0x168c": "Qualcomm Atheros", "0x17cb": "Qualcomm", "0x14c3": "MediaTek",
+                 "0x144d": "Samsung", "0x1987": "Phison", "0x15b7": "SanDisk", "0x1c5c": "SK hynix",
+                 "0x1b4b": "Marvell", "0x1af4": "Virtio", "0x15ad": "VMware", "0x80ee": "VirtualBox"}
+
+
+def _ids_name(ids_file, vendor, device):
+    """(vendor, device) names from pci.ids / usb.ids; the device's part in [brackets] if it has one."""
+    v, d = vendor.lower().removeprefix("0x"), device.lower().removeprefix("0x")
+    vendor_name = ""
+    try:
+        with Path(ids_file).open(encoding="utf-8", errors="replace") as f:
+            in_vendor = False
+            for line in f:
+                if not line.strip() or line.startswith("#"):
+                    continue
+                if not line.startswith("\t"):
+                    if in_vendor:
+                        break
+                    in_vendor = line.lower().startswith(v + "  ")
+                    if in_vendor:
+                        vendor_name = line.split("  ", 1)[1].strip()
+                elif in_vendor and not line.startswith("\t\t") and line[1:].lower().startswith(d + "  "):
+                    name = line[1:].split("  ", 1)[1].strip()
+                    m = re.search(r"\[([^\]]+)\]", name)  # "AD106 [GeForce RTX 4060 Ti]" -> the part in brackets
+                    return vendor_name, (m.group(1) if m else name)
+    except OSError:
+        pass
+    return vendor_name, ""
+
+
+def _short_vendor(vendor_id, vendor_name):
+    if vendor_id in SHORT_VENDORS:
+        return SHORT_VENDORS[vendor_id]
+    m = re.search(r"\[([^\]]+)\]", vendor_name)
+    return m.group(1) if m else vendor_name.split(" ")[0].rstrip(",") if vendor_name else ""
+
+
+def _label(vendor, name):
+    return f"{vendor} {name}".strip() if vendor and vendor.lower() not in name.lower() else (name or vendor)
+
+
+def hardware(pci="/sys/bus/pci/devices", usb="/sys/bus/usb/devices", net="/sys/class/net",
+             hwdata="/usr/share/hwdata", firmware="/sys/firmware/efi"):
+    """[{"id": part, "name": what it is, "ok": whether it has a driver}], in the order of HW_PARTS."""
+    found = []
+    try:
+        pci_devices = sorted(Path(pci).iterdir())
+    except OSError:
+        pci_devices = []
+    wireless = False
+    try:
+        wireless = any((n / "wireless").is_dir() or (n / "phy80211").exists() for n in Path(net).iterdir())
+    except OSError:
+        pass
+    for dev in pci_devices:
+        part = PCI_PARTS.get(_read(dev / "class").removeprefix("0x")[:4])
+        if not part:
+            continue
+        vendor, device = _read(dev / "vendor"), _read(dev / "device")
+        vendor_name, name = _ids_name(Path(hwdata) / "pci.ids", vendor, device)
+        ok = (dev / "driver").exists()
+        if part == "wifi":
+            ok = ok and wireless           # a driver without its firmware makes no Wi-Fi either
+        if part == "graphics" and vendor == "0x10de" and not ok and secure_boot_on(firmware):
+            ok = True                      # the NVIDIA driver waits for the Secure Boot key (check.secureboot_nvidia)
+        found.append({"id": part, "name": _label(_short_vendor(vendor, vendor_name), name), "ok": ok})
+    try:
+        interfaces = sorted(p for p in Path(usb).iterdir() if ":" in p.name)
+    except OSError:
+        interfaces = []
+    seen = set()
+    for iface in interfaces:
+        cls = (_read(iface / "bInterfaceClass"), _read(iface / "bInterfaceSubClass"),
+               _read(iface / "bInterfaceProtocol"))
+        part = USB_PARTS.get(cls) or USB_PARTS.get(cls[:2])
+        dev = iface.parent if iface.parent.name != Path(usb).name else Path(usb) / iface.name.split(":")[0]
+        if not part or (part, dev.name) in seen:
+            continue
+        seen.add((part, dev.name))
+        name = _read(dev / "product")
+        if not name:
+            vendor_name, name = _ids_name(Path(hwdata) / "usb.ids", _read(dev / "idVendor"), _read(dev / "idProduct"))
+            name = _label(_short_vendor("", vendor_name), name) if name else ""
+        found.append({"id": part, "name": name, "ok": (iface / "driver").exists()})
+    return sorted(found, key=lambda p: HW_PARTS.index(p["id"]))

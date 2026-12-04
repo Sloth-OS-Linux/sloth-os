@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS {partition} পার্টিশনে ইনস্টল করা হবে।",
   "confirm.summary.manual_esp": "বুট ফাইল: EFI পার্টিশন {partition}-এ (শুধু খালি থাকলে ফরম্যাট করা হয়)।",
   "error.manual_esp": "বেছে নেওয়া EFI পার্টিশন ব্যবহার করা যাবে না। অন্য একটি বেছে নিন বা পার্টিশন সম্পাদকে নতুন একটি তৈরি করুন।",
-  "error.manual_small": "বেছে নেওয়া সিস্টেম পার্টিশন খুব ছোট। বড় একটি বেছে নিন।"
+  "error.manual_small": "বেছে নেওয়া সিস্টেম পার্টিশন খুব ছোট। বড় একটি বেছে নিন।",
+  "hw.ok": "এই কম্পিউটারে আমরা যা কিছু পরীক্ষা করেছি, সবই Sloth OS-এ কাজ করবে।",
+  "hw.problem": "এই কম্পিউটারের কিছু অংশের জন্য Sloth OS-এ কোনো ড্রাইভার নেই, তাই সেগুলো সম্ভবত কাজ করবে না: {parts}। বাকি সব কাজ করবে।",
+  "hw.details": "বিস্তারিত",
+  "hw.hide": "বিস্তারিত লুকান",
+  "hw.works": "কাজ করে",
+  "hw.no_driver": "ড্রাইভার নেই",
+  "hw.part.graphics": "গ্রাফিক্স",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "তারযুক্ত নেটওয়ার্ক",
+  "hw.part.sound": "শব্দ",
+  "hw.part.storage": "ডিস্ক কন্ট্রোলার",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "ক্যামেরা"
 }

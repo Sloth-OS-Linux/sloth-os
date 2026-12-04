@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS bus įdiegta į skaidinį {partition}.",
   "confirm.summary.manual_esp": "Paleidimo failai: į EFI skaidinį {partition} (jis formatuojamas tik jei tuščias).",
   "error.manual_esp": "Pasirinkto EFI skaidinio naudoti negalima. Pasirinkite kitą arba sukurkite naują skaidinių rengyklėje.",
-  "error.manual_small": "Pasirinktas sistemos skaidinys per mažas. Pasirinkite didesnį."
+  "error.manual_small": "Pasirinktas sistemos skaidinys per mažas. Pasirinkite didesnį.",
+  "hw.ok": "Viskas, ką patikrinome šiame kompiuteryje, veiks su Sloth OS.",
+  "hw.problem": "Sloth OS neturi tvarkyklės kai kurioms šio kompiuterio dalims, todėl jos greičiausiai neveiks: {parts}. Visa kita veiks.",
+  "hw.details": "Išsamiau",
+  "hw.hide": "Slėpti išsamią informaciją",
+  "hw.works": "veikia",
+  "hw.no_driver": "nėra tvarkyklės",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Laidinis tinklas",
+  "hw.part.sound": "Garsas",
+  "hw.part.storage": "Disko valdiklis",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

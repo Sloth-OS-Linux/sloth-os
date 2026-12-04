@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS vert installert på partisjonen {partition}.",
   "confirm.summary.manual_esp": "Oppstartsfiler: på EFI-partisjonen {partition} (han vert berre formatert om han er tom).",
   "error.manual_esp": "Den valde EFI-partisjonen kan ikkje brukast. Vel ein annan, eller lag ein ny i partisjonsredigeraren.",
-  "error.manual_small": "Den valde systempartisjonen er for lita. Vel ein større."
+  "error.manual_small": "Den valde systempartisjonen er for lita. Vel ein større.",
+  "hw.ok": "Alt vi har sjekka på denne datamaskina, kjem til å verke med Sloth OS.",
+  "hw.problem": "Sloth OS har ingen drivar for nokre delar av denne datamaskina, så dei verkar truleg ikkje: {parts}. Alt anna verkar.",
+  "hw.details": "Detaljar",
+  "hw.hide": "Skjul detaljar",
+  "hw.works": "verkar",
+  "hw.no_driver": "ingen drivar",
+  "hw.part.graphics": "Grafikk",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Kabla nettverk",
+  "hw.part.sound": "Lyd",
+  "hw.part.storage": "Diskkontroller",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

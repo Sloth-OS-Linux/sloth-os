@@ -49,10 +49,27 @@ from a terminal must also work from a GUI.
         above the button, and the first OCR reading only saw that one, so it clicked the text. Now every reading's
         hits count (the lowest wins). Run 45805425140: the live system switched off at once after the click, the
         whole test took 15 min
-- [ ] **A hardware compatibility check** (the user: yes, but in what form? Like the "Can you run it" checkers for
+- [x] **A hardware compatibility check** (the user: yes, but in what form? Like the "Can you run it" checkers for
   games: a scan of this computer that says whether Sloth OS will run on it; not sure users want it). Which Wi-Fi
   card, graphics card, fingerprint reader works; later also from users' reports (with permission) through the
-  knowledge service. Form to decide before building
+  knowledge service. Form chosen (the user, 2026-12-04): in the installer. Done 2026-12-04 (test branch): the
+  installer's first page says whether everything on this computer will work (system.hardware). The live system has
+  the installed one's kernel, drivers and firmware, so a part with a driver there works after installing: graphics,
+  Wi-Fi (also needs its wireless interface: a driver without firmware is no Wi-Fi), wired network, sound, disk
+  controller (PCI), Bluetooth and camera (USB), named from pci.ids / usb.ids. A green line when all work, a yellow
+  one naming the parts without a driver; "Details" lists every part. An NVIDIA card waiting for the Secure Boot key
+  counts as working (check.secureboot_nvidia says the step). Tests: tools/tests/test_machine_check.py (14), offscreen
+  pictures in English and Hungarian. 13 texts, 50 languages
+  - [ ] Later, if wanted: the fingerprint reader (needs libfprint's device list), and users' reports (knowledge
+        service) for parts that have a driver but still misbehave
+  - [ ] On the HP / a real machine: the line on the installer's first page and its details
+- [x] **Everyday programs in Sloth Welcome** (the user, 2026-12-04: a calculator was missing; a page saying that
+  everything the system does not need was left out, with the same tiles as the other app pages). Done 2026-12-04
+  (test branch): the "Everyday tools" category, right after the browsers: KCalc, Gwenview, Okular, KolourPaint,
+  KClock, KWeather, Kamoso, KRecorder, Foliate, KPatience, KMines (KDE's own, from Flathub; icons from Flathub's
+  metadata, NOTICE). Its text says the system ships only what it needs and that these can be put back from here;
+  Sloth Welcome can be opened again any time from the Start menu. 13 texts, 50 languages
+  - [ ] On the HP: Sloth Welcome from the Start menu, the page, install KCalc, it opens
 - [x] **Website guides for the new things:** the PIN in the TPM, Driver options, the two sharing switches (only if
   there is a 2.1 release; not sure yet, 2026-11-26)
 - ~~Early access for users (a Sloth Center switch for the test branch)~~: not wanted (the user, 2026-11-26)

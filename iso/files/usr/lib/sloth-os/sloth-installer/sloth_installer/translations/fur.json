@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS al vignarà instalât su la partizion {partition}.",
   "confirm.summary.manual_esp": "Files di inviament: su la partizion EFI {partition} (e ven formatade dome se e je vueide).",
   "error.manual_esp": "La partizion EFI sielte no pues jessi doprade. Sielç une altre o cree une gnove tal editôr des partizions.",
-  "error.manual_small": "La partizion di sisteme sielte e je masse piçule. Sielç une plui grande."
+  "error.manual_small": "La partizion di sisteme sielte e je masse piçule. Sielç une plui grande.",
+  "hw.ok": "Dut ce che o vin controlât su chest computer al funzionarà cun Sloth OS.",
+  "hw.problem": "Sloth OS nol à il driver par cualchi part di chest computer, duncje probabilmentri no funzionaran: {parts}. Dut il rest sì.",
+  "hw.details": "Detais",
+  "hw.hide": "Plate i detais",
+  "hw.works": "al funzione",
+  "hw.no_driver": "nissun driver",
+  "hw.part.graphics": "Grafiche",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Rêt cul fîl",
+  "hw.part.sound": "Sun",
+  "hw.part.storage": "Controlôr dal disc",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Fotocjamare"
 }

@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS ຈະຖືກຕິດຕັ້ງໃສ່ພາທິຊັນ {partition}.",
   "confirm.summary.manual_esp": "ໄຟລ໌ບູດ: ໃສ່ພາທິຊັນ EFI {partition} (ຈະຟໍແມັດສະເພາະເມື່ອມັນຫວ່າງເປົ່າ).",
   "error.manual_esp": "ບໍ່ສາມາດໃຊ້ພາທິຊັນ EFI ທີ່ເລືອກໄດ້. ເລືອກອັນອື່ນ ຫຼື ສ້າງອັນໃໝ່ໃນຕົວແກ້ໄຂພາທິຊັນ.",
-  "error.manual_small": "ພາທິຊັນລະບົບທີ່ເລືອກນ້ອຍເກີນໄປ. ເລືອກອັນທີ່ໃຫຍ່ກວ່າ."
+  "error.manual_small": "ພາທິຊັນລະບົບທີ່ເລືອກນ້ອຍເກີນໄປ. ເລືອກອັນທີ່ໃຫຍ່ກວ່າ.",
+  "hw.ok": "ທຸກຢ່າງທີ່ພວກເຮົາກວດໃນຄອມພິວເຕີນີ້ຈະເຮັດວຽກກັບ Sloth OS.",
+  "hw.problem": "Sloth OS ບໍ່ມີໄດຣເວີສຳລັບບາງສ່ວນຂອງຄອມພິວເຕີນີ້, ສະນັ້ນມັນອາດຈະບໍ່ເຮັດວຽກ: {parts}. ສ່ວນອື່ນທັງໝົດຈະເຮັດວຽກ.",
+  "hw.details": "ລາຍລະອຽດ",
+  "hw.hide": "ເຊື່ອງລາຍລະອຽດ",
+  "hw.works": "ເຮັດວຽກ",
+  "hw.no_driver": "ບໍ່ມີໄດຣເວີ",
+  "hw.part.graphics": "ກຣາຟິກ",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "ເຄືອຂ່າຍມີສາຍ",
+  "hw.part.sound": "ສຽງ",
+  "hw.part.storage": "ຕົວຄວບຄຸມດິສກ໌",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "ກ້ອງ"
 }

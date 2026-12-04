@@ -150,5 +150,18 @@
   "confirm.manual.text": "A Sloth OS a(z) {partition} partícióra kerül.",
   "confirm.summary.manual_esp": "Indítófájlok: a(z) {partition} EFI partícióra (csak akkor formázzuk, ha üres).",
   "error.manual_esp": "A kiválasztott EFI partíció nem használható. Válassz másikat, vagy hozz létre újat a partíciókezelőben.",
-  "error.manual_small": "A kiválasztott rendszerpartíció túl kicsi. Válassz nagyobbat."
+  "error.manual_small": "A kiválasztott rendszerpartíció túl kicsi. Válassz nagyobbat.",
+  "hw.ok": "Minden, amit ezen a gépen megnéztünk, működni fog a Sloth OS-sel.",
+  "hw.problem": "A gép néhány részéhez nincs meghajtó a Sloth OS-ben, ezért ezek valószínűleg nem fognak működni: {parts}. Minden más igen.",
+  "hw.details": "Részletek",
+  "hw.hide": "Részletek elrejtése",
+  "hw.works": "működik",
+  "hw.no_driver": "nincs meghajtó",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Vezetékes hálózat",
+  "hw.part.sound": "Hang",
+  "hw.part.storage": "Lemezvezérlő",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

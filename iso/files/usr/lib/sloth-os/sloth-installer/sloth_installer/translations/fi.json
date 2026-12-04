@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS asennetaan osiolle {partition}.",
   "confirm.summary.manual_esp": "Käynnistystiedostot: EFI-osiolle {partition} (se alustetaan vain, jos se on tyhjä).",
   "error.manual_esp": "Valittua EFI-osiota ei voi käyttää. Valitse toinen tai luo uusi osioeditorissa.",
-  "error.manual_small": "Valittu järjestelmäosio on liian pieni. Valitse suurempi."
+  "error.manual_small": "Valittu järjestelmäosio on liian pieni. Valitse suurempi.",
+  "hw.ok": "Kaikki, mitä tarkistimme tästä tietokoneesta, toimii Sloth OS:n kanssa.",
+  "hw.problem": "Sloth OS:ssä ei ole ajuria joillekin tämän tietokoneen osille, joten ne eivät luultavasti toimi: {parts}. Kaikki muu toimii.",
+  "hw.details": "Lisätiedot",
+  "hw.hide": "Piilota lisätiedot",
+  "hw.works": "toimii",
+  "hw.no_driver": "ei ajuria",
+  "hw.part.graphics": "Näytönohjain",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Langallinen verkko",
+  "hw.part.sound": "Ääni",
+  "hw.part.storage": "Levyohjain",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

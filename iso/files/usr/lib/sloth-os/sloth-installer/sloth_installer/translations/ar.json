@@ -150,5 +150,18 @@
   "confirm.manual.text": "سيُثبَّت Sloth OS على القسم {partition}.",
   "confirm.summary.manual_esp": "ملفات الإقلاع: على قسم EFI {partition} (لا يُهيَّأ إلا إذا كان فارغًا).",
   "error.manual_esp": "لا يمكن استخدام قسم EFI المختار. اختر قسمًا آخر أو أنشئ قسمًا جديدًا في محرر الأقسام.",
-  "error.manual_small": "قسم النظام المختار صغير جدًا. اختر قسمًا أكبر."
+  "error.manual_small": "قسم النظام المختار صغير جدًا. اختر قسمًا أكبر.",
+  "hw.ok": "كل ما فحصناه في هذا الحاسوب سيعمل مع Sloth OS.",
+  "hw.problem": "لا يوجد في Sloth OS تعريف لبعض أجزاء هذا الحاسوب، لذلك على الأرجح لن تعمل: {parts}. وكل ما عدا ذلك سيعمل.",
+  "hw.details": "التفاصيل",
+  "hw.hide": "إخفاء التفاصيل",
+  "hw.works": "يعمل",
+  "hw.no_driver": "لا يوجد تعريف",
+  "hw.part.graphics": "الرسوميات",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "الشبكة السلكية",
+  "hw.part.sound": "الصوت",
+  "hw.part.storage": "متحكم القرص",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "الكاميرا"
 }

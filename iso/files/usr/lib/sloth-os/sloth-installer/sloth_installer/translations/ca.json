@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS s'instal·larà a la partició {partition}.",
   "confirm.summary.manual_esp": "Fitxers d'arrencada: a la partició EFI {partition} (només es formata si és buida).",
   "error.manual_esp": "No es pot fer servir la partició EFI triada. Trieu-ne una altra o creeu-ne una de nova a l'editor de particions.",
-  "error.manual_small": "La partició del sistema triada és massa petita. Trieu-ne una de més gran."
+  "error.manual_small": "La partició del sistema triada és massa petita. Trieu-ne una de més gran.",
+  "hw.ok": "Tot el que hem comprovat en aquest ordinador funcionarà amb Sloth OS.",
+  "hw.problem": "Sloth OS no té controlador per a algunes parts d'aquest ordinador, així que probablement no funcionaran: {parts}. Tota la resta sí.",
+  "hw.details": "Detalls",
+  "hw.hide": "Amaga els detalls",
+  "hw.works": "funciona",
+  "hw.no_driver": "sense controlador",
+  "hw.part.graphics": "Gràfics",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Xarxa per cable",
+  "hw.part.sound": "So",
+  "hw.part.storage": "Controlador de disc",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Càmera"
 }

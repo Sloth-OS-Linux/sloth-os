@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS bit će instaliran na particiju {partition}.",
   "confirm.summary.manual_esp": "Datoteke za pokretanje: na EFI particiju {partition} (formatira se samo ako je prazna).",
   "error.manual_esp": "Odabrana EFI particija ne može se upotrijebiti. Odaberite drugu ili stvorite novu u uređivaču particija.",
-  "error.manual_small": "Odabrana sistemska particija je premala. Odaberite veću."
+  "error.manual_small": "Odabrana sistemska particija je premala. Odaberite veću.",
+  "hw.ok": "Sve što smo provjerili na ovom računalu radit će sa Sloth OS-om.",
+  "hw.problem": "Sloth OS nema upravljački program za neke dijelove ovog računala, pa oni vjerojatno neće raditi: {parts}. Sve ostalo hoće.",
+  "hw.details": "Pojedinosti",
+  "hw.hide": "Sakrij pojedinosti",
+  "hw.works": "radi",
+  "hw.no_driver": "nema upravljačkog programa",
+  "hw.part.graphics": "Grafika",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Žičana mreža",
+  "hw.part.sound": "Zvuk",
+  "hw.part.storage": "Kontroler diska",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Kamera"
 }

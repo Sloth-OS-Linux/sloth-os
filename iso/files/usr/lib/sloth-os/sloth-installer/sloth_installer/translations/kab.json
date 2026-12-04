@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS ad yettwasebded ɣef uḥric {partition}.",
   "confirm.summary.manual_esp": "Ifuyla n usekker: ɣef uḥric EFI {partition} (ad yettwamsel kan ma yella d ilem).",
   "error.manual_esp": "Aḥric EFI yettwafernen ur yezmir ara ad yettwaseqdec. Fren wayeḍ neɣ snulfu-d amaynut deg umaẓrag n yiḥricen.",
-  "error.manual_small": "Aḥric n unagraw yettwafernen meẓẓi aṭas. Fren win meqqren."
+  "error.manual_small": "Aḥric n unagraw yettwafernen meẓẓi aṭas. Fren win meqqren.",
+  "hw.ok": "Akk ayen i nesneqdec deg uselkim-a ad iteddu s Sloth OS.",
+  "hw.problem": "Sloth OS ur yesɛi ara anuḍaf i kra n yiḥricen n uselkim-a, ihi ahat ur teddun ara: {parts}. Ayen nniḍen akk ad iteddu.",
+  "hw.details": "Talqayt",
+  "hw.hide": "Ffer talqayt",
+  "hw.works": "iteddu",
+  "hw.no_driver": "ulac anuḍaf",
+  "hw.part.graphics": "Udlif",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "Aẓeṭṭa s lxiḍ",
+  "hw.part.sound": "Imesli",
+  "hw.part.storage": "Asenqad n uḍebsi",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Takamiṛat"
 }

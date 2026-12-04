@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS wordt geïnstalleerd op de partitie {partition}.",
   "confirm.summary.manual_esp": "Opstartbestanden: op de EFI-partitie {partition} (die wordt alleen geformatteerd als ze leeg is).",
   "error.manual_esp": "De gekozen EFI-partitie kan niet worden gebruikt. Kies een andere of maak een nieuwe in de partitie-editor.",
-  "error.manual_small": "De gekozen systeempartitie is te klein. Kies een grotere."
+  "error.manual_small": "De gekozen systeempartitie is te klein. Kies een grotere.",
+  "hw.ok": "Alles wat we op deze computer hebben gecontroleerd, werkt met Sloth OS.",
+  "hw.problem": "Sloth OS heeft voor sommige onderdelen van deze computer geen stuurprogramma, dus die werken waarschijnlijk niet: {parts}. De rest wel.",
+  "hw.details": "Details",
+  "hw.hide": "Details verbergen",
+  "hw.works": "werkt",
+  "hw.no_driver": "geen stuurprogramma",
+  "hw.part.graphics": "Grafisch",
+  "hw.part.wifi": "Wifi",
+  "hw.part.ethernet": "Bekabeld netwerk",
+  "hw.part.sound": "Geluid",
+  "hw.part.storage": "Schijfcontroller",
+  "hw.part.bluetooth": "Bluetooth",
+  "hw.part.camera": "Camera"
 }

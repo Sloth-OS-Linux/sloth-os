@@ -150,5 +150,18 @@
   "confirm.manual.text": "Sloth OS 将安装到分区 {partition}。",
   "confirm.summary.manual_esp": "启动文件：放在 EFI 分区 {partition}（仅在其为空时格式化）。",
   "error.manual_esp": "无法使用所选的 EFI 分区。请选择其他分区，或在分区编辑器中新建一个。",
-  "error.manual_small": "所选的系统分区太小。请选择更大的分区。"
+  "error.manual_small": "所选的系统分区太小。请选择更大的分区。",
+  "hw.ok": "我们检查过的这台电脑上的所有部件都能在 Sloth OS 中正常工作。",
+  "hw.problem": "Sloth OS 没有这台电脑某些部件的驱动程序，因此它们可能无法工作：{parts}。其他部件都能正常工作。",
+  "hw.details": "详细信息",
+  "hw.hide": "隐藏详细信息",
+  "hw.works": "正常",
+  "hw.no_driver": "无驱动程序",
+  "hw.part.graphics": "显卡",
+  "hw.part.wifi": "Wi-Fi",
+  "hw.part.ethernet": "有线网络",
+  "hw.part.sound": "声音",
+  "hw.part.storage": "磁盘控制器",
+  "hw.part.bluetooth": "蓝牙",
+  "hw.part.camera": "摄像头"
 }
