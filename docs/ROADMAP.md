@@ -5,6 +5,14 @@ from a terminal must also work from a GUI.
 
 ## Where we are
 
+### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
+On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
+tests below pass (the user tests when they feel like it):
+- [ ] UMU-Proton 11 + steamrt4 (below, "UMU-Proton 11 bundled"): a Windows program, Battle.net, an .exe offline
+- [ ] The Everyday tools page in Sloth Welcome (below): install KCalc, it opens
+- [ ] The installer's hardware check (below): the first page and its details on the HP, from a new ISO
+- [ ] At the release: whats_new.NOTES lines, the website (FAQ / guides), release notes docs/releases/2.2.md
+
 ### Sloth OS 2.1 (planned 2026-11-27): the test branch's features since 2.0, after a test on the HP
 - [x] The HP back on the test branch (`rpm-ostree rebase ostree-image-signed:docker://ghcr.io/sloth-os-linux/sloth-os:br-test_chunked-oci-44`, restart)
 - [x] Found on the HP (2026-11-27): the PIN worked on the lock screen but not on the sign-in screen ("wrong
@@ -68,7 +76,9 @@ from a terminal must also work from a GUI.
   (test branch): the "Everyday tools" category, right after the browsers: KCalc, Gwenview, Okular, KolourPaint,
   KClock, KWeather, Kamoso, KRecorder, Foliate, KPatience, KMines (KDE's own, from Flathub; icons from Flathub's
   metadata, NOTICE). Its text says the system ships only what it needs and that these can be put back from here;
-  Sloth Welcome can be opened again any time from the Start menu. 13 texts, 50 languages
+  Sloth Welcome can be opened again any time from the Start menu. 13 texts, 50 languages. Tried for real
+  (tools/tests/welcome_install_test.py, in the image): Sloth Welcome's own installer put all 11 on in 77 s, it sees
+  them as installed, and all 11 start
   - [ ] On the HP: Sloth Welcome from the Start menu, the page, install KCalc, it opens
 - [x] **UMU-Proton 11 bundled** (the user, 2026-12-04: "check first that it works well"). umu-launcher 1.4.4 is still
   the newest (its next release brings the Fedora 45 package, #739, and resumed Proton downloads, #745). UMU-Proton
