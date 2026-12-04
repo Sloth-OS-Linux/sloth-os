@@ -10,7 +10,6 @@ set -euo pipefail
 SRC="${SLOTH_RUNTIME_SRC:-/usr/share/sloth-os/windows-runtime}"
 DATA="${XDG_DATA_HOME:-$HOME/.local/share}"
 COMPAT="$DATA/Steam/compatibilitytools.d"
-RUNTIME="$DATA/umu/steamrt3"
 
 [[ -d "$SRC" ]] || exit 0
 
@@ -36,26 +35,33 @@ if ! compgen -G "$COMPAT/UMU-Proton-*/proton" >/dev/null; then
     done
 fi
 
-# Runtime: if there is no finished copy (umu looks at the .installed.ok marker file; older umu installed without a
+# Runtime: each bundled one (steamrt3 for UMU-Proton 10, steamrt4 for 11; the Proton's toolmanifest.vdf says which),
+# if there is no finished copy of it (umu looks at the .installed.ok marker file; older umu installed without a
 # marker file, which is fine too if the platform folder exists). An unfinished, empty folder is replaced
-if [[ ! -f "$RUNTIME/.installed.ok" ]] && ! compgen -G "$RUNTIME/sniper_platform_*" >/dev/null; then
+for src in "$SRC"/steamrt*; do
+    [[ -d $src ]] || continue
+    name="$(basename "$src")"
+    RUNTIME="$DATA/umu/$name"
+    if [[ -f "$RUNTIME/.installed.ok" ]] || compgen -G "$RUNTIME/*_platform_*" >/dev/null; then
+        continue
+    fi
     mkdir -p "$DATA/umu"
-    if [[ $LIVE == 1 && -w "$SRC/steamrt3" ]]; then
+    if [[ $LIVE == 1 && -w "$src" ]]; then
         # the same marks as a copy gets, written into the bundled one (the live /usr is in memory too, but only
         # these few bytes change there)
-        ln -sfn _v2-entry-point "$SRC/steamrt3/umu"
-        echo ok > "$SRC/steamrt3/.installed.ok"
+        ln -sfn _v2-entry-point "$src/umu"
+        echo ok > "$src/.installed.ok"
         rm -rf "$RUNTIME"
-        ln -sfn "$SRC/steamrt3" "$RUNTIME"
-        echo "Runtime linked in (live system)"
-        exit 0
+        ln -sfn "$src" "$RUNTIME"
+        echo "Runtime linked in (live system): $name"
+        continue
     fi
     tmp="$(mktemp -d "$DATA/umu/.sloth-seed.XXXXXX")"
-    cp -a --reflink=auto "$SRC/steamrt3" "$tmp/"
-    ln -sfn _v2-entry-point "$tmp/steamrt3/umu"
-    echo ok > "$tmp/steamrt3/.installed.ok"
+    cp -a --reflink=auto "$src" "$tmp/"
+    ln -sfn _v2-entry-point "$tmp/$name/umu"
+    echo ok > "$tmp/$name/.installed.ok"
     rm -rf "$RUNTIME"
-    mv "$tmp/steamrt3" "$RUNTIME"
+    mv "$tmp/$name" "$RUNTIME"
     rmdir "$tmp"
-    echo "Runtime copied in: $(grep -m1 -o 'sniper_platform_[0-9.]*' "$RUNTIME/VERSIONS.txt" || echo steamrt3)"
-fi
+    echo "Runtime copied in: $(grep -m1 -o '[a-z0-9]*_platform_[0-9.]*' "$RUNTIME/VERSIONS.txt" || echo "$name")"
+done

@@ -70,6 +70,20 @@ from a terminal must also work from a GUI.
   metadata, NOTICE). Its text says the system ships only what it needs and that these can be put back from here;
   Sloth Welcome can be opened again any time from the Start menu. 13 texts, 50 languages
   - [ ] On the HP: Sloth Welcome from the Start menu, the page, install KCalc, it opens
+- [x] **UMU-Proton 11 bundled** (the user, 2026-12-04: "check first that it works well"). umu-launcher 1.4.4 is still
+  the newest (its next release brings the Fedora 45 package, #739, and resumed Proton downloads, #745). UMU-Proton
+  11.0-2e (2026-11-18) needs another runtime than 10: steamrt4 (toolmanifest require_tool_appid 4183110), not
+  steamrt3; its archive and folder are named <version>-x86_64 (umu keeps that name too). Tried in the image with
+  tools/tests/proton_runtime_test.sh before the change: a Windows program offline 10 s (Proton 10: 23 s), wineboot
+  --init without a display as windows-prepare runs it 24 s (22 s), vcrun2022 through winetricks 32 s (32 s). One
+  difference: without any display Proton 11 does not finish a program (10 did); on the desktop there is always one,
+  and the only display-less run (windows-prepare's wineboot) works. Done (test branch): windows-runtime.sh bundles
+  UMU-Proton-11.0-2e + steamrt4 4.0.20261110 (it checks the manifest asks for the bundled runtime);
+  windows-runtime-seed copies in every bundled runtime; the .exe handler (sloth_exe/backend.py) picks the newest
+  Proton whose runtime is there. That was a bug already: a Proton 11 umu downloaded in the background whose steamrt4
+  did not arrive stopped every .exe offline ("An internet connection is required to setup umu", seen in the test).
+  Tests: test_proton_pick.py (7), test_runtime_seed.py, test_apps.py
+  - [ ] On the HP: a Windows program (and Battle.net) after the update; an .exe with the network off
 - [x] **Website guides for the new things:** the PIN in the TPM, Driver options, the two sharing switches (only if
   there is a 2.1 release; not sure yet, 2026-11-26)
 - ~~Early access for users (a Sloth Center switch for the test branch)~~: not wanted (the user, 2026-11-26)
