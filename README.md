@@ -17,10 +17,10 @@ installer ISO is hosted on [SourceForge](https://sourceforge.net/projects/sloth-
 **Wiki: [github.com/Sloth-OS-Linux/sloth-os/wiki](https://github.com/Sloth-OS-Linux/sloth-os/wiki)**: installation, Sloth Center,
 updates, games, troubleshooting, and the extras (wallpapers, logos, color schemes) to download.
 
-**Current release: Sloth OS 2.1** (November 2026). Machines already running Sloth OS get it as a normal
-update. Download: [sloth-os-2.1-x86_64.iso](https://sourceforge.net/projects/sloth-os/files/2.1/sloth-os-2.1-x86_64.iso/download) (5.4 GB, also as a
-[torrent](https://sourceforge.net/projects/sloth-os/files/2.1/sloth-os-2.1-x86_64.iso.torrent/download)), SHA-256 `423b0c8c6b58e28db20fba3a0ce9b98ea358117db394bb55ec8b4617875c8671`. What changed:
-[release notes](#release-notes) below (also in [docs/releases/2.1.md](docs/releases/2.1.md)).
+**Current release: Sloth OS 2.2** (December 2026). Machines already running Sloth OS get it as a normal
+update. Download: [sloth-os-2.2-x86_64.iso](https://sourceforge.net/projects/sloth-os/files/2.2/sloth-os-2.2-x86_64.iso/download) (5.4 GB, also as a
+[torrent](https://sourceforge.net/projects/sloth-os/files/2.2/sloth-os-2.2-x86_64.iso.torrent/download)), SHA-256 `616befe5cada56fde50cc324c087682b1cda52755e4112a7acef359ba6ccf703`. What changed:
+[release notes](#release-notes) below (also in [docs/releases/2.2.md](docs/releases/2.2.md)).
 
 ## What Sloth OS can do
 

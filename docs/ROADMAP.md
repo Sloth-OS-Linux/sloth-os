@@ -13,7 +13,9 @@ tests below pass (the user tests when they feel like it):
 - [x] The installer's hardware check (below): on the HP from a new ISO (2026-12-05): all six parts named right and
       working (Intel UHD Graphics, Intel AX201 CNVi Wi-Fi and Bluetooth, Intel HD Audio, Samsung 980 NVMe, HP HD
       Camera), and the on-battery warning. In a VM QEMU's graphics card had no name ("Graphics:"), fixed (a6f3873a)
-- [ ] At the release: whats_new.NOTES lines, the website (FAQ / guides), release notes docs/releases/2.2.md
+- [x] Released 2026-12-06: main 2b0db80c (CI green), the ISO from :latest (its GUI install test green; sha256
+      616befe5…, image.conf :latest, MBR), SourceForge 2.2/, website, wiki (release history, installer, Everyday tools,
+      Proton 11), GitHub release, Discussions post
 
 ### Sloth OS 2.1 (planned 2026-11-27): the test branch's features since 2.0, after a test on the HP
 - [x] The HP back on the test branch (`rpm-ostree rebase ostree-image-signed:docker://ghcr.io/sloth-os-linux/sloth-os:br-test_chunked-oci-44`, restart)
