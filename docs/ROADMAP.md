@@ -8,8 +8,8 @@ from a terminal must also work from a GUI.
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):
-- [ ] UMU-Proton 11 + steamrt4 (below, "UMU-Proton 11 bundled"): a Windows program, Battle.net, an .exe offline
-- [ ] The Everyday tools page in Sloth Welcome (below): install KCalc, it opens
+- [x] UMU-Proton 11 + steamrt4 (below, "UMU-Proton 11 bundled"): a Windows program, Battle.net, an .exe offline (the HP, the user, by 2026-12-05)
+- [x] The Everyday tools page in Sloth Welcome (below): install KCalc, it opens (the HP, the user, by 2026-12-05)
 - [ ] The installer's hardware check (below): the first page and its details on the HP, from a new ISO
 - [ ] At the release: whats_new.NOTES lines, the website (FAQ / guides), release notes docs/releases/2.2.md
 
