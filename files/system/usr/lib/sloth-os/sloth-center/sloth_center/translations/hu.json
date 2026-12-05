@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Minden frissítés egy helyen: a Windows-programok frissítései is a Frissítések oldalon vannak.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "A PIN-t a gép biztonsági chipje (TPM) őrzi, és bejelentkezéskor a mentett jelszavaidat is megnyithatja, mint a Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Illesztőprogram-beállítások a Speciális beállításokban: az erre a gépre ismert javítások és a saját beállításaid.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Más játékosok javításai a Steam-játékokhoz is, azzal együtt, hány játékosnak és mikor segítettek."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Más játékosok javításai a Steam-játékokhoz is, azzal együtt, hány játékosnak és mikor segítettek.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "A Windows-programok és -játékok az újabb Proton 11-gyel futnak, ami már a rendszerben van, így internet nélkül is elindulnak.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Hétköznapi eszközök a Sloth Welcome-ban: számológép, fotónézegető, PDF-olvasó, rajzprogram és még több, ha szeretnéd őket.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "A telepítő megnézi, működni fog-e a gép grafikája, Wi-Fi-je, hangja, lemeze, Bluetooth-a és kamerája, és figyelmeztet, ha akkumulátorról megy."
 }

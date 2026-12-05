@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Të gjitha përditësimet në një vend: edhe përditësimet e programeve Windows janë në faqen Përditësime.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN-i ruhet në çipin e sigurisë së kompjuterit (TPM) dhe në hyrje mund të hapë edhe fjalëkalimet e ruajtura, si Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Opsionet e drejtuesve te cilësimet e avancuara: rregullimet e njohura për këtë kompjuter dhe opsionet tuaja.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Rregullime lojërash nga lojtarë të tjerë tani edhe për lojërat Steam, me sa lojtarëve dhe kur u kanë ndihmuar."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Rregullime lojërash nga lojtarë të tjerë tani edhe për lojërat Steam, me sa lojtarëve dhe kur u kanë ndihmuar.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Programet dhe lojërat e Windows punojnë me Proton 11 më të ri, që është tashmë në sistem, kështu që nisen edhe pa internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Mjete të përditshme në Sloth Welcome: një makinë llogaritëse, një shikues fotosh, një lexues PDF, një program vizatimi dhe të tjera, nëse i doni.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Instaluesi kontrollon nëse grafika, Wi-Fi, zëri, disku, Bluetooth dhe kamera e kompjuterit do të punojnë dhe paralajmëron kur punon me bateri."
 }

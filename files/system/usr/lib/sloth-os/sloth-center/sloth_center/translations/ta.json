@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "எல்லாப் புதுப்பிப்புகளும் ஒரே இடத்தில்: Windows நிரல்களின் புதுப்பிப்புகளும் புதுப்பிப்புகள் பக்கத்தில் உள்ளன.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN கணினியின் பாதுகாப்புச் சில்லில் (TPM) வைக்கப்படுகிறது, உள்நுழையும்போது உங்கள் சேமித்த கடவுச்சொற்களையும் திறக்கலாம், Windows Hello போல.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "மேம்பட்ட அமைப்புகளில் இயக்கி விருப்பங்கள்: இந்தக் கணினிக்குத் தெரிந்த திருத்தங்களும் உங்கள் சொந்த விருப்பங்களும்.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "மற்ற விளையாட்டாளர்களின் விளையாட்டுத் திருத்தங்கள் இப்போது Steam விளையாட்டுகளுக்கும், எத்தனை பேருக்கு எப்போது உதவின என்பதுடன்."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "மற்ற விளையாட்டாளர்களின் விளையாட்டுத் திருத்தங்கள் இப்போது Steam விளையாட்டுகளுக்கும், எத்தனை பேருக்கு எப்போது உதவின என்பதுடன்.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows நிரல்களும் விளையாட்டுகளும் ஏற்கனவே கணினியில் உள்ள புதிய Proton 11 உடன் இயங்குகின்றன, அதனால் இணையம் இல்லாமலும் தொடங்கும்.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome-இல் அன்றாடக் கருவிகள்: கணிப்பான், புகைப்படப் பார்வையாளர், PDF வாசிப்பான், வரைதல் நிரல் மற்றும் பல, உங்களுக்கு வேண்டுமானால்.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "நிறுவி கணினியின் வரைகலை, Wi-Fi, ஒலி, வட்டு, Bluetooth, கேமரா ஆகியவை இயங்குமா எனச் சரிபார்த்து, மின்கலத்தில் இயங்கும்போது எச்சரிக்கிறது."
 }

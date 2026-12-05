@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "所有更新集中在一处：Windows 程序的更新也显示在“更新”页面。",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN 保存在计算机的安全芯片 (TPM) 中，登录时还能打开你保存的密码，就像 Windows Hello。",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "高级设置中的驱动程序选项：此计算机的已知修复和你自己的选项。",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "来自其他玩家的游戏修复现在也适用于 Steam 游戏，并显示帮助了多少玩家以及时间。"
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "来自其他玩家的游戏修复现在也适用于 Steam 游戏，并显示帮助了多少玩家以及时间。",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows 程序和游戏使用系统中已自带的较新 Proton 11 运行，因此即使没有网络也能启动。",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome 中的日常工具：计算器、照片查看器、PDF 阅读器、绘图程序等，需要时即可安装。",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "安装程序会检查这台电脑的显卡、Wi-Fi、声音、磁盘、蓝牙和摄像头能否正常工作，并在使用电池时发出提醒。"
 }

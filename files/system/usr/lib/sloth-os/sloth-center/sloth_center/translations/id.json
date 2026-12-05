@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Semua pembaruan di satu tempat: pembaruan program Windows juga ada di halaman Pembaruan.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN disimpan di chip keamanan komputer (TPM) dan saat masuk juga dapat membuka kata sandi tersimpan Anda, seperti Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Opsi driver di pengaturan lanjutan: perbaikan yang diketahui untuk komputer ini dan opsi Anda sendiri.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Perbaikan game dari pemain lain kini juga untuk game Steam, beserta berapa banyak pemain yang terbantu dan kapan."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Perbaikan game dari pemain lain kini juga untuk game Steam, beserta berapa banyak pemain yang terbantu dan kapan.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Program dan game Windows berjalan dengan Proton 11 yang lebih baru, yang sudah ada di sistem, sehingga bisa dibuka bahkan tanpa internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Alat sehari-hari di Sloth Welcome: kalkulator, penampil foto, pembaca PDF, program menggambar, dan lainnya, jika Anda menginginkannya.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Penginstal memeriksa apakah grafis, Wi-Fi, suara, disk, Bluetooth, dan kamera komputer akan berfungsi, dan memberi peringatan saat memakai baterai."
 }

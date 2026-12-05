@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Totes les actualitzacions en un sol lloc: les dels programes de Windows també són a la pàgina Actualitzacions.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "El PIN es guarda al xip de seguretat de l'ordinador (TPM) i, en iniciar la sessió, també pot obrir les contrasenyes desades, com Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Opcions dels controladors a la configuració avançada: les correccions conegudes per a aquest ordinador i les vostres opcions.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Correccions de jocs d'altres jugadors també per als jocs de Steam, amb a quants jugadors han ajudat i quan."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Correccions de jocs d'altres jugadors també per als jocs de Steam, amb a quants jugadors han ajudat i quan.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Els programes i jocs de Windows funcionen amb el Proton 11, més nou i ja inclòs al sistema, així que s'obren fins i tot sense internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Eines del dia a dia a Sloth Welcome: una calculadora, un visualitzador de fotos, un lector de PDF, un programa de dibuix i més, si les voleu.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "L'instal·lador comprova si la gràfica, el Wi-Fi, el so, el disc, el Bluetooth i la càmera de l'ordinador funcionaran, i avisa si va amb bateria."
 }

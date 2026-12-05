@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Kõik uuendused ühes kohas: ka Windowsi programmide uuendused on lehel Uuendused.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN-koodi hoitakse arvuti turvakiibis (TPM) ja sisselogimisel võib see avada ka sinu salvestatud paroolid, nagu Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Draiverivalikud täpsemates seadetes: selle arvuti teadaolevad parandused ja sinu enda valikud.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Teiste mängijate mänguparandused nüüd ka Steami mängudele, koos sellega, mitut mängijat ja millal need aitasid."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Teiste mängijate mänguparandused nüüd ka Steami mängudele, koos sellega, mitut mängijat ja millal need aitasid.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windowsi programmid ja mängud töötavad uuema Proton 11-ga, mis on juba süsteemis, nii et need käivituvad ka ilma internetita.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Igapäevased tööriistad Sloth Welcome'is: kalkulaator, pildivaatur, PDF-lugeja, joonistusprogramm ja muud, kui soovid.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Paigaldaja kontrollib, kas arvuti graafika, Wi-Fi, heli, ketas, Bluetooth ja kaamera hakkavad töötama, ning hoiatab akutoite korral."
 }

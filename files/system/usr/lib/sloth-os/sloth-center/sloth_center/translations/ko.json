@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "모든 업데이트를 한곳에서: Windows 프로그램의 업데이트도 업데이트 페이지에 있습니다.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN은 컴퓨터의 보안 칩(TPM)에 보관되며, 로그인할 때 저장된 비밀번호도 열 수 있습니다. Windows Hello처럼요.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "고급 설정의 드라이버 옵션: 이 컴퓨터에 알려진 수정 사항과 사용자 지정 옵션.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "다른 플레이어들의 게임 수정 사항을 이제 Steam 게임에서도 볼 수 있으며, 몇 명의 플레이어에게 언제 도움이 되었는지도 표시됩니다."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "다른 플레이어들의 게임 수정 사항을 이제 Steam 게임에서도 볼 수 있으며, 몇 명의 플레이어에게 언제 도움이 되었는지도 표시됩니다.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows 프로그램과 게임이 시스템에 이미 들어 있는 최신 Proton 11로 실행되어, 인터넷이 없어도 시작됩니다.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome의 일상 도구: 계산기, 사진 뷰어, PDF 리더, 그림판 등을 원하면 설치할 수 있습니다.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "설치 프로그램이 컴퓨터의 그래픽, Wi-Fi, 사운드, 디스크, Bluetooth, 카메라가 작동할지 확인하고, 배터리로 실행 중이면 경고합니다."
 }

@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Visi atnaujinimai vienoje vietoje: „Windows“ programų atnaujinimai taip pat yra puslapyje „Atnaujinimai“.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN kodas saugomas kompiuterio saugos luste (TPM) ir prisijungiant gali atverti ir išsaugotus slaptažodžius, kaip „Windows Hello“.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Tvarkyklių parinktys išplėstiniuose nustatymuose: žinomi šio kompiuterio pataisymai ir jūsų pačių parinktys.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Kitų žaidėjų žaidimų pataisymai dabar ir „Steam“ žaidimams, nurodant, kiek žaidėjų ir kada jie padėjo."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Kitų žaidėjų žaidimų pataisymai dabar ir „Steam“ žaidimams, nurodant, kiek žaidėjų ir kada jie padėjo.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "„Windows“ programos ir žaidimai veikia su naujesniu „Proton 11“, kuris jau yra sistemoje, todėl paleidžiami net be interneto.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Kasdieniai įrankiai „Sloth Welcome“: skaičiuotuvas, nuotraukų žiūryklė, PDF skaityklė, piešimo programa ir kt., jei jų norite.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Diegimo programa patikrina, ar veiks kompiuterio grafika, „Wi-Fi“, garsas, diskas, „Bluetooth“ ir kamera, ir įspėja dirbant iš baterijos."
 }

@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Todas as atualizações em um só lugar: as dos programas do Windows também estão na página Atualizações.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "O PIN fica guardado no chip de segurança do computador (TPM) e também pode abrir suas senhas salvas ao entrar, como o Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Opções de drivers nas configurações avançadas: as correções conhecidas para este computador e suas próprias opções.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Correções de jogos de outros jogadores também para jogos da Steam, com quantos jogadores elas ajudaram e quando."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Correções de jogos de outros jogadores também para jogos da Steam, com quantos jogadores elas ajudaram e quando.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Programas e jogos do Windows rodam com o Proton 11, mais novo e já incluído no sistema, então abrem mesmo sem internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Ferramentas do dia a dia no Sloth Welcome: calculadora, visualizador de fotos, leitor de PDF, programa de desenho e mais, se você quiser.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "O instalador verifica se a placa de vídeo, o Wi-Fi, o som, o disco, o Bluetooth e a câmera do computador vão funcionar, e avisa se estiver na bateria."
 }

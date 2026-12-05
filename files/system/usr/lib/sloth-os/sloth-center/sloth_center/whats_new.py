@@ -21,6 +21,11 @@ WELCOME_DONE = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) 
 
 # Sloth OS version -> what it brought, for everyone (not developers): a few short sentences, the biggest first
 NOTES = {
+    "2.2": [
+        N_("Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet."),
+        N_("Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them."),
+        N_("The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery."),
+    ],
     "2.1": [
         N_("Restore points: before bigger changes Sloth OS keeps the system as it was, and the Updates page can take it back."),
         N_("Every update in one place: the Windows programs' updates are on the Updates page too."),

@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "সব আপডেট এক জায়গায়: Windows প্রোগ্রামের আপডেটও আপডেট পাতায় আছে।",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN কম্পিউটারের নিরাপত্তা চিপে (TPM) রাখা থাকে, আর সাইন-ইনের সময় এটি আপনার সংরক্ষিত পাসওয়ার্ডও খুলতে পারে, Windows Hello-র মতো।",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "উন্নত সেটিংসে ড্রাইভার বিকল্প: এই কম্পিউটারের জন্য জানা সমাধান এবং আপনার নিজের বিকল্প।",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "অন্য খেলোয়াড়দের গেম সমাধান এখন Steam গেমের জন্যও, কতজন খেলোয়াড়কে এবং কখন সাহায্য করেছে তা সহ।"
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "অন্য খেলোয়াড়দের গেম সমাধান এখন Steam গেমের জন্যও, কতজন খেলোয়াড়কে এবং কখন সাহায্য করেছে তা সহ।",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows প্রোগ্রাম ও গেম চলে নতুন Proton 11 দিয়ে, যা আগে থেকেই সিস্টেমে আছে, তাই ইন্টারনেট ছাড়াও চালু হয়।",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome-এ রোজকার টুল: ক্যালকুলেটর, ছবি দেখার অ্যাপ, PDF রিডার, আঁকার প্রোগ্রাম আরও অনেক কিছু, চাইলে।",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "ইনস্টলার দেখে নেয় কম্পিউটারের গ্রাফিক্স, Wi-Fi, সাউন্ড, ডিস্ক, Bluetooth আর ক্যামেরা কাজ করবে কি না, আর ব্যাটারিতে চললে সতর্ক করে।"
 }

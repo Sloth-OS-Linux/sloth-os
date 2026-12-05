@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Všetky aktualizácie na jednom mieste: aktualizácie programov pre Windows sú tiež na stránke Aktualizácie.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN je uložený v bezpečnostnom čipe počítača (TPM) a pri prihlásení môže otvoriť aj uložené heslá, ako Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Možnosti ovládačov v pokročilých nastaveniach: známe opravy pre tento počítač a vaše vlastné možnosti.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Opravy hier od ostatných hráčov aj pre hry zo Steamu, s údajom, koľkým hráčom a kedy pomohli."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Opravy hier od ostatných hráčov aj pre hry zo Steamu, s údajom, koľkým hráčom a kedy pomohli.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Programy a hry pre Windows bežia s novším Protonom 11, ktorý je už v systéme, takže sa spustia aj bez internetu.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Každodenné nástroje v Sloth Welcome: kalkulačka, prehliadač fotiek, čítačka PDF, kresliaci program a ďalšie, ak ich chcete.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Inštalátor skontroluje, či bude fungovať grafika, Wi-Fi, zvuk, disk, Bluetooth a kamera počítača, a upozorní pri behu na batérii."
 }

@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Ducj i inzornaments intun sôl puest: ancje i inzornaments dai programs Windows a son te pagjine Inzornaments.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "Il PIN al ven tignût tal chip di sigurece dal computer (TPM) e cuant che tu jentris al pues vierzi ancje lis tôs passwords salvadis, come Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Opzions dai driver tes impostazions avanzadis: lis justadis cognossudis par chest computer e lis tôs opzions.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Justadis dai zûcs di altris zuiadôrs cumò ancje pai zûcs Steam, cun tros zuiadôrs a àn judât e cuant."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Justadis dai zûcs di altris zuiadôrs cumò ancje pai zûcs Steam, cun tros zuiadôrs a àn judât e cuant.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "I programs e i zûcs Windows a van cun il plui gnûf Proton 11, che al è za tal sisteme, cussì a partissin ancje cence internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Imprescj di ogni dì in Sloth Welcome: une calcoladorie, un visualizadôr di fotos, un letôr PDF, un program par dissegnâ e altri, se tu ju vuelis.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Il program di instalazion al controle se la grafiche, il Wi-Fi, il sun, il disc, il Bluetooth e la fotocjamare dal computer a funzionaran, e al avise se al va a batarie."
 }

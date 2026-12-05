@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "すべての更新を 1 か所で: Windows プログラムの更新も [更新] ページに表示されます。",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN はコンピューターのセキュリティチップ (TPM) に保管され、サインイン時に保存したパスワードも開けます。Windows Hello と同じです。",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "詳細設定のドライバーオプション: このコンピューターで既知の修正と、自分で選ぶオプション。",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "ほかのプレイヤーによるゲームの修正が Steam のゲームにも対応。何人のプレイヤーにいつ役立ったかも表示されます。"
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "ほかのプレイヤーによるゲームの修正が Steam のゲームにも対応。何人のプレイヤーにいつ役立ったかも表示されます。",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows のプログラムとゲームは、システムに最初から入っている新しい Proton 11 で動くので、インターネットがなくても起動します。",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome に日常ツール: 電卓、写真ビューアー、PDF リーダー、お絵かきソフトなど、必要ならインストールできます。",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "インストーラーが、このコンピューターのグラフィック、Wi-Fi、サウンド、ディスク、Bluetooth、カメラが動くかを確認し、バッテリー駆動中なら警告します。"
 }

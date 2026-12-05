@@ -54,6 +54,22 @@ progress bar and plain sentences.
 ## Release notes
 
 <details open>
+<summary><b>What's new in 2.2</b> (December 2026)</summary>
+
+**Windows programs and games:** UMU-Proton 11 with its newer runtime in the system, so programs start at once, even
+without internet.
+
+**Sloth Welcome:** an Everyday tools page (calculator, photo viewer, PDF reader, paint, clock, weather, camera, voice
+recorder, e-books, card games), for the ones you want back.
+
+**Installer:** its first page says whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will
+work, and reminds you to plug in a laptop running on battery.
+
+Full notes: [docs/releases/2.2.md](docs/releases/2.2.md).
+
+</details>
+
+<details>
 <summary><b>What's new in 2.1</b> (November 27, 2026)</summary>
 
 **Safer changes:** restore points before a bigger change (a new taskbar layout, switching the graphics driver,

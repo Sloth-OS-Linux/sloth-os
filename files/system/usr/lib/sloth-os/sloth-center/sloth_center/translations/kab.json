@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Akk ileqman deg yiwen umkan: ileqman n wahilen n Windows ula d nutni deg usebter Ileqman.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN yettwaḥrez deg tpuct n tɣellist n uselkim (TPM), yerna mi ara tkecmeḍ yezmer ad yeldi awalen-ik uffiren yettwaskelsen, am Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Iɣewwaren n yinuḍaf deg yiɣewwaren leqqayen: iseɣtiyen yettwassnen i uselkim-a d yiɣewwaren-ik.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Iseɣtiyen n wuraren seg yimyuraren nniḍen tura ula i wuraren Steam, s wacḥal n yimyuraren i ɛawnen d melmi."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Iseɣtiyen n wuraren seg yimyuraren nniḍen tura ula i wuraren Steam, s wacḥal n yimyuraren i ɛawnen d melmi.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Ahilen d wuraren n Windows teddun s Proton 11 amaynut, yellan yakan deg unagraw, ihi ad bdun ula war internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Ifecka n yal ass deg Sloth Welcome: tamsiḍent, askan n tewlafin, ameɣri n PDF, ahil n usuneɣ d wiyaḍ, ma tebɣiḍ-ten.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Amsebded ad isenqed ma yella tudlift, Wi-Fi, imesli, aḍebsi, Bluetooth d tkamiṛat n uselkim ad xedmen, yerna ad yesmeɣtu ma yella iteddu s uẓru."
 }

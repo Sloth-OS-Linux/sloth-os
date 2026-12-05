@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Tüm güncellemeler tek yerde: Windows programlarının güncellemeleri de Güncellemeler sayfasında.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN, bilgisayarın güvenlik yongasında (TPM) saklanır ve oturum açarken kayıtlı parolalarınızı da açabilir, Windows Hello gibi.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Gelişmiş ayarlarda sürücü seçenekleri: bu bilgisayar için bilinen düzeltmeler ve kendi seçenekleriniz.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Diğer oyunculardan oyun düzeltmeleri artık Steam oyunları için de, kaç oyuncuya ve ne zaman yardım ettikleriyle birlikte."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Diğer oyunculardan oyun düzeltmeleri artık Steam oyunları için de, kaç oyuncuya ve ne zaman yardım ettikleriyle birlikte.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows programları ve oyunları, sistemde zaten bulunan daha yeni Proton 11 ile çalışır; böylece internet olmadan da açılırlar.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Sloth Welcome'da günlük araçlar: hesap makinesi, fotoğraf görüntüleyici, PDF okuyucu, çizim programı ve daha fazlası, isterseniz.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Kurulum programı bilgisayarın grafik, Wi-Fi, ses, disk, Bluetooth ve kamerasının çalışıp çalışmayacağını denetler ve pille çalışırken uyarır."
 }

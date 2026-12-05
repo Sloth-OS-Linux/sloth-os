@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Alla uppdateringar på ett ställe: Windows-programmens uppdateringar finns också på sidan Uppdateringar.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN-koden förvaras i datorns säkerhetskrets (TPM) och kan också öppna dina sparade lösenord vid inloggning, som Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Drivrutinsalternativ i avancerade inställningar: de kända korrigeringarna för den här datorn och dina egna alternativ.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Spelkorrigeringar från andra spelare nu även för Steam-spel, med hur många spelare de hjälpte och när."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Spelkorrigeringar från andra spelare nu även för Steam-spel, med hur många spelare de hjälpte och när.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows-program och -spel körs med nyare Proton 11, som redan finns i systemet, så de startar även utan internet.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Vardagsverktyg i Sloth Welcome: en miniräknare, en bildvisare, en PDF-läsare, ett ritprogram och mer, om du vill ha dem.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Installationsprogrammet kontrollerar om datorns grafik, Wi-Fi, ljud, disk, Bluetooth och kamera kommer att fungera, och varnar när den går på batteri."
 }

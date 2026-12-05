@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "ທຸກການອັບເດດຢູ່ບ່ອນດຽວ: ການອັບເດດຂອງໂປຣແກຣມ Windows ກໍຢູ່ໃນໜ້າອັບເດດເຊັ່ນກັນ.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN ຖືກເກັບໄວ້ໃນຊິບຄວາມປອດໄພຂອງຄອມພິວເຕີ (TPM) ແລະ ຕອນເຂົ້າສູ່ລະບົບຍັງເປີດລະຫັດຜ່ານທີ່ບັນທຶກໄວ້ໄດ້ ຄື Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "ຕົວເລືອກໄດຣເວີໃນການຕັ້ງຄ່າຂັ້ນສູງ: ການແກ້ໄຂທີ່ຮູ້ຈັກສຳລັບຄອມພິວເຕີນີ້ ແລະ ຕົວເລືອກຂອງທ່ານເອງ.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "ການແກ້ໄຂເກມຈາກຜູ້ຫຼິ້ນຄົນອື່ນຕອນນີ້ໃຊ້ກັບເກມ Steam ນຳ ພ້ອມບອກວ່າຊ່ວຍຜູ້ຫຼິ້ນຈັກຄົນ ແລະ ເມື່ອໃດ."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "ການແກ້ໄຂເກມຈາກຜູ້ຫຼິ້ນຄົນອື່ນຕອນນີ້ໃຊ້ກັບເກມ Steam ນຳ ພ້ອມບອກວ່າຊ່ວຍຜູ້ຫຼິ້ນຈັກຄົນ ແລະ ເມື່ອໃດ.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "ໂປຣແກຣມ ແລະ ເກມ Windows ເຮັດວຽກກັບ Proton 11 ລຸ້ນໃໝ່ກວ່າ ທີ່ມີຢູ່ໃນລະບົບແລ້ວ ຈຶ່ງເປີດໄດ້ແມ່ນແຕ່ບໍ່ມີອິນເຕີເນັດ.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "ເຄື່ອງມືປະຈຳວັນໃນ Sloth Welcome: ເຄື່ອງຄິດເລກ, ໂປຣແກຣມເບິ່ງຮູບ, ໂປຣແກຣມອ່ານ PDF, ໂປຣແກຣມແຕ້ມຮູບ ແລະ ອື່ນໆ ຖ້າທ່ານຕ້ອງການ.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "ຕົວຕິດຕັ້ງກວດເບິ່ງວ່າກາຟິກ, Wi-Fi, ສຽງ, ດິສກ໌, Bluetooth ແລະ ກ້ອງຂອງຄອມພິວເຕີຈະເຮັດວຽກໄດ້ບໍ່ ແລະ ເຕືອນເມື່ອໃຊ້ແບັດເຕີຣີ."
 }

@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Alle bywerkings op een plek: die Windows-programme se bywerkings is ook op die bladsy Bywerkings.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "Die PIN word in die rekenaar se sekuriteitskyfie (TPM) gehou en kan by aanmelding ook jou gestoorde wagwoorde oopmaak, soos Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Drywer-opsies in gevorderde instellings: die bekende regstellings vir hierdie rekenaar en jou eie opsies.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Speletjie-regstellings van ander spelers nou ook vir Steam-speletjies, met hoeveel spelers dit gehelp het en wanneer."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Speletjie-regstellings van ander spelers nou ook vir Steam-speletjies, met hoeveel spelers dit gehelp het en wanneer.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows-programme en -speletjies loop met die nuwer Proton 11, wat reeds in die stelsel is, sodat hulle ook sonder internet begin.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Alledaagse gereedskap in Sloth Welcome: 'n sakrekenaar, 'n fotokyker, 'n PDF-leser, 'n tekenprogram en meer, as jy dit wil hê.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Die installeerder kyk of die rekenaar se grafika, Wi-Fi, klank, skyf, Bluetooth en kamera sal werk, en waarsku wanneer dit op battery loop."
 }

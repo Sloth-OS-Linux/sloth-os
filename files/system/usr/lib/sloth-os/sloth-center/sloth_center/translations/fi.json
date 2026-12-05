@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "Kaikki päivitykset yhdessä paikassa: myös Windows-ohjelmien päivitykset ovat Päivitykset-sivulla.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN-koodia säilytetään tietokoneen turvasirussa (TPM), ja kirjautuessa se voi avata myös tallennetut salasanasi, kuten Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "Ajurivalinnat lisäasetuksissa: tämän tietokoneen tunnetut korjaukset ja omat valintasi.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Muiden pelaajien pelikorjaukset nyt myös Steam-peleihin, sekä tieto siitä, kuinka monta pelaajaa ne auttoivat ja milloin."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "Muiden pelaajien pelikorjaukset nyt myös Steam-peleihin, sekä tieto siitä, kuinka monta pelaajaa ne auttoivat ja milloin.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows-ohjelmat ja -pelit toimivat uudemmalla Proton 11:llä, joka on jo järjestelmässä, joten ne käynnistyvät myös ilman internetiä.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "Arjen työkalut Sloth Welcomessa: laskin, kuvakatselin, PDF-lukija, piirto-ohjelma ja muuta, jos haluat ne.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "Asennusohjelma tarkistaa, toimivatko tietokoneen näytönohjain, Wi-Fi, ääni, levy, Bluetooth ja kamera, ja varoittaa akkukäytöstä."
 }

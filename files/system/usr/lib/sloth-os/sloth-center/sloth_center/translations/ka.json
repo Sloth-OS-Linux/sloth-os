@@ -1358,5 +1358,8 @@
   "Every update in one place: the Windows programs' updates are on the Updates page too.": "ყველა განახლება ერთ ადგილას: Windows-ის პროგრამების განახლებებიც განახლებების გვერდზეა.",
   "The PIN is kept in the computer's security chip (TPM), and it can also open your saved passwords at sign-in, like Windows Hello.": "PIN ინახება კომპიუტერის უსაფრთხოების ჩიპში (TPM) და შესვლისას შეუძლია შენახული პაროლების გახსნაც, როგორც Windows Hello.",
   "Driver options in Advanced settings: the known fixes for this computer, and your own options.": "დრაივერების პარამეტრები გაფართოებულ პარამეტრებში: ამ კომპიუტერისთვის ცნობილი გასწორებები და თქვენი საკუთარი პარამეტრები.",
-  "Game fixes from other players for Steam games too, with how many players they helped and when.": "სხვა მოთამაშეების თამაშების გასწორებები ახლა Steam-ის თამაშებისთვისაც, იმის მითითებით, რამდენ მოთამაშეს და როდის დაეხმარა."
+  "Game fixes from other players for Steam games too, with how many players they helped and when.": "სხვა მოთამაშეების თამაშების გასწორებები ახლა Steam-ის თამაშებისთვისაც, იმის მითითებით, რამდენ მოთამაშეს და როდის დაეხმარა.",
+  "Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet.": "Windows-ის პროგრამები და თამაშები მუშაობს ახალი Proton 11-ით, რომელიც უკვე სისტემაშია, ამიტომ ინტერნეტის გარეშეც ეშვება.",
+  "Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them.": "ყოველდღიური ხელსაწყოები Sloth Welcome-ში: კალკულატორი, ფოტოების სანახავი, PDF-ის წამკითხველი, სახატავი პროგრამა და სხვა, თუ გინდათ.",
+  "The installer checks whether the computer's graphics, Wi-Fi, sound, disk, Bluetooth and camera will work, and warns on battery.": "ინსტალერი ამოწმებს, იმუშავებს თუ არა კომპიუტერის გრაფიკა, Wi-Fi, ხმა, დისკი, Bluetooth და კამერა, და გაფრთხილებთ ბატარეაზე მუშაობისას."
 }
