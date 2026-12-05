@@ -10,7 +10,9 @@ On the test branch, CI green (run 47288274230: both images, install test, GUI in
 tests below pass (the user tests when they feel like it):
 - [x] UMU-Proton 11 + steamrt4 (below, "UMU-Proton 11 bundled"): a Windows program, Battle.net, an .exe offline (the HP, the user, by 2026-12-05)
 - [x] The Everyday tools page in Sloth Welcome (below): install KCalc, it opens (the HP, the user, by 2026-12-05)
-- [ ] The installer's hardware check (below): the first page and its details on the HP, from a new ISO
+- [x] The installer's hardware check (below): on the HP from a new ISO (2026-12-05): all six parts named right and
+      working (Intel UHD Graphics, Intel AX201 CNVi Wi-Fi and Bluetooth, Intel HD Audio, Samsung 980 NVMe, HP HD
+      Camera), and the on-battery warning. In a VM QEMU's graphics card had no name ("Graphics:"), fixed (a6f3873a)
 - [ ] At the release: whats_new.NOTES lines, the website (FAQ / guides), release notes docs/releases/2.2.md
 
 ### Sloth OS 2.1 (planned 2026-11-27): the test branch's features since 2.0, after a test on the HP
