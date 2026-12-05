@@ -207,7 +207,7 @@ Kirigami.ApplicationWindow {
                                 Layout.column: 1
                                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24
                                 elide: Text.ElideRight
-                                text: root.t("hw.part." + modelData.id) + ": " + modelData.name
+                                text: root.t("hw.part." + modelData.id) + (modelData.name ? ": " + modelData.name : "")
                             }
                         }
                         Repeater {
