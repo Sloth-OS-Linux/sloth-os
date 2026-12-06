@@ -18,7 +18,9 @@ PKG=plasma-login-manager
 WORK=/tmp/greeter-build
 
 nvr=$(rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}' "$PKG")
-greeter=$(rpm -ql "$PKG" | grep -m1 '/plasma-login-greeter$')
+# awk reads the whole list: grep -m1 would quit at the match, rpm would get SIGPIPE, and pipefail would stop this
+# script without a word (the v2.2 tag's build, 2026-12-06)
+greeter=$(rpm -ql "$PKG" | awk '/\/plasma-login-greeter$/ && !found {print; found = 1}')
 [[ -x "$greeter" ]] || { echo "ERROR: no plasma-login-greeter in $PKG" >&2; exit 1; }
 
 before=$(rpm -qa --qf '%{NAME}\n' | sort -u)
@@ -53,7 +55,7 @@ build() {
   dnf -y builddep --setopt=install_weak_deps=False "$spec"
   rpmbuild --define "_topdir $top" -bp --nodeps "$spec"
 
-  main=$(find "$top/BUILD" -path '*/src/frontend/greeter/qml/Main.qml' | head -n1)
+  main=$(find "$top/BUILD" -path '*/src/frontend/greeter/qml/Main.qml' -print -quit)
   [[ -f "$main" ]] || { echo "no greeter Main.qml in the source" >&2; return 1; }
   python3 - "$main" <<'PYEOF'
 import re
@@ -102,7 +104,7 @@ PYEOF
   # on from the patched source: %conf (cmake, the spec's own options), then %build
   rpmbuild --define "_topdir $top" -bf --short-circuit --nodeps "$spec"
   rpmbuild --define "_topdir $top" -bc --short-circuit --nocheck --nodeps "$spec"
-  built=$(find "$top/BUILD" -type f -name plasma-login-greeter -perm -u+x | head -n1)
+  built=$(find "$top/BUILD" -type f -name plasma-login-greeter -perm -u+x -print -quit)
   [[ -x "$built" ]] || { echo "the build made no greeter" >&2; return 1; }
 
   # Test start (the greeter's own --test mode, offscreen): the new one must not show a QML error the stock one

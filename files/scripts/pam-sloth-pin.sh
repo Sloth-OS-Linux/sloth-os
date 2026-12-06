@@ -41,5 +41,6 @@ checkmodule -M -m -o "$work/sloth_pin.mod" "$TE"
 semodule_package -o "$work/sloth_pin.pp" -m "$work/sloth_pin.mod"
 semodule -i "$work/sloth_pin.pp"
 rm -rf "$work"
-semodule -l | grep -qx sloth_pin || { echo "ERROR: the sloth_pin SELinux module did not load" >&2; exit 1; }
+semodule -l | grep -x sloth_pin >/dev/null || {  # not -q: it would quit early, SIGPIPE + pipefail = a false error
+  echo "ERROR: the sloth_pin SELinux module did not load" >&2; exit 1; }
 echo "SELinux: sloth_pin module loaded"
