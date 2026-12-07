@@ -12,6 +12,8 @@
 
 Nothing is uploaded or committed: at the end it prints the SourceForge upload and what to commit. The website's
 download button should go live only when the ISO's /download link answers (mirrors need a few minutes).
+The button points to SourceForge; the website's mirror check (.github/workflows/mirror.yml there) moves it to
+codecrafters.dk once that mirror has the ISO and its SHA-256 matches.
 """
 import argparse
 import datetime
@@ -215,7 +217,8 @@ def main():
         old = re.search(r"Sloth OS ([0-9.]+) · available", read(dl)).group(1)
         replace_once(dl, r"Sloth OS [0-9.]+ · available", f"Sloth OS {v} · available")
         replace_once(dl, r"Sloth OS [0-9.]+ is ready\.", f"Sloth OS {v} is ready.")
-        replace_once(dl, r'<a class="button button-primary" href="[^"]+">Download Sloth OS .*?SHA-256 checksum</a>',
+        replace_once(dl, r'<a class="button button-primary" href="[^"]+">Download Sloth OS .*?SHA-256 checksum</a>'
+                     r'(?:<span class="mirror-alt">.*?</span>)?',
                      f'<a class="button button-primary" href="{base}/download">Download Sloth OS {v} ({size}) ↗</a> '
                      f'<a href="{base}.torrent/download">Torrent</a> · <a href="{base}.sha256/download">SHA-256 '
                      f'checksum</a>')
