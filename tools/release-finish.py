@@ -26,6 +26,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 SF = "https://sourceforge.net/projects/sloth-os/files"
+# codecrafters.dk mirrors every release from SourceForge, under the same file name
+MIRROR = "https://codecrafters.dk/download/sloth-os/"
 TRACKERS = ["udp://tracker.opentrackr.org:1337/announce", "udp://open.demonii.com:1337/announce",
             "udp://tracker.torrent.eu.org:451/announce", "udp://exodus.desync.com:6969/announce"]
 PIECE = 4 * 1024 * 1024
@@ -202,7 +204,9 @@ def main():
     readme = REPO / "README.md"
     replace_once(readme, r"\*\*Current release: Sloth OS .*?(?=\n## What Sloth OS can do)",
                  f"**Current release: Sloth OS {v}** ({date}). Machines already running Sloth OS get it as a normal\n"
-                 f"update. Download: [{name}]({base}/download) ({size}, also as a\n"
+                 f"update. Download: [{name}]({MIRROR}{name}) ({size},\n"
+                 f"a fast mirror kindly hosted by [codecrafters.dk](https://codecrafters.dk/), thank you!), or from\n"
+                 f"[SourceForge]({base}/download) (also as a\n"
                  f"[torrent]({base}.torrent/download)), SHA-256 `{sha}`. What changed:\n"
                  f"[release notes](#release-notes) below (also in [docs/releases/{v}.md](docs/releases/{v}.md)).\n",
                  re.S)
