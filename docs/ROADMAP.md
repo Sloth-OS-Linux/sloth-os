@@ -5,6 +5,32 @@ from a terminal must also work from a GUI.
 
 ## Where we are
 
+### Apps on another drive (the user, 2026-12-08: "vedd fel a roadmapbe és csináld"; test branch)
+Discover can't choose where apps go (KDE decided against custom install paths: bugs.kde.org 505100, 485189), and a
+second Flatpak installation shows up in Discover as a second, confusing Flathub. The user moved theirs by hand
+(rsync + bind mounts in /etc/fstab) because the 119 GB system disk was 95% full; that has to work from the GUI.
+Sloth Center → Disks → "Where apps are stored":
+- [x] `/usr/libexec/sloth-os/app-storage` (root, through `sloth-helper app-storage move <mount point>|back|forget`):
+      /var/lib/flatpak and every account's ~/.local/share/flatpak and ~/.var/app go to `<drive>/sloth-os-apps/`, and
+      each copy is bind-mounted in the original's place by a systemd .mount unit (RequiresMountsFor the drive), so
+      Discover, the Start menu and the apps see nothing new and new apps go there too. Two rsync passes (the big one
+      while nothing waits, a short one right before each switch), the originals deleted only after the mount is up
+      and the same apps and runtimes are listed as before; any error puts everything back. The empty folder under a
+      mount point is immutable (chattr +i), so with the drive missing nothing gets installed into the hidden place.
+      Only an internal drive with a Linux file system; one the file manager mounted gets an /etc/fstab line under
+      /var/mnt first. The flatpak services and the automatic app updates are held back meanwhile. The guest account
+      stays out (emptied at sign-out); accounts made later: "Move them too"
+- [x] The card: where the apps are and how much they take, the drives with enough room, progress in plain words, open
+      apps named (and closed on request), "Move back to the system disk", a missing drive ("Forget that drive"), a
+      move done by hand is recognised and left alone (the user's machine). Translated into 49 languages
+- [x] factory-reset: "keep" keeps the setup (its units and state stay in /etc), "all" puts the folders back to normal
+      and deletes the copies (`app-storage reset`); home-snapshots' layout leaves folders on another drive alone
+- [x] Found on the way: Disks counted apps on another drive as the system disk's (fixed: only what is really on it),
+      free space as btrfs' free blocks instead of what can be used, and a drive's main mount point was UDisks' first
+      one (/boot on the system disk: no "System disk" heading; the apps' folder on the data drive: "Open" went there)
+- [ ] Tested in a VM with a second disk: move (btrfs and ext4), reboot, Discover installs onto it, move back, missing
+      drive at startup, forget, factory reset (keep)
+
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):

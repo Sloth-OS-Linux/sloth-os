@@ -54,6 +54,19 @@ def mounted_under(path):
     return any(p.startswith(prefix) for p in points)
 
 
+def on_other_mount(path, home):
+    """Whether the folder is in something mounted inside the home folder, e.g. ~/.var/app on another drive
+    (app-storage): that is not in the home's snapshots, and it is not converted either."""
+    with open("/proc/self/mountinfo", encoding="utf-8") as f:
+        points = {line.split()[4].replace(r"\040", " ") for line in f}
+    home, d = os.path.realpath(home), os.path.realpath(path)
+    while d.startswith(home + "/"):
+        if d in points:
+            return True
+        d = os.path.dirname(d)
+    return False
+
+
 def delete_tree(path):
     """Deletes a folder or subvolume, together with the subvolumes in it (these look like separate devices,
     so there is no --one-file-system; instead nothing may be mounted below it)."""
@@ -160,7 +173,7 @@ def layout():
             continue
         for path in excluded_dirs(home):
             try:
-                if path.is_symlink():
+                if path.is_symlink() or on_other_mount(path, home):
                     continue
                 recover(path)
                 if path.is_dir():

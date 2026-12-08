@@ -37,6 +37,18 @@ def _size_text(n):
     return f"{n} B"
 
 
+def _main_mount(mounts):
+    """A file system's own place among its mount points (UDisks lists them in any order, together with folders of it
+    mounted elsewhere, e.g. /boot, or apps moved to this drive): the system's root, or the drive's folder."""
+    for m in ("/", "/var", "/sysroot"):
+        if m in mounts:
+            return m
+    for m in sorted(mounts, key=len):
+        if m.startswith(("/var/mnt/", "/mnt/", "/run/media/", "/media/")):
+            return m
+    return min(mounts, key=len)
+
+
 def list_drives():
     bus = Gio.bus_get_sync(Gio.BusType.SYSTEM, None)
     objs = bus.call_sync(UD, "/org/freedesktop/UDisks2", "org.freedesktop.DBus.ObjectManager",
@@ -64,9 +76,10 @@ def list_drives():
         if not mounts:
             continue
         drive = drives[block["Drive"]]
-        drive["mounts"].append(mounts[0])
+        main = _main_mount(mounts)
+        drive["mounts"].append(main)
         try:
-            st = os.statvfs(mounts[0])
+            st = os.statvfs(main)
             drive["total"] += st.f_blocks * st.f_frsize
             drive["used"] += (st.f_blocks - st.f_bfree) * st.f_frsize
             drive["free"] += st.f_bavail * st.f_frsize   # what can really be used, as the file manager says
@@ -74,14 +87,15 @@ def list_drives():
             pass
 
     out = []
-    for d in sorted(drives.values(), key=lambda x: ("/" not in x["mounts"], x["name"])):
+    system_mounts = ("/", "/var", "/sysroot")
+    for d in sorted(drives.values(), key=lambda x: (not set(system_mounts) & set(x["mounts"]), x["name"])):
         total = d["total"] or d["size"]
         d["usedPercent"] = round(100 * d["used"] / total) if d["total"] else 0
         d["usageText"] = tr("{used} used / {total}, {free} free", used=_size_text(d["used"]),
                             total=_size_text(d["total"]), free=_size_text(d["free"])) \
             if d["total"] else tr("{size}, not mounted", size=_size_text(d["size"]))
-        d["system"] = "/" in d["mounts"] or "/var" in d["mounts"] or "/sysroot" in d["mounts"]
-        d["openPath"] = next((m for m in d["mounts"] if m not in ("/", "/boot", "/boot/efi", "/sysroot")),
+        d["system"] = bool(set(system_mounts) & set(d["mounts"]))
+        d["openPath"] = next((m for m in d["mounts"] if m not in ("/", "/var", "/boot", "/boot/efi", "/sysroot")),
                              os.path.expanduser("~") if d["system"] else "")
         out.append(d)
     return out

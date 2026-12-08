@@ -16,6 +16,21 @@ Kirigami.ScrollablePage {
                                           cache: "#fdbc4b", system: "#7f8c8d" })
     readonly property int keptVersions: updates.versions.filter(v => v.pinned && !v.booted).length
 
+    // Moving the apps (appStorage): only when no app is open; otherwise runningDialog asks to close them first
+    function whenClosed(action, target) {
+        if (appStorage.checkRunning()) {
+            runningDialog.action = action
+            runningDialog.target = target
+            runningDialog.open()
+        } else if (action === "move") {
+            appStorage.moveTo(target)
+        } else if (action === "rest") {
+            appStorage.moveRest()
+        } else {
+            appStorage.moveBack()
+        }
+    }
+
     // Sharing on a public network asks first (publicNetworkDialog); thenAdd: the folder is chosen right after
     function askPublic(uuid, name, thenAdd) {
         publicNetworkDialog.uuid = uuid
@@ -136,6 +151,254 @@ Kirigami.ScrollablePage {
                     }
                 }
             }
+        }
+
+        // --- Where apps are stored: the apps on another internal drive, or back (app_storage.py) ---------------
+        Kirigami.AbstractCard {
+            id: appStorageCard
+            Layout.fillWidth: true
+            readonly property var info: appStorage.info
+            readonly property string mode: info.mode || ""
+            Component.onCompleted: appStorage.refresh()
+            Connections {
+                target: appStorage
+                function onFinished() {
+                    disks.measure()
+                    disks.refresh()
+                }
+            }
+            contentItem: ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                RowLayout {
+                    Layout.fillWidth: true
+                    spacing: Kirigami.Units.largeSpacing
+                    Kirigami.Icon {
+                        source: "folder-flatpak"
+                        fallback: "applications-all"
+                        implicitWidth: Kirigami.Units.iconSizes.medium
+                        implicitHeight: implicitWidth
+                    }
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        spacing: Kirigami.Units.smallSpacing
+                        Kirigami.Heading { level: 3; text: L.t("Where apps are stored") }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            opacity: 0.8
+                            visible: text !== ""
+                            text: appStorageCard.mode === "system"
+                                  ? (appStorageCard.info.size
+                                     ? L.tf("On the system disk. The apps and their data take {size}.", { size: appStorageCard.info.size })
+                                     : L.t("On the system disk."))
+                                    + " " + L.t("If another drive in this computer has more room, they can live there. Discover and the Start menu work the same, and new apps go there too.")
+                                  : appStorageCard.mode === "moved"
+                                    ? L.tf("On {drive}. New apps go there too. Keep this drive in the computer: the apps need it.", { drive: appStorageCard.info.drive })
+                                    : appStorageCard.mode === "manual"
+                                      ? L.tf("On {drive}, moved there by hand earlier. Sloth Center leaves that as it is.", { drive: appStorageCard.info.drive })
+                                      : ""
+                        }
+                    }
+                    QQC2.BusyIndicator {
+                        visible: appStorage.loading && !appStorage.busy
+                        running: visible
+                    }
+                }
+
+                // The progress of a move
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    visible: appStorage.busy
+                    spacing: Kirigami.Units.smallSpacing
+                    QQC2.Label { Layout.fillWidth: true; wrapMode: Text.Wrap; text: appStorage.stageText }
+                    QQC2.ProgressBar {
+                        Layout.fillWidth: true
+                        from: 0; to: 100
+                        value: Math.max(0, appStorage.progress)
+                        indeterminate: appStorage.progress <= 0
+                    }
+                    QQC2.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.Wrap
+                        opacity: 0.7
+                        text: L.t("Don't open apps or turn off the computer until it's done.")
+                    }
+                }
+
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    visible: appStorageCard.mode === "missing" && !appStorage.busy
+                    type: Kirigami.MessageType.Error
+                    text: L.tf("The drive with the apps ({drive}) isn't connected, so the apps can't start. Connect it and restart the computer.", { drive: appStorageCard.info.drive || "" })
+                    actions: Kirigami.Action {
+                        text: L.t("Forget that drive…")
+                        icon.name: "edit-delete"
+                        onTriggered: forgetDialog.open()
+                    }
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    visible: appStorageCard.mode === "moved" && (appStorageCard.info.pending || []).length > 0 && !appStorage.busy
+                    type: Kirigami.MessageType.Information
+                    text: L.tf("The apps of these accounts are still on the system disk: {names}", { names: (appStorageCard.info.pending || []).join(", ") })
+                    actions: Kirigami.Action {
+                        text: L.t("Move them too")
+                        icon.name: "go-next"
+                        onTriggered: page.whenClosed("rest", "")
+                    }
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    visible: appStorageCard.mode === "system" && !appStorage.loading
+                             && (appStorageCard.info.targets || []).length === 0
+                    wrapMode: Text.Wrap
+                    opacity: 0.7
+                    text: L.t("There's no other suitable drive in this computer: it has to be an internal drive with a Linux file system (e.g. Btrfs or ext4).")
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    visible: appStorage.message !== "" && !appStorage.busy
+                    type: appStorage.problem ? Kirigami.MessageType.Warning : Kirigami.MessageType.Positive
+                    text: appStorage.message
+                }
+                RowLayout {
+                    Layout.fillWidth: true
+                    visible: !appStorage.busy
+                    Item { Layout.fillWidth: true }
+                    QQC2.Button {
+                        visible: appStorageCard.mode === "system" && (appStorageCard.info.targets || []).length > 0
+                        icon.name: "go-next"
+                        text: L.t("Move to another drive…")
+                        onClicked: moveAppsDialog.open()
+                    }
+                    QQC2.Button {
+                        visible: appStorageCard.mode === "moved"
+                        icon.name: "go-previous"
+                        text: L.t("Move back to the system disk…")
+                        onClicked: moveBackDialog.open()
+                    }
+                }
+            }
+        }
+
+        // Choosing the drive
+        Kirigami.Dialog {
+            id: moveAppsDialog
+            title: L.t("Move apps to another drive")
+            preferredWidth: Kirigami.Units.gridUnit * 30
+            standardButtons: Kirigami.Dialog.NoButton
+            property string chosen: ""
+            onOpened: {
+                var t = (appStorageCard.info.targets || []).filter(d => d.enough)
+                chosen = t.length > 0 ? t[0].path : ""
+            }
+            customFooterActions: [
+                Kirigami.Action {
+                    text: L.t("Move")
+                    icon.name: "go-next"
+                    enabled: moveAppsDialog.chosen !== ""
+                    onTriggered: {
+                        moveAppsDialog.close()
+                        page.whenClosed("move", moveAppsDialog.chosen)
+                    }
+                },
+                Kirigami.Action {
+                    text: L.t("Cancel")
+                    icon.name: "dialog-cancel"
+                    onTriggered: moveAppsDialog.close()
+                }
+            ]
+            ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    text: L.t("The apps, their settings and data go to the drive you choose, for every account on this computer. While they move, apps can't be used; big apps can take a while.")
+                }
+                Repeater {
+                    model: appStorageCard.info.targets || []
+                    delegate: QQC2.RadioButton {
+                        required property var modelData
+                        Layout.fillWidth: true
+                        enabled: modelData.enough
+                        checked: moveAppsDialog.chosen === modelData.path
+                        text: modelData.name + " · " + (modelData.enough ? modelData.free
+                                                        : L.tf("{free}, not enough", { free: modelData.free }))
+                        onClicked: moveAppsDialog.chosen = modelData.path
+                    }
+                }
+            }
+        }
+
+        // Something is open that must be closed first
+        Kirigami.PromptDialog {
+            id: runningDialog
+            property string action: ""     // move (to target), rest (the accounts still on the system disk), back
+            property string target: ""
+            title: L.t("Close the open apps first")
+            subtitle: L.tf("These are open now: {apps}. Close them, or let Sloth Center close them (unsaved work in them is lost).",
+                           { apps: appStorage.runningApps.join(", ") })
+            standardButtons: Kirigami.Dialog.NoButton
+            customFooterActions: [
+                Kirigami.Action {
+                    text: L.t("Close them and continue")
+                    icon.name: "window-close"
+                    onTriggered: {
+                        runningDialog.close()
+                        appStorage.closeRunning()
+                        page.whenClosed(runningDialog.action, runningDialog.target)
+                    }
+                },
+                Kirigami.Action {
+                    text: L.t("Cancel")
+                    icon.name: "dialog-cancel"
+                    onTriggered: runningDialog.close()
+                }
+            ]
+        }
+
+        Kirigami.PromptDialog {
+            id: moveBackDialog
+            title: L.t("Move the apps back to the system disk?")
+            subtitle: L.t("The apps, their settings and data come back to the system disk, for every account. It needs as much free space there as they take on the other drive.")
+            standardButtons: Kirigami.Dialog.NoButton
+            customFooterActions: [
+                Kirigami.Action {
+                    text: L.t("Move back")
+                    icon.name: "go-previous"
+                    onTriggered: {
+                        moveBackDialog.close()
+                        page.whenClosed("back", "")
+                    }
+                },
+                Kirigami.Action {
+                    text: L.t("Cancel")
+                    icon.name: "dialog-cancel"
+                    onTriggered: moveBackDialog.close()
+                }
+            ]
+        }
+
+        Kirigami.PromptDialog {
+            id: forgetDialog
+            title: L.t("Forget the drive with the apps?")
+            subtitle: L.t("Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.")
+            standardButtons: Kirigami.Dialog.NoButton
+            customFooterActions: [
+                Kirigami.Action {
+                    text: L.t("Forget it")
+                    icon.name: "edit-delete"
+                    onTriggered: {
+                        forgetDialog.close()
+                        appStorage.forget()
+                    }
+                },
+                Kirigami.Action {
+                    text: L.t("Cancel")
+                    icon.name: "dialog-cancel"
+                    onTriggered: forgetDialog.close()
+                }
+            ]
         }
 
         Repeater {

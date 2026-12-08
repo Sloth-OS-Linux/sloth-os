@@ -41,6 +41,8 @@ ACCOUNT = Path("/var/lib/sloth-os/factory-reset-account.json")   # root only (pa
 FIRST_USER = Path("/etc/sloth-os/first-user.json")
 HOME_ROOT = Path("/var/home")
 HOME_SNAPSHOTS = "/usr/libexec/sloth-os/home-snapshots"
+APP_STORAGE = "/usr/libexec/sloth-os/app-storage"
+APP_STORAGE_STATE = Path("/etc/sloth-os/app-storage.json")
 BOOT_ENV = "/usr/libexec/sloth-os/boot-env"
 KARGS_D = Path("/usr/lib/bootc/kargs.d")
 CENTER_TRANSLATIONS = Path("/usr/lib/sloth-os/sloth-center/sloth_center/translations")
@@ -271,10 +273,25 @@ def reset_etc(etc, defaults, keep):
     return restored, removed
 
 
+def app_storage_keep(etc="/etc"):
+    """Apps on another drive (app-storage): its state and the mount units stay, so the apps stay where they are."""
+    try:
+        data = json.loads((Path(etc) / "sloth-os/app-storage.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    keep = {"sloth-os/app-storage.json"}
+    for part in data.get("parts", []) if isinstance(data, dict) else []:
+        unit = part.get("unit") if isinstance(part, dict) else None
+        if isinstance(unit, str) and re.fullmatch(r"[\w\\.-]+\.mount", unit):
+            keep.update({f"systemd/system/{unit}", f"systemd/system/local-fs.target.wants/{unit}"})
+    return keep
+
+
 def etc_keep(mode, etc="/etc"):
     keep = set(ETC_KEEP)
     if mode == "keep":
         keep.update(ETC_KEEP_FILES_MODE)
+        keep.update(app_storage_keep(etc))
         if os.path.exists(os.path.join(etc, "sssd/sssd.conf")):
             keep.update(ETC_KEEP_DOMAIN)
     return keep
@@ -422,6 +439,11 @@ def boot():
     run(["flatpak", "uninstall", "--system", "--all", "--noninteractive"], check=False)
     run(["flatpak", "uninstall", "--system", "--unused", "--noninteractive"], check=False)
     if mode == "all":
+        # apps on another drive: the folders become ordinary ones again, the copies there go (nothing is mounted in
+        # the home folders being deleted)
+        if APP_STORAGE_STATE.exists():
+            r = step(run, [APP_STORAGE, "reset"], False)
+            log.info("apps on another drive: %s", (r.stdout or r.stderr).strip()[-300:] if r else "")
         step(delete_accounts)
 
     log.info("/etc: reset, deleted: %s", step(reset_etc, "/etc", "/usr/etc", etc_keep(mode)))

@@ -74,6 +74,7 @@ def main():
     from .containers import ContainersController
     from .devpanel import DevPanelController
     from .disks import DisksController
+    from .app_storage import AppStorageController
     from .netfolders import NetFoldersController
     from .sharing import SharingController
     from .netlimit import NetLimitController
@@ -126,6 +127,7 @@ def main():
     health = HealthController()
     feedback = FeedbackController()
     disks = DisksController()
+    app_storage = AppStorageController()
     netfolders = NetFoldersController()
     sharing = SharingController()
     netlimit = NetLimitController()
@@ -169,6 +171,7 @@ def main():
     engine.rootContext().setContextProperty("health", health)
     engine.rootContext().setContextProperty("feedback", feedback)
     engine.rootContext().setContextProperty("disks", disks)
+    engine.rootContext().setContextProperty("appStorage", app_storage)
     engine.rootContext().setContextProperty("netfolders", netfolders)
     engine.rootContext().setContextProperty("sharing", sharing)
     engine.rootContext().setContextProperty("netlimit", netlimit)

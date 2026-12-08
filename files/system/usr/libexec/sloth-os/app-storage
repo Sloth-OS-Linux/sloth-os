@@ -1,0 +1,621 @@
+#!/usr/bin/python3 -I
+"""Apps on another drive (Sloth Center → Disks → "Where apps are stored"); runs as root, through sloth-helper.
+
+Flatpak apps live in /var/lib/flatpak (installed for everyone) and in each account's ~/.local/share/flatpak
+(installed just for that account); their settings and data in ~/.var/app. "move" copies these folders to another
+internal drive and mounts each copy in the original's place (a bind mount, one systemd .mount unit each). Discover,
+the Start menu and the apps see the same folders as before, only the space is used on the other drive, and new
+apps go there too. "back" brings everything home again.
+
+  app-storage move <mount point>   the apps go to the drive mounted there
+  app-storage back                 the apps come back to the system disk
+  app-storage forget               the other drive is gone for good: its folders become ordinary, empty folders again
+                                   (the apps that were on it have to be installed again)
+  app-storage reset                "Remove everything" (factory-reset): like forget, and the copies on the other
+                                   drive are deleted too
+move, back and forget print JSON line by line: {"stage": …, "percent": …}, at the end {"ok": …, "error": …}.
+
+Safety:
+  - nothing is deleted before its copy is in place, mounted and checked (the same apps are listed as before);
+    on any error the parts already switched go back, and the copy on the other drive is removed;
+  - the folder left under a mount point is empty and made immutable (chattr +i): if the other drive is missing at
+    startup, an app can't be installed into the hidden, wrong place, and Sloth Center says what is wrong;
+  - only an internal drive with a Linux file system that is mounted at every start (/etc/fstab) is accepted; a
+    drive mounted by the file manager (/run/media) gets an /etc/fstab line first, under /var/mnt;
+  - every account's apps go (not the guest account, which is emptied at every sign-out); accounts made later keep
+    theirs on the system disk until "move" runs again (Sloth Center offers it).
+The state: /etc/sloth-os/app-storage.json (everyone may read it). factory-reset keeps it in "keep" mode and runs
+"reset" in "all" mode.
+"""
+import json
+import os
+import pwd
+import re
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+STATE = Path("/etc/sloth-os/app-storage.json")
+UNIT_DIR = Path("/etc/systemd/system")
+FSTAB = Path("/etc/fstab")
+GUEST_MARKER = Path("/etc/sloth-os/guest.json")
+DIR_NAME = "sloth-os-apps"            # on the other drive
+OLD, NEW = ".sloth-old", ".sloth-new"  # beside a folder while it is being switched
+SUPPORTED_FS = {"btrfs", "ext4", "ext3", "xfs", "f2fs", "bcachefs"}
+MOUNT_ROOTS = ("/var/mnt/", "/run/media/")
+MARGIN = 2 * 1024 ** 3                # this much stays free on the drive the apps go to
+# While the apps move, nothing may change them: the system helper (installs from Discover), the automatic updates
+SERVICES = ("flatpak-system-helper.service", "flatpak-system-update.service", "system-flatpak-setup.service")
+UNIT_MARK = "# Sloth OS: apps on another drive (/usr/libexec/sloth-os/app-storage). Sloth Center -> Disks.\n"
+
+
+def out(**msg):
+    print(json.dumps(msg), flush=True)
+
+
+def stage(name, percent=None):
+    out(stage=name, **({} if percent is None else {"percent": int(percent)}))
+
+
+class Failure(Exception):
+    """An error with a key Sloth Center has a text for."""
+
+    def __init__(self, key, detail=""):
+        super().__init__(f"{key}: {detail}" if detail else key)
+        self.key, self.detail = key, detail
+
+
+def run(cmd, check=True, timeout=600):
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+    if check and r.returncode != 0:
+        raise Failure("failed", f"{' '.join(map(str, cmd))}: {(r.stderr or r.stdout).strip()[-400:]}")
+    return r
+
+
+# --- What is where --------------------------------------------------------------------------------------------
+
+def device(path):
+    """The partition a folder is really on (also behind a bind mount): "/dev/nvme0n1p3"; "" if unknown."""
+    r = run(["findmnt", "-n", "-o", "SOURCE", "-T", str(path)], check=False, timeout=10)
+    return r.stdout.strip().split("[")[0]
+
+
+def mount_points():
+    with open("/proc/self/mountinfo", encoding="utf-8") as f:
+        return {line.split()[4].replace(r"\040", " ") for line in f}
+
+
+def is_mounted(path):
+    return str(path) in mount_points()
+
+
+def guest_user():
+    try:
+        data = json.loads(GUEST_MARKER.read_text(encoding="utf-8"))
+        return data.get("user") if isinstance(data, dict) else None
+    except (OSError, ValueError):
+        return None
+
+
+def accounts():
+    """The local accounts whose apps move: [(name, uid, gid, home)] (not the guest account)."""
+    guest = guest_user()
+    found = []
+    for pw in pwd.getpwall():
+        if not 1000 <= pw.pw_uid < 60000 or pw.pw_name == guest:
+            continue
+        home = Path(os.path.realpath(pw.pw_dir))
+        if str(home).startswith("/var/home/") and home.is_dir():
+            found.append((pw.pw_name, pw.pw_uid, pw.pw_gid, home))
+    return sorted(found)
+
+
+def parts(root):
+    """Every folder that goes, with its copy's place on the other drive: [{"where", "what", "user"}]."""
+    items = [{"where": "/var/lib/flatpak", "what": f"{root}/system", "user": ""}]
+    for name, _uid, _gid, home in accounts():
+        items.append({"where": f"{home}/.local/share/flatpak", "what": f"{root}/users/{name}/flatpak", "user": name})
+        items.append({"where": f"{home}/.var/app", "what": f"{root}/users/{name}/app-data", "user": name})
+    return items
+
+
+def load_state():
+    try:
+        data = json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) and isinstance(data.get("parts"), list) else {}
+
+
+def save_state(state):
+    if not state.get("parts"):
+        STATE.unlink(missing_ok=True)
+        return
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = STATE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
+    os.chmod(tmp, 0o644)
+    tmp.replace(STATE)
+    run(["restorecon", str(STATE)], check=False)
+
+
+def unit_name(where):
+    return run(["systemd-escape", "--path", "--suffix=mount", where]).stdout.strip()
+
+
+# --- Checks ---------------------------------------------------------------------------------------------------
+
+def fstab_targets():
+    r = run(["findmnt", "--fstab", "-n", "-o", "TARGET"], check=False, timeout=10)
+    return {os.path.realpath(t) for t in r.stdout.split("\n") if t.strip()}
+
+
+def check_target(target):
+    """The drive the apps go to: [mount point (/var/mnt/…), its findmnt entry]. Raises Failure."""
+    target = os.path.realpath(target)
+    r = run(["findmnt", "--json", "-o", "TARGET,SOURCE,FSTYPE,UUID,LABEL", "--mountpoint", target],
+            check=False, timeout=10)
+    try:
+        fs = json.loads(r.stdout or "{}")["filesystems"][0]
+    except (ValueError, KeyError, IndexError):
+        raise Failure("no-drive", target) from None
+    if not target.startswith(MOUNT_ROOTS):
+        raise Failure("no-drive", target)
+    if fs.get("fstype") not in SUPPORTED_FS:
+        raise Failure("filesystem", fs.get("fstype") or "")
+    source = (fs.get("source") or "").split("[")[0]
+    if not source or source == device("/var"):
+        raise Failure("same-drive", source)
+    hotplug = run(["lsblk", "-s", "-n", "-o", "HOTPLUG", source], check=False, timeout=10).stdout.split()
+    if "1" in hotplug:
+        raise Failure("removable", source)
+    return fs
+
+
+def make_permanent(fs):
+    """A drive mounted by the file manager (/run/media/…) goes into /etc/fstab under /var/mnt, so it is there at
+    every start before the apps are. -> the mount point to use."""
+    target = os.path.realpath(fs["target"])
+    if target in fstab_targets():
+        return target
+    uuid = fs.get("uuid") or ""
+    if not re.fullmatch(r"[0-9A-Fa-f-]{8,64}", uuid):
+        raise Failure("no-drive", "no UUID")
+    src = fs.get("source") or ""
+    if "[" in src and not src.endswith("[/]"):
+        raise Failure("no-drive", "a btrfs subvolume")
+    name = re.sub(r"[^A-Za-z0-9_-]", "", fs.get("label") or "")[:32] or "disk-" + uuid[:8]
+    point, n = Path("/var/mnt") / name, 2
+    while point.exists() and (is_mounted(point) or any(point.iterdir())):
+        point, n = Path("/var/mnt") / f"{name}-{n}", n + 1
+    point.mkdir(parents=True, exist_ok=True)
+    line = f"UUID={uuid} {point} {fs['fstype']} defaults,noatime,nofail,x-systemd.device-timeout=30s 0 0\n"
+    text = FSTAB.read_text(encoding="utf-8")
+    tmp = FSTAB.with_name("fstab.sloth-tmp")
+    tmp.write_text(text + ("" if text.endswith("\n") or not text else "\n") + line, encoding="utf-8")
+    shutil.copymode(FSTAB, tmp)
+    tmp.replace(FSTAB)
+    run(["restorecon", str(FSTAB)], check=False)
+    run(["systemctl", "daemon-reload"])
+    run(["mount", str(point)])
+    return str(point)
+
+
+def running_apps():
+    """Whether an app runs (every Flatpak app runs in bwrap, Windows programs' Steam runtime too) or Discover is open."""
+    return any(run(["pgrep", "-x", name], check=False).returncode == 0 for name in ("bwrap", "plasma-discover"))
+
+
+def wait_quiet(limit_s=900):
+    """An app update (flatpak) that started meanwhile finishes first."""
+    end = time.time() + limit_s
+    while run(["pgrep", "-x", "flatpak"], check=False).returncode == 0:
+        if time.time() > end:
+            raise Failure("busy")
+        stage("waiting")
+        time.sleep(5)
+
+
+def du(paths):
+    existing = [str(p) for p in paths if os.path.isdir(p)]
+    if not existing:
+        return 0
+    # without -x: the cache folders in ~/.var/app can be Btrfs subvolumes (home-snapshots), and they go too
+    r = run(["du", "-s", "-c", "-B1", *existing], check=False, timeout=3600)
+    try:
+        return int(r.stdout.strip().splitlines()[-1].split()[0])
+    except (ValueError, IndexError):
+        return 0
+
+
+def app_lists():
+    """The installed apps and runtimes (for everyone, and each account's), to compare before and after."""
+    lists = {"": run(["flatpak", "--system", "list", "--columns=ref"], check=False).stdout.split()}
+    for name, uid, gid, home in accounts():
+        r = run(["setpriv", f"--reuid={uid}", f"--regid={gid}", "--clear-groups", "--", "env", f"HOME={home}",
+                 "flatpak", "--user", "list", "--columns=ref"], check=False)
+        lists[name] = r.stdout.split()
+    return lists
+
+
+# --- Copying --------------------------------------------------------------------------------------------------
+
+def rsync(src, dst, done=0, total=0, lo=0, hi=0, delete=False):
+    """Copies src into dst (contents, owners, permissions, hard links, ACLs, SELinux labels); with a total, the
+    progress from lo to hi percent. -> the bytes copied."""
+    Path(dst).mkdir(parents=True, exist_ok=True)
+    cmd = ["rsync", "-aHAX", "--numeric-ids", "--info=progress2", "--no-inc-recursive"] + \
+          (["--delete"] if delete else []) + [f"{src}/", f"{dst}/"]
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    copied, last, buf = 0, -1, b""
+    while True:
+        chunk = p.stdout.read(4096)
+        if not chunk:
+            break
+        buf += chunk
+        *lines, buf = re.split(rb"[\r\n]", buf)
+        for line in lines:
+            m = re.match(rb"\s*([\d,.]+)\s+\d+%", line)
+            if m:
+                copied = int(re.sub(rb"\D", b"", m.group(1)) or 0)
+                pct = lo + (hi - lo) * min(1.0, (done + copied) / total) if total else -1
+                if pct >= 0 and int(pct) != last:
+                    last = int(pct)
+                    stage("copying", pct)
+    err = p.stderr.read().decode(errors="replace")
+    if p.wait() != 0:
+        raise Failure("copy", err.strip()[-400:])
+    return copied
+
+
+def same_attrs(src, dst):
+    st = os.lstat(src)
+    os.chown(dst, st.st_uid, st.st_gid)
+    os.chmod(dst, st.st_mode & 0o7777)
+    try:
+        os.setxattr(dst, "security.selinux", os.getxattr(src, "security.selinux"))
+    except OSError:
+        pass
+
+
+def delete_tree(path):
+    """Deletes a folder with everything in it, also the Btrfs subvolumes in it (home-snapshots makes the apps' cache
+    folders subvolumes); never across a mount point."""
+    path = str(path)
+    if not os.path.lexists(path):
+        return
+    points = mount_points()
+    if any(m == path or m.startswith(path.rstrip("/") + "/") for m in points):
+        raise Failure("failed", f"something is mounted in {path}")
+    shutil.rmtree(path, ignore_errors=True)
+    if not os.path.lexists(path):
+        return
+    subvolumes = []
+    for root, dirs, _files in os.walk(path):
+        for d in dirs:
+            full = os.path.join(root, d)
+            try:
+                if os.lstat(full).st_ino == 256:
+                    subvolumes.append(full)
+            except OSError:
+                pass
+    for sv in sorted(subvolumes, key=len, reverse=True):
+        run(["btrfs", "subvolume", "delete", sv], check=False)
+    if os.path.lexists(path) and os.lstat(path).st_ino == 256:
+        run(["btrfs", "subvolume", "delete", path], check=False)
+    shutil.rmtree(path, ignore_errors=True)
+
+
+def immutable(path, on):
+    run(["chattr", "+i" if on else "-i", str(path)], check=False)
+
+
+def write_unit(part, target):
+    unit = unit_name(part["where"])
+    (UNIT_DIR / unit).write_text(
+        UNIT_MARK +
+        "[Unit]\n"
+        f"Description=Apps on another drive: {part['where']}\n"
+        f"RequiresMountsFor={target}\n"
+        "Before=flatpak-system-helper.service\n\n"
+        "[Mount]\n"
+        f"What={part['what']}\n"
+        f"Where={part['where']}\n"
+        "Type=none\n"
+        "Options=bind\n\n"
+        "[Install]\n"
+        "WantedBy=local-fs.target\n", encoding="utf-8")
+    run(["restorecon", str(UNIT_DIR / unit)], check=False)
+    return unit
+
+
+def unmount(part):
+    """Stops a part's bind mount and deletes its unit; the folder under it becomes an ordinary one again."""
+    unit = part.get("unit") or unit_name(part["where"])
+    run(["systemctl", "disable", "--now", unit], check=False)
+    (UNIT_DIR / unit).unlink(missing_ok=True)
+    run(["systemctl", "daemon-reload"], check=False)
+    if is_mounted(part["where"]):
+        run(["umount", part["where"]], check=False)
+    if is_mounted(part["where"]):
+        run(["umount", "--lazy", part["where"]])
+    immutable(part["where"], False)
+
+
+def switch(part, target):
+    """The copy takes the folder's place: the folder aside, an empty one (immutable) in its place, the copy mounted
+    on it. On an error the folder goes back."""
+    where = Path(part["where"])
+    old = where.with_name(where.name + OLD)
+    os.rename(where, old)
+    try:
+        where.mkdir()
+        same_attrs(old, where)
+        immutable(where, True)
+        part["unit"] = write_unit(part, target)
+        run(["systemctl", "daemon-reload"])
+        run(["systemctl", "enable", "--now", part["unit"]])
+        if not is_mounted(where) or device(where) == device("/var"):
+            raise Failure("mount", str(where))
+    except Exception:
+        unmount(part)
+        if where.is_dir() and not is_mounted(where):
+            where.rmdir()
+        os.rename(old, where)
+        raise
+
+
+def recover():
+    """The traces of an interrupted run: a folder whose switch did not finish goes back to its place, unfinished
+    copies are deleted."""
+    state = load_state()
+    switched = {p["where"] for p in state.get("parts", [])}
+    for part in parts(state.get("root") or "/nonexistent"):
+        where = Path(part["where"])
+        old, new = where.with_name(where.name + OLD), where.with_name(where.name + NEW)
+        if old.exists() and part["where"] not in switched:
+            unmount(part)
+            if where.is_dir() and not is_mounted(where):
+                delete_tree(where)
+            os.rename(old, where)
+        elif old.exists() and is_mounted(where):
+            delete_tree(old)            # the copy is in place and mounted: the original is not needed
+        if new.exists():
+            if is_mounted(where):
+                delete_tree(new)        # "back" was interrupted while copying: the apps are still on the other drive
+                continue
+            # "back" was interrupted after the unmount: the copy home is complete, it takes the folder's place
+            immutable(where, False)
+            if where.is_dir() and not any(where.iterdir()):
+                where.rmdir()
+            if not where.exists():
+                os.rename(new, where)
+                state["parts"] = [q for q in state.get("parts", []) if q["where"] != part["where"]]
+                save_state(state)
+            else:
+                delete_tree(new)
+
+
+class Paused:
+    """The services that could change the apps are held back while they move."""
+
+    def __enter__(self):
+        for s in SERVICES:
+            run(["systemctl", "mask", "--runtime", s], check=False)
+        return self
+
+    def __exit__(self, *exc):
+        for s in SERVICES:
+            run(["systemctl", "unmask", "--runtime", s], check=False)
+        return False
+
+
+# --- Moving there and back ------------------------------------------------------------------------------------
+
+def move(target):
+    if running_apps():
+        raise Failure("apps-running")
+    stage("checking", 0)
+    fs = check_target(target)
+    state = load_state()
+    if state.get("parts") and os.path.realpath(state.get("target", "")) != os.path.realpath(fs["target"]):
+        raise Failure("elsewhere", state.get("target", ""))     # the rest goes where the others are
+    target = make_permanent(fs)
+    root = f"{target}/{DIR_NAME}"
+    done_parts = {p["where"] for p in state.get("parts", [])}
+    todo = [p for p in parts(root) if p["where"] not in done_parts]
+    if any(is_mounted(p["where"]) for p in todo):
+        raise Failure("by-hand")
+    if not todo:
+        return {"ok": True, "moved": 0}
+    for p in todo:                              # folders not made yet go too (the account's later apps)
+        make_dirs(p)
+    total = du([p["where"] for p in todo])
+    if shutil.disk_usage(target).free < total + MARGIN:
+        raise Failure("no-space", str(total + MARGIN))
+    before = app_lists()
+    with Paused():
+        Path(root).mkdir(mode=0o755, exist_ok=True)
+        (Path(root) / "README.txt").write_text(
+            "Sloth OS keeps the apps of this computer here (Sloth Center -> Disks -> Where apps are stored).\n"
+            "Don't delete or rename this folder: the apps would stop working. To bring them back to the system\n"
+            "disk, use \"Move back to the system disk\" in Sloth Center.\n", encoding="utf-8")
+        users_dir = Path(root) / "users"
+        users_dir.mkdir(mode=0o755, exist_ok=True)
+        for name, uid, gid, _home in accounts():
+            d = users_dir / name
+            d.mkdir(mode=0o700, exist_ok=True)
+            os.chown(d, uid, gid)                # other accounts can't look into each other's app data
+            os.chmod(d, 0o700)
+        switched = []
+        try:
+            done = 0
+            for p in todo:                     # 1. the big copy, while the apps are where they were
+                done += rsync(p["where"], p["what"], done, total, 2, 85)
+            stage("switching", 86)
+            for i, p in enumerate(todo):       # 2. one more copy of what changed meanwhile, then the switch
+                if running_apps():
+                    raise Failure("apps-running")
+                wait_quiet()
+                rsync(p["where"], p["what"], delete=True)
+                same_attrs(p["where"], p["what"])
+                switch(p, target)
+                switched.append(p)
+                state = {"target": target, "root": root, "parts": load_state().get("parts", []) + [p]}
+                save_state(state)
+                stage("switching", 86 + 8 * (i + 1) / len(todo))
+            stage("verifying", 95)
+            after = app_lists()
+            if any(sorted(before.get(k, [])) != sorted(after.get(k, [])) for k in before):
+                raise Failure("verify", json.dumps({k: [before.get(k), after.get(k)] for k in before
+                                                    if sorted(before.get(k, [])) != sorted(after.get(k, []))})[-400:])
+        except Exception:
+            for p in reversed(switched):       # everything goes back as it was
+                try:
+                    unswitch_failed_move(p)
+                except Exception as e:  # noqa: BLE001 (the others still go back; recover() finishes this one)
+                    print(f"app-storage: putting back {p['where']}: {e!r}", file=sys.stderr)
+            state = load_state()
+            state["parts"] = [q for q in state.get("parts", []) if q["where"] not in {p["where"] for p in switched}]
+            save_state(state)
+            for p in todo:
+                shutil.rmtree(p["what"], ignore_errors=True)
+            if not load_state().get("parts"):
+                shutil.rmtree(root, ignore_errors=True)
+            raise
+    stage("freeing", 97)
+    for p in switched:                         # 3. only now: the originals go, the space is free
+        delete_tree(Path(p["where"]).with_name(Path(p["where"]).name + OLD))
+    return {"ok": True, "moved": len(switched)}
+
+
+def make_dirs(part):
+    """A folder that does not exist yet, with the parents missing, owned by the account (restorecon: its label)."""
+    where = Path(part["where"])
+    owner = pwd.getpwnam(part["user"]) if part["user"] else None
+    missing = []
+    d = where
+    while not d.exists():
+        missing.append(d)
+        d = d.parent
+    for d in reversed(missing):
+        d.mkdir(mode=0o700 if owner else 0o755)
+        if owner:
+            os.chown(d, owner.pw_uid, owner.pw_gid)
+        run(["restorecon", str(d)], check=False)
+
+
+def unswitch_failed_move(part):
+    """During a failed move: the original (still beside it, untouched) goes back in its place."""
+    where = Path(part["where"])
+    unmount(part)
+    if where.is_dir() and not is_mounted(where):
+        where.rmdir()
+    os.rename(where.with_name(where.name + OLD), where)
+
+
+def back():
+    if running_apps():
+        raise Failure("apps-running")
+    stage("checking", 0)
+    state = load_state()
+    todo = state.get("parts", [])
+    if not todo:
+        return {"ok": True, "moved": 0}
+    if any(not is_mounted(p["where"]) for p in todo):
+        raise Failure("drive-missing")
+    total = du([p["what"] for p in todo])
+    if shutil.disk_usage("/var").free < total + MARGIN:
+        raise Failure("no-space-home", str(total + MARGIN))
+    before = app_lists()
+    with Paused():
+        copies = []
+        try:
+            done = 0
+            for p in todo:                     # 1. a copy home beside each folder (the folder is the mount now)
+                where = Path(p["where"])
+                new = where.with_name(where.name + NEW)
+                done += rsync(p["what"], new, done, total, 2, 85)
+                copies.append((p, new))
+            stage("switching", 86)
+            for i, (p, new) in enumerate(copies):
+                if running_apps():
+                    raise Failure("apps-running")
+                wait_quiet()
+                rsync(p["what"], new, delete=True)
+                same_attrs(p["what"], new)
+                where = Path(p["where"])
+                unmount(p)                     # 2. the mount goes, the copy home takes the empty folder's place
+                if where.is_dir() and not any(where.iterdir()):
+                    where.rmdir()
+                os.rename(new, where)
+                state["parts"] = [q for q in state["parts"] if q["where"] != p["where"]]
+                save_state(state)
+                stage("switching", 86 + 8 * (i + 1) / len(copies))
+            stage("verifying", 95)
+            after = app_lists()
+            if any(sorted(before.get(k, [])) != sorted(after.get(k, [])) for k in before):
+                raise Failure("verify")
+        except Exception:
+            for p, new in copies:
+                if new.exists():
+                    delete_tree(new)
+            raise
+    stage("freeing", 97)
+    for p in todo:                             # 3. the copies on the other drive go
+        shutil.rmtree(p["what"], ignore_errors=True)
+    root = Path(state.get("root") or "/nonexistent")
+    if root.is_dir():
+        shutil.rmtree(root, ignore_errors=True)
+    return {"ok": True, "moved": len(todo)}
+
+
+def forget(delete_copies=False):
+    """The apps' folders become ordinary, empty folders on the system disk again (the drive is gone, or "Remove
+    everything"). With delete_copies, the copies on the other drive are deleted too, if it is there."""
+    state = load_state()
+    for p in state.get("parts", []):
+        unmount(p)                             # the folder under it stays, empty and ordinary again
+        if delete_copies and os.path.isdir(p["what"]):
+            shutil.rmtree(p["what"], ignore_errors=True)
+    if delete_copies and state.get("root") and os.path.isdir(state["root"]):
+        shutil.rmtree(state["root"], ignore_errors=True)
+    STATE.unlink(missing_ok=True)
+    run(["systemctl", "daemon-reload"], check=False)
+    return {"ok": True}
+
+
+def main(argv):
+    if os.geteuid() != 0:
+        out(ok=False, error="root needed")
+        return 1
+    op, args = (argv[0], argv[1:]) if argv else ("", [])
+    try:
+        recover()
+        if op == "move" and len(args) == 1 and args[0].startswith("/"):
+            result = move(args[0])
+        elif op == "back" and not args:
+            result = back()
+        elif op == "forget" and not args:
+            result = forget()
+        elif op == "reset" and not args:
+            result = forget(delete_copies=True)
+        else:
+            out(ok=False, error="unknown operation")
+            return 2
+    except Failure as e:
+        print(f"app-storage {op}: {e}", file=sys.stderr)
+        out(ok=False, error=e.key, detail=e.detail)
+        return 1
+    except Exception as e:  # noqa: BLE001
+        print(f"app-storage {op}: {e!r}", file=sys.stderr)
+        out(ok=False, error="failed", detail=str(e)[-400:])
+        return 1
+    out(**result)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

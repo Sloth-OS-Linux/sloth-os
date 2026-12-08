@@ -81,6 +81,9 @@ Operations:
                                                  administrator, emptied when it signs out and at every start
                                                  (JSON on the input: {"fullname"}; /usr/libexec/sloth-os/guest-reset)
   guest-off                                      deletes the guest account
+  app-storage move <mount point>|back|forget     the apps (Flatpak) on another internal drive, or back on the system
+                                                 disk; forget: that drive is gone for good (/usr/libexec/sloth-os/
+                                                 app-storage; JSON lines on the output)
 
 The parental controls (child-*) and the guest account (guest-*) are available only as sloth-helper-family
 (org.slothos.helper.family, Sloth Center's "users" topic); child-* only on ordinary accounts other than the caller's:
@@ -770,6 +773,9 @@ def network_kind(uuid, kind):
 SNAPSHOTS_CONF = "/etc/sloth-os/snapshots.json"
 HOME_SNAPSHOTS = "/usr/libexec/sloth-os/home-snapshots"
 FACTORY_RESET = "/usr/libexec/sloth-os/factory-reset"
+APP_STORAGE = "/usr/libexec/sloth-os/app-storage"
+# a mount point of another drive: under /var/mnt (the installer, /etc/fstab) or /run/media (the file manager)
+MOUNT_POINT_RE = re.compile(r"^/(var/mnt|mnt|run/media)/[^\x00\n]{1,200}$")
 
 
 def snapshots_config(**changes):
@@ -1138,6 +1144,12 @@ def main(argv):
         # the process prints its steps line by line, so it produces the output directly (it reads the input too)
         sys.stdout.flush()
         os.execv(FACTORY_RESET, [FACTORY_RESET, "prepare", args[0]])
+    elif op == "app-storage" and not VERSIONS_ONLY and (
+            args in (["back"], ["forget"]) or (len(args) == 2 and args[0] == "move" and MOUNT_POINT_RE.match(args[1])
+                                               and ".." not in args[1].split("/"))):
+        # copying the apps takes minutes and prints its progress line by line, so it produces the output directly
+        sys.stdout.flush()
+        os.execv(APP_STORAGE, [APP_STORAGE, *args])
     elif op == "factory-reset-cancel" and not args and not VERSIONS_ONLY:
         r = subprocess.run([FACTORY_RESET, "cancel"], capture_output=True, text=True, timeout=600)
         try:
