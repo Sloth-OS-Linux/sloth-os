@@ -54,7 +54,7 @@ def list_drives():
             kind = tr("Removable drive")
         drives[path] = {"name": (d.get("Vendor", "") + " " + d.get("Model", "")).strip() or tr("Drive"),
                         "kind": kind, "size": d["Size"], "health": health,
-                        "temp": round(temp - 273.15) if temp else 0, "mounts": [], "used": 0, "total": 0}
+                        "temp": round(temp - 273.15) if temp else 0, "mounts": [], "used": 0, "total": 0, "free": 0}
 
     for path, ifs in objs.items():
         fs, block = ifs.get(UD + ".Filesystem"), ifs.get(UD + ".Block")
@@ -69,6 +69,7 @@ def list_drives():
             st = os.statvfs(mounts[0])
             drive["total"] += st.f_blocks * st.f_frsize
             drive["used"] += (st.f_blocks - st.f_bfree) * st.f_frsize
+            drive["free"] += st.f_bavail * st.f_frsize   # what can really be used, as the file manager says
         except OSError:
             pass
 
@@ -77,7 +78,7 @@ def list_drives():
         total = d["total"] or d["size"]
         d["usedPercent"] = round(100 * d["used"] / total) if d["total"] else 0
         d["usageText"] = tr("{used} used / {total}, {free} free", used=_size_text(d["used"]),
-                            total=_size_text(d["total"]), free=_size_text(d["total"] - d["used"])) \
+                            total=_size_text(d["total"]), free=_size_text(d["free"])) \
             if d["total"] else tr("{size}, not mounted", size=_size_text(d["size"]))
         d["system"] = "/" in d["mounts"] or "/var" in d["mounts"] or "/sysroot" in d["mounts"]
         d["openPath"] = next((m for m in d["mounts"] if m not in ("/", "/boot", "/boot/efi", "/sysroot")),
@@ -107,6 +108,17 @@ def _du(*paths):
         return 0
 
 
+def _device(path):
+    """The partition a folder is really on, also when another drive's folder is mounted in its place (bind mount),
+    e.g. "/dev/nvme0n1p3"; "" if it cannot be told."""
+    try:
+        r = subprocess.run(["findmnt", "-n", "-o", "SOURCE", "-T", str(path)], capture_output=True, text=True,
+                           timeout=10)
+        return r.stdout.strip().split("[")[0]
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
 def space_usage():
     """What uses the space on the system disk, in plain categories (largest first).
 
@@ -115,18 +127,25 @@ def space_usage():
     folder-by-folder sum would be many times the real size."""
     st = os.statvfs("/var")
     total, used = st.f_blocks * st.f_frsize, (st.f_blocks - st.f_bfree) * st.f_frsize
-    home_dev = HOME.stat().st_dev
-    on_home = [p for p in library.libraries() if p.exists() and p.stat().st_dev == home_dev]
+    system_disk = _device("/var")
+
+    def here(*paths):
+        """Only the folders on the system disk: apps or games moved to another drive (and mounted back in their
+        place) do not take space here."""
+        return [p for p in paths if Path(p).exists() and _device(p) == system_disk]
+
+    games_in_apps = here(*[p for p in GAME_DIRS if ".var/app" in str(p)])
     sizes = {
-        "games": _du(*GAME_DIRS),
-        "windows": _du(*on_home),
-        "apps": max(0, _du("/var/lib/flatpak", HOME / ".local/share/flatpak", HOME / ".var/app")
-                    - _du(*[p for p in GAME_DIRS if ".var/app" in str(p)])),
-        "cache": _du(HOME / ".cache"),
+        "games": _du(*here(*GAME_DIRS)),
+        "windows": _du(*here(*library.libraries())),
+        "apps": max(0, _du(*here("/var/lib/flatpak", HOME / ".local/share/flatpak", HOME / ".var/app"))
+                    - _du(*games_in_apps)),
+        "cache": _du(*here(HOME / ".cache")),
     }
+    # du -x leaves out what is mounted inside the home folder, so only what is here is taken away again
     sizes["files"] = max(0, _du(HOME) - sum(v for k, v in sizes.items() if k != "apps")
-                         - _du(HOME / ".local/share/flatpak", HOME / ".var/app")
-                         + _du(*[p for p in GAME_DIRS if ".var/app" in str(p)]))
+                         - _du(*here(HOME / ".local/share/flatpak", HOME / ".var/app"))
+                         + _du(*games_in_apps))
     counted = sum(sizes.values())
     if counted > used:   # compressed files can be counted bigger than they are on the disk
         sizes = {k: v * used // counted for k, v in sizes.items()}
@@ -139,7 +158,7 @@ def space_usage():
               "percent": 100 * v / total if total else 0}
              for k, v in sizes.items() if v > 0]
     items.sort(key=lambda i: -i["bytes"])
-    return {"items": items, "free": _size_text(total - used), "total": _size_text(total)}
+    return {"items": items, "free": _size_text(st.f_bavail * st.f_frsize), "total": _size_text(total)}
 
 
 def unused_flatpak_refs():
