@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "აპების შეკეთება… ჩამოიტვირთება ის, რაც სჭირდებათ.",
   "Repaired. The apps can start again.": "შეკეთდა. აპები ისევ ეშვება.",
   "Couldn't repair them. Check the internet connection, then try again.": "შეკეთება ვერ მოხერხდა. შეამოწმეთ ინტერნეტთან კავშირი და სცადეთ ხელახლა.",
-  "Can't start: a part it needs is missing": "არ ეშვება: აკლია საჭირო ნაწილი"
+  "Can't start: a part it needs is missing": "არ ეშვება: აკლია საჭირო ნაწილი",
+  "Erase and move the apps": "წაშლა და აპების გადატანა",
+  "Erase {drive}?": "წაიშალოს {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive}-ზე ({size}) ყველაფერი წაიშლება და მიიღებს Linux-ის ფაილურ სისტემას, რომ აპებმა იქ იცხოვრონ. ამის შემდეგ Windows ვერ წაიკითხავს.",
+  "I understand that everything on this drive is deleted": "მესმის, რომ ამ დისკზე ყველაფერი წაიშლება",
+  "Prepare it for apps…": "მომზადება აპებისთვის…",
+  "Preparing the drive…": "დისკის მომზადება…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "ამ დისკის მომზადება შეუძლებელია: მასზეა სისტემა, Windows ან სხვა რამ, რაც უნდა დარჩეს.",
+  "There are files on it now. Copy what you need somewhere else first.": "ახლა მასზე ფაილებია. ჯერ სხვაგან გადააკოპირეთ, რაც გჭირდებათ.",
+  "After erasing, the apps could go here:": "წაშლის შემდეგ აპები აქ შეიძლება წავიდეს:"
 }

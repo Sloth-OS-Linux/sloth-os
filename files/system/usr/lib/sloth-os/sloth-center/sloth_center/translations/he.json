@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "מתקן את האפליקציות… מוריד את מה שהן צריכות.",
   "Repaired. The apps can start again.": "תוקן. האפליקציות נפתחות שוב.",
   "Couldn't repair them. Check the internet connection, then try again.": "לא ניתן היה לתקן אותן. יש לבדוק את החיבור לאינטרנט ולנסות שוב.",
-  "Can't start: a part it needs is missing": "לא נפתחת: חסר חלק נחוץ"
+  "Can't start: a part it needs is missing": "לא נפתחת: חסר חלק נחוץ",
+  "Erase and move the apps": "למחוק ולהעביר את האפליקציות",
+  "Erase {drive}?": "למחוק את {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "כל מה שב-{drive} ({size}) נמחק, והוא מקבל מערכת קבצים של לינוקס כדי שהאפליקציות יוכלו לגור בו. אחר כך Windows לא יוכל לקרוא אותו.",
+  "I understand that everything on this drive is deleted": "אני מבין/ה שכל מה שבכונן הזה יימחק",
+  "Prepare it for apps…": "להכין לאפליקציות…",
+  "Preparing the drive…": "מכין את הכונן…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "אי אפשר להכין את הכונן הזה: יש עליו את המערכת, Windows או משהו אחר שחייב להישאר.",
+  "There are files on it now. Copy what you need somewhere else first.": "יש עליו קבצים עכשיו. קודם יש להעתיק למקום אחר את מה שצריך.",
+  "After erasing, the apps could go here:": "אחרי המחיקה, האפליקציות יוכלו לעבור לכאן:"
 }

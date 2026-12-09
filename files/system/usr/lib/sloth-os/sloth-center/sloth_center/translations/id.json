@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Memperbaiki aplikasi… Mengunduh yang dibutuhkan.",
   "Repaired. The apps can start again.": "Sudah diperbaiki. Aplikasi bisa berjalan lagi.",
   "Couldn't repair them. Check the internet connection, then try again.": "Tidak bisa memperbaikinya. Periksa koneksi internet, lalu coba lagi.",
-  "Can't start: a part it needs is missing": "Tidak bisa berjalan: bagian yang dibutuhkan hilang"
+  "Can't start: a part it needs is missing": "Tidak bisa berjalan: bagian yang dibutuhkan hilang",
+  "Erase and move the apps": "Hapus dan pindahkan aplikasi",
+  "Erase {drive}?": "Hapus {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Semua isi {drive} ({size}) dihapus, dan drive itu diberi sistem berkas Linux agar aplikasi bisa tinggal di sana. Setelah itu Windows tidak bisa membacanya.",
+  "I understand that everything on this drive is deleted": "Saya mengerti semua isi drive ini akan dihapus",
+  "Prepare it for apps…": "Siapkan untuk aplikasi…",
+  "Preparing the drive…": "Menyiapkan drive…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Drive itu tidak bisa disiapkan: berisi sistem, Windows, atau hal lain yang harus tetap ada.",
+  "There are files on it now. Copy what you need somewhere else first.": "Sekarang ada berkas di dalamnya. Salin dulu yang Anda butuhkan ke tempat lain.",
+  "After erasing, the apps could go here:": "Setelah dihapus, aplikasi bisa dipindah ke sini:"
 }

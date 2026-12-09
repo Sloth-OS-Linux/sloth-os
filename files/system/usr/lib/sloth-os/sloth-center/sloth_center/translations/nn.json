@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Reparerer appane … Det dei treng blir lasta ned.",
   "Repaired. The apps can start again.": "Reparert. Appane startar igjen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Klarte ikkje å reparere dei. Sjekk internettsambandet og prøv igjen.",
-  "Can't start: a part it needs is missing": "Startar ikkje: ein naudsynt del manglar"
+  "Can't start: a part it needs is missing": "Startar ikkje: ein naudsynt del manglar",
+  "Erase and move the apps": "Slett og flytt appane",
+  "Erase {drive}?": "Slette {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Alt på {drive} ({size}) blir sletta, og han får eit Linux-filsystem så appane kan bu der. Windows kan ikkje lese han etterpå.",
+  "I understand that everything on this drive is deleted": "Eg forstår at alt på denne disken blir sletta",
+  "Prepare it for apps…": "Gjer klar for appar …",
+  "Preparing the drive…": "Gjer klar disken …",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Den disken kan ikkje gjerast klar: systemet, Windows eller noko anna som må bli, ligg på han.",
+  "There are files on it now. Copy what you need somewhere else first.": "Det er filer på han no. Kopier først det du treng ein annan stad.",
+  "After erasing, the apps could go here:": "Etter sletting kan appane hamne her:"
 }

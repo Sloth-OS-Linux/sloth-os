@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "பயன்பாடுகளைச் சரிசெய்கிறது… அவற்றுக்குத் தேவையானது பதிவிறக்கப்படுகிறது.",
   "Repaired. The apps can start again.": "சரிசெய்யப்பட்டது. பயன்பாடுகள் மீண்டும் தொடங்கும்.",
   "Couldn't repair them. Check the internet connection, then try again.": "சரிசெய்ய முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
-  "Can't start: a part it needs is missing": "தொடங்காது: தேவையான பகுதி இல்லை"
+  "Can't start: a part it needs is missing": "தொடங்காது: தேவையான பகுதி இல்லை",
+  "Erase and move the apps": "அழித்து பயன்பாடுகளை நகர்த்து",
+  "Erase {drive}?": "{drive}-ஐ அழிக்கவா?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size})-இல் உள்ள அனைத்தும் நீக்கப்படும், பயன்பாடுகள் அங்கு இருக்க அது Linux கோப்பு முறைமையைப் பெறும். அதன் பிறகு Windows அதைப் படிக்க முடியாது.",
+  "I understand that everything on this drive is deleted": "இந்த இயக்கியில் உள்ள அனைத்தும் நீக்கப்படும் என்பதை நான் புரிந்துகொள்கிறேன்",
+  "Prepare it for apps…": "பயன்பாடுகளுக்குத் தயார் செய்…",
+  "Preparing the drive…": "இயக்கியைத் தயார் செய்கிறது…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "இந்த இயக்கியைத் தயார் செய்ய முடியாது: அதில் கணினி, Windows அல்லது இருக்க வேண்டிய வேறு ஏதோ உள்ளது.",
+  "There are files on it now. Copy what you need somewhere else first.": "இப்போது அதில் கோப்புகள் உள்ளன. தேவையானவற்றை முதலில் வேறு இடத்துக்கு நகலெடுக்கவும்.",
+  "After erasing, the apps could go here:": "அழித்த பிறகு, பயன்பாடுகள் இங்கே செல்லலாம்:"
 }

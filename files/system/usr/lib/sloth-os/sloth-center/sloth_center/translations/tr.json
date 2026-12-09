@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Uygulamalar onarılıyor… İhtiyaç duydukları şeyler indiriliyor.",
   "Repaired. The apps can start again.": "Onarıldı. Uygulamalar yeniden açılıyor.",
   "Couldn't repair them. Check the internet connection, then try again.": "Onarılamadı. İnternet bağlantısını kontrol edip yeniden deneyin.",
-  "Can't start: a part it needs is missing": "Açılmıyor: gereken bir parça eksik"
+  "Can't start: a part it needs is missing": "Açılmıyor: gereken bir parça eksik",
+  "Erase and move the apps": "Sil ve uygulamaları taşı",
+  "Erase {drive}?": "{drive} silinsin mi?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size}) üzerindeki her şey silinir ve uygulamalar orada durabilsin diye bir Linux dosya sistemi alır. Sonra Windows onu okuyamaz.",
+  "I understand that everything on this drive is deleted": "Bu sürücüdeki her şeyin silineceğini anlıyorum",
+  "Prepare it for apps…": "Uygulamalar için hazırla…",
+  "Preparing the drive…": "Sürücü hazırlanıyor…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Bu sürücü hazırlanamaz: üzerinde sistem, Windows ya da kalması gereken başka bir şey var.",
+  "There are files on it now. Copy what you need somewhere else first.": "Şu anda üzerinde dosyalar var. Önce gerekenleri başka bir yere kopyalayın.",
+  "After erasing, the apps could go here:": "Silindikten sonra uygulamalar buraya gidebilir:"
 }

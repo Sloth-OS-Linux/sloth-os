@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "অ্যাপগুলো মেরামত করা হচ্ছে… এদের যা দরকার তা ডাউনলোড হচ্ছে।",
   "Repaired. The apps can start again.": "মেরামত হয়েছে। অ্যাপগুলো আবার চালু হয়।",
   "Couldn't repair them. Check the internet connection, then try again.": "মেরামত করা গেল না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
-  "Can't start: a part it needs is missing": "চালু হয় না: দরকারি অংশ নেই"
+  "Can't start: a part it needs is missing": "চালু হয় না: দরকারি অংশ নেই",
+  "Erase and move the apps": "মুছে অ্যাপগুলো সরান",
+  "Erase {drive}?": "{drive} মুছবেন?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size})-এর সবকিছু মুছে যাবে, আর অ্যাপগুলো যাতে সেখানে থাকতে পারে তাই এটি Linux ফাইল সিস্টেম পাবে। এরপর Windows এটি পড়তে পারবে না।",
+  "I understand that everything on this drive is deleted": "আমি বুঝেছি যে এই ড্রাইভের সবকিছু মুছে যাবে",
+  "Prepare it for apps…": "অ্যাপের জন্য প্রস্তুত করুন…",
+  "Preparing the drive…": "ড্রাইভ প্রস্তুত করা হচ্ছে…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "এই ড্রাইভটি প্রস্তুত করা যায় না: এতে সিস্টেম, Windows বা অন্য কিছু আছে যা থাকতে হবে।",
+  "There are files on it now. Copy what you need somewhere else first.": "এখন এতে ফাইল আছে। যা দরকার আগে অন্য কোথাও কপি করুন।",
+  "After erasing, the apps could go here:": "মোছার পরে অ্যাপগুলো এখানে যেতে পারে:"
 }

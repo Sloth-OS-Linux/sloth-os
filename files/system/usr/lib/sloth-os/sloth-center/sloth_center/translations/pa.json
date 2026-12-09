@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "ਐਪਾਂ ਠੀਕ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ… ਇਹਨਾਂ ਦੀ ਲੋੜ ਦੀ ਚੀਜ਼ ਡਾਊਨਲੋਡ ਹੋ ਰਹੀ ਹੈ।",
   "Repaired. The apps can start again.": "ਠੀਕ ਹੋ ਗਿਆ। ਐਪਾਂ ਫਿਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।",
   "Couldn't repair them. Check the internet connection, then try again.": "ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
-  "Can't start: a part it needs is missing": "ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ: ਲੋੜੀਂਦਾ ਹਿੱਸਾ ਗੁੰਮ ਹੈ"
+  "Can't start: a part it needs is missing": "ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ: ਲੋੜੀਂਦਾ ਹਿੱਸਾ ਗੁੰਮ ਹੈ",
+  "Erase and move the apps": "ਮਿਟਾਓ ਅਤੇ ਐਪਾਂ ਭੇਜੋ",
+  "Erase {drive}?": "ਕੀ {drive} ਮਿਟਾਉਣਾ ਹੈ?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size}) ਉੱਤੇ ਸਭ ਕੁਝ ਮਿਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਇਸਨੂੰ Linux ਫ਼ਾਈਲ ਸਿਸਟਮ ਮਿਲਦਾ ਹੈ ਤਾਂ ਜੋ ਐਪਾਂ ਉੱਥੇ ਰਹਿ ਸਕਣ। ਉਸ ਤੋਂ ਬਾਅਦ Windows ਇਸਨੂੰ ਪੜ੍ਹ ਨਹੀਂ ਸਕਦਾ।",
+  "I understand that everything on this drive is deleted": "ਮੈਂ ਸਮਝਦਾ/ਸਮਝਦੀ ਹਾਂ ਕਿ ਇਸ ਡਰਾਈਵ ਉੱਤੇ ਸਭ ਕੁਝ ਮਿਟ ਜਾਵੇਗਾ",
+  "Prepare it for apps…": "ਐਪਾਂ ਲਈ ਤਿਆਰ ਕਰੋ…",
+  "Preparing the drive…": "ਡਰਾਈਵ ਤਿਆਰ ਹੋ ਰਹੀ ਹੈ…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "ਇਹ ਡਰਾਈਵ ਤਿਆਰ ਨਹੀਂ ਹੋ ਸਕਦੀ: ਇਸ ਉੱਤੇ ਸਿਸਟਮ, Windows ਜਾਂ ਕੁਝ ਹੋਰ ਹੈ ਜੋ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।",
+  "There are files on it now. Copy what you need somewhere else first.": "ਹੁਣ ਇਸ ਉੱਤੇ ਫ਼ਾਈਲਾਂ ਹਨ। ਪਹਿਲਾਂ ਜੋ ਚਾਹੀਦਾ ਹੈ ਉਹ ਕਿਤੇ ਹੋਰ ਕਾਪੀ ਕਰੋ।",
+  "After erasing, the apps could go here:": "ਮਿਟਾਉਣ ਤੋਂ ਬਾਅਦ, ਐਪਾਂ ਇੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ:"
 }

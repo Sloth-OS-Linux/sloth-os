@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Se repară aplicațiile… Se descarcă ce le trebuie.",
   "Repaired. The apps can start again.": "Reparat. Aplicațiile pornesc din nou.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nu au putut fi reparate. Verifică conexiunea la internet, apoi încearcă din nou.",
-  "Can't start: a part it needs is missing": "Nu pornește: lipsește o parte necesară"
+  "Can't start: a part it needs is missing": "Nu pornește: lipsește o parte necesară",
+  "Erase and move the apps": "Șterge și mută aplicațiile",
+  "Erase {drive}?": "Ștergi {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Tot ce e pe {drive} ({size}) se șterge și primește un sistem de fișiere Linux, ca aplicațiile să poată sta acolo. Apoi Windows nu-l mai poate citi.",
+  "I understand that everything on this drive is deleted": "Înțeleg că tot ce e pe acest disc se șterge",
+  "Prepare it for apps…": "Pregătește-l pentru aplicații…",
+  "Preparing the drive…": "Se pregătește discul…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Discul nu poate fi pregătit: conține sistemul, Windows sau altceva ce trebuie să rămână.",
+  "There are files on it now. Copy what you need somewhere else first.": "Are fișiere acum. Copiază mai întâi în altă parte ce îți trebuie.",
+  "After erasing, the apps could go here:": "După ștergere, aplicațiile ar putea merge aici:"
 }

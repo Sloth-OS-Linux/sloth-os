@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Aseggem n yisnasen… Ad d-yettwasader wayen i sen-ilaqen.",
   "Repaired. The apps can start again.": "Yettwaseggem. Isnasen bdan daɣen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Ur yezmir ara ad ten-yesseggem. Senqed tuqqna ɣer internet, syin ɛreḍ tikkelt-nniḍen.",
-  "Can't start: a part it needs is missing": "Ur yebdi ara: ixuṣ uḥric i s-ilaqen"
+  "Can't start: a part it needs is missing": "Ur yebdi ara: ixuṣ uḥric i s-ilaqen",
+  "Erase and move the apps": "Sfeḍ syin smutti isnasen",
+  "Erase {drive}?": "Ad yettwasfeḍ {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Kra yellan ɣef {drive} ({size}) ad yettwakkes, ad yawi anagraw n yifuyla Linux akken ad zmiren yisnasen ad qqimen deg-s. Syin Windows ur yezmir ara ad t-yeɣer.",
+  "I understand that everything on this drive is deleted": "Fehmeɣ belli kra yellan ɣef uḍebsi-a ad yettwakkes",
+  "Prepare it for apps…": "Heyyi-t i yisnasen…",
+  "Preparing the drive…": "Aheyyi n uḍebsi…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Aḍebsi-a ur yezmir ara ad yettwaheyya: deg-s anagraw, Windows neɣ kra nniḍen ilaqen ad yeqqim.",
+  "There are files on it now. Copy what you need somewhere else first.": "Llan yifuyla fell-as tura. Nɣel di tazwara anda-nniḍen ayen ak-ilaqen.",
+  "After erasing, the apps could go here:": "Seld tukksa, isnasen zemren ad ruḥen da:"
 }

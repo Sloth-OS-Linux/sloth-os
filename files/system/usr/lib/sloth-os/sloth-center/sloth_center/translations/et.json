@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Rakenduste parandamine… Laaditakse alla, mida neil vaja on.",
   "Repaired. The apps can start again.": "Parandatud. Rakendused käivituvad jälle.",
   "Couldn't repair them. Check the internet connection, then try again.": "Parandamine ei õnnestunud. Kontrolli internetiühendust ja proovi uuesti.",
-  "Can't start: a part it needs is missing": "Ei käivitu: vajalik osa puudub"
+  "Can't start: a part it needs is missing": "Ei käivitu: vajalik osa puudub",
+  "Erase and move the apps": "Kustuta ja vii rakendused üle",
+  "Erase {drive}?": "Kas kustutada {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Kõik kettal {drive} ({size}) kustutatakse ja see saab Linuxi failisüsteemi, et rakendused saaksid seal elada. Windows ei saa seda pärast lugeda.",
+  "I understand that everything on this drive is deleted": "Saan aru, et kõik sellel kettal kustutatakse",
+  "Prepare it for apps…": "Valmista rakendustele ette…",
+  "Preparing the drive…": "Ketta ettevalmistamine…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Seda ketast ei saa ette valmistada: sellel on süsteem, Windows või midagi muud, mis peab alles jääma.",
+  "There are files on it now. Copy what you need somewhere else first.": "Sellel on praegu faile. Kopeeri vajalik kõigepealt mujale.",
+  "After erasing, the apps could go here:": "Pärast kustutamist võiksid rakendused minna siia:"
 }

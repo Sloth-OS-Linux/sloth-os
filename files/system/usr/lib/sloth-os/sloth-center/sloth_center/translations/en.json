@@ -267,5 +267,14 @@
   "Repairing the apps… This downloads what they need.": "Repairing the apps… This downloads what they need.",
   "Repaired. The apps can start again.": "Repaired. The apps can start again.",
   "Couldn't repair them. Check the internet connection, then try again.": "Couldn't repair them. Check the internet connection, then try again.",
-  "Can't start: a part it needs is missing": "Can't start: a part it needs is missing"
+  "Can't start: a part it needs is missing": "Can't start: a part it needs is missing",
+  "Erase and move the apps": "Erase and move the apps",
+  "Erase {drive}?": "Erase {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.",
+  "I understand that everything on this drive is deleted": "I understand that everything on this drive is deleted",
+  "Prepare it for apps…": "Prepare it for apps…",
+  "Preparing the drive…": "Preparing the drive…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.",
+  "There are files on it now. Copy what you need somewhere else first.": "There are files on it now. Copy what you need somewhere else first.",
+  "After erasing, the apps could go here:": "After erasing, the apps could go here:"
 }

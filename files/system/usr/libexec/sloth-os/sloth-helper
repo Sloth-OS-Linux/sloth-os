@@ -85,6 +85,7 @@ Operations:
                                                  system disk; forget: that drive is gone for good; adopt: a move
                                                  done by hand is taken over (/usr/libexec/sloth-os/app-storage;
                                                  JSON lines on the output)
+  app-storage prepare <device>                   an empty or NTFS/exFAT drive is erased for the apps (Btrfs)
   app-storage games-drive <mount point>          a drive for the caller's Steam games: mounted at every start, a
                                                  SteamLibrary folder on it owned by the caller
 
@@ -1153,6 +1154,11 @@ def main(argv):
         # copying the apps takes minutes and prints its progress line by line, so it produces the output directly
         sys.stdout.flush()
         os.execv(APP_STORAGE, [APP_STORAGE, *args])
+    elif op == "app-storage" and not VERSIONS_ONLY and len(args) == 2 and args[0] == "prepare" \
+            and re.fullmatch(r"/dev/(sd[a-z]+|vd[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+)", args[1]):
+        # erases the drive: app-storage checks that nothing on it must stay (system, Windows, Linux data)
+        sys.stdout.flush()
+        os.execv(APP_STORAGE, [APP_STORAGE, "prepare", args[1]])
     elif op == "app-storage" and not VERSIONS_ONLY and len(args) == 2 and args[0] == "games-drive" \
             and MOUNT_POINT_RE.match(args[1]) and ".." not in args[1].split("/"):
         caller = _caller()

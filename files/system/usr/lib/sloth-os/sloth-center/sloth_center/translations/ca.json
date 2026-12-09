@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "S'estan reparant les aplicacions… Es baixa el que necessiten.",
   "Repaired. The apps can start again.": "Reparat. Les aplicacions tornen a iniciar-se.",
   "Couldn't repair them. Check the internet connection, then try again.": "No s'han pogut reparar. Comprova la connexió a internet i torna-ho a provar.",
-  "Can't start: a part it needs is missing": "No s'inicia: falta una part necessària"
+  "Can't start: a part it needs is missing": "No s'inicia: falta una part necessària",
+  "Erase and move the apps": "Esborra i mou les aplicacions",
+  "Erase {drive}?": "Vols esborrar {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "S'esborra tot el que hi ha a {drive} ({size}) i rep un sistema de fitxers Linux perquè les aplicacions hi puguin viure. Després Windows no el podrà llegir.",
+  "I understand that everything on this drive is deleted": "Entenc que s'esborrarà tot el que hi ha en aquest disc",
+  "Prepare it for apps…": "Prepara'l per a aplicacions…",
+  "Preparing the drive…": "S'està preparant el disc…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Aquest disc no es pot preparar: conté el sistema, Windows o una altra cosa que s'ha de quedar.",
+  "There are files on it now. Copy what you need somewhere else first.": "Ara té fitxers. Copia primer en un altre lloc el que necessitis.",
+  "After erasing, the apps could go here:": "Després d'esborrar-lo, les aplicacions podrien anar aquí:"
 }

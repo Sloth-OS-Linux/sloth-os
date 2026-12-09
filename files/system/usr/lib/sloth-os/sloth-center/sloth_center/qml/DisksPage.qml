@@ -24,6 +24,8 @@ Kirigami.ScrollablePage {
             runningDialog.open()
         } else if (action === "move") {
             appStorage.moveTo(target)
+        } else if (action === "prepare") {
+            appStorage.prepareAndMove(target)
         } else if (action === "rest") {
             appStorage.moveRest()
         } else {
@@ -258,11 +260,39 @@ Kirigami.ScrollablePage {
                 }
                 QQC2.Label {
                     Layout.fillWidth: true
-                    visible: appStorageCard.mode === "system" && !appStorage.loading
+                    visible: appStorageCard.mode === "system" && !appStorage.loading && !appStorage.busy
                              && (appStorageCard.info.targets || []).length === 0
                     wrapMode: Text.Wrap
                     opacity: 0.7
                     text: L.t("There's no other suitable drive in this computer: it has to be an internal drive with a Linux file system (e.g. Btrfs or ext4).")
+                }
+                // Drives that could hold the apps once erased (empty, or only NTFS/exFAT on them)
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    visible: (appStorageCard.info.erasable || []).length > 0 && !appStorage.busy
+                    wrapMode: Text.Wrap
+                    text: L.t("After erasing, the apps could go here:")
+                }
+                Repeater {
+                    model: appStorage.busy ? [] : (appStorageCard.info.erasable || [])
+                    delegate: RowLayout {
+                        required property var modelData
+                        Layout.fillWidth: true
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            elide: Text.ElideRight
+                            text: modelData.name + " · " + modelData.size
+                        }
+                        QQC2.Button {
+                            icon.name: "edit-clear-all"
+                            text: L.t("Prepare it for apps…")
+                            onClicked: {
+                                eraseDialog.drive = modelData
+                                eraseUnderstood.checked = false
+                                eraseDialog.open()
+                            }
+                        }
+                    }
                 }
                 Kirigami.InlineMessage {
                     Layout.fillWidth: true
@@ -386,6 +416,49 @@ Kirigami.ScrollablePage {
                     text: L.t("Cancel")
                     icon.name: "dialog-cancel"
                     onTriggered: runningDialog.close()
+                }
+            ]
+        }
+
+        Kirigami.PromptDialog {
+            id: eraseDialog
+            property var drive: ({})
+            title: L.tf("Erase {drive}?", { drive: drive.name || "" })
+            ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                // own Label instead of subtitle: subtitle does not wrap, it makes the dialog as wide as the sentence
+                QQC2.Label {
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                    wrapMode: Text.Wrap
+                    text: L.tf("Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.", { drive: eraseDialog.drive.name || "", size: eraseDialog.drive.size || "" })
+                }
+                Kirigami.InlineMessage {
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                    visible: !!eraseDialog.drive.hasData
+                    type: Kirigami.MessageType.Warning
+                    text: L.t("There are files on it now. Copy what you need somewhere else first.")
+                }
+                QQC2.CheckBox {
+                    id: eraseUnderstood
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                    text: L.t("I understand that everything on this drive is deleted")
+                }
+            }
+            standardButtons: Kirigami.Dialog.NoButton
+            customFooterActions: [
+                Kirigami.Action {
+                    text: L.t("Erase and move the apps")
+                    icon.name: "edit-delete"
+                    enabled: eraseUnderstood.checked
+                    onTriggered: {
+                        eraseDialog.close()
+                        page.whenClosed("prepare", eraseDialog.drive.device)
+                    }
+                },
+                Kirigami.Action {
+                    text: L.t("Cancel")
+                    icon.name: "dialog-cancel"
+                    onTriggered: eraseDialog.close()
                 }
             ]
         }

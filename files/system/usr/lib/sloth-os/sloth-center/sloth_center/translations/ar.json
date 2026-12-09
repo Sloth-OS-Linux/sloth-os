@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "جارٍ إصلاح التطبيقات… يُنزَّل ما تحتاجه.",
   "Repaired. The apps can start again.": "تم الإصلاح. تعمل التطبيقات من جديد.",
   "Couldn't repair them. Check the internet connection, then try again.": "تعذّر إصلاحها. تحقّق من الاتصال بالإنترنت ثم حاول مجددًا.",
-  "Can't start: a part it needs is missing": "لا يعمل: جزء لازم مفقود"
+  "Can't start: a part it needs is missing": "لا يعمل: جزء لازم مفقود",
+  "Erase and move the apps": "امسح وانقل التطبيقات",
+  "Erase {drive}?": "هل تريد مسح {drive}؟",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "يُحذف كل ما على {drive} ({size}) ويحصل على نظام ملفات لينكس لتعيش التطبيقات عليه. بعد ذلك لا يستطيع ويندوز قراءته.",
+  "I understand that everything on this drive is deleted": "أفهم أن كل ما على هذا القرص سيُحذف",
+  "Prepare it for apps…": "جهّزه للتطبيقات…",
+  "Preparing the drive…": "جارٍ تجهيز القرص…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "لا يمكن تجهيز هذا القرص: عليه النظام أو ويندوز أو شيء آخر يجب أن يبقى.",
+  "There are files on it now. Copy what you need somewhere else first.": "عليه ملفات الآن. انسخ أولًا ما تحتاجه إلى مكان آخر.",
+  "After erasing, the apps could go here:": "بعد المسح، يمكن نقل التطبيقات إلى هنا:"
 }

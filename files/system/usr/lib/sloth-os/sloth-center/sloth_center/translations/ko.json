@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "앱을 복구하는 중… 필요한 것을 내려받습니다.",
   "Repaired. The apps can start again.": "복구했습니다. 앱이 다시 시작됩니다.",
   "Couldn't repair them. Check the internet connection, then try again.": "복구하지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.",
-  "Can't start: a part it needs is missing": "시작할 수 없음: 필요한 부분이 없음"
+  "Can't start: a part it needs is missing": "시작할 수 없음: 필요한 부분이 없음",
+  "Erase and move the apps": "지우고 앱 옮기기",
+  "Erase {drive}?": "{drive}을(를) 지울까요?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive}({size})의 모든 내용이 삭제되고, 앱이 그곳에 있을 수 있도록 Linux 파일 시스템으로 바뀝니다. 그 후에는 Windows에서 읽을 수 없습니다.",
+  "I understand that everything on this drive is deleted": "이 드라이브의 모든 내용이 삭제된다는 것을 이해합니다",
+  "Prepare it for apps…": "앱용으로 준비…",
+  "Preparing the drive…": "드라이브를 준비하는 중…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "이 드라이브는 준비할 수 없습니다: 시스템, Windows 또는 남아 있어야 하는 다른 것이 있습니다.",
+  "There are files on it now. Copy what you need somewhere else first.": "지금 파일이 들어 있습니다. 필요한 것을 먼저 다른 곳에 복사하세요.",
+  "After erasing, the apps could go here:": "지우고 나면 앱을 여기로 옮길 수 있습니다:"
 }

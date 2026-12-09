@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Daûr a justâ lis aplicazions… Si discjame ce che ur covente.",
   "Repaired. The apps can start again.": "Justât. Lis aplicazions a partissin di gnûf.",
   "Couldn't repair them. Check the internet connection, then try again.": "No si è rivâts a justâlis. Controle la conession a internet e torne prove.",
-  "Can't start: a part it needs is missing": "Nol partìs: e mancje une part che i covente"
+  "Can't start: a part it needs is missing": "Nol partìs: e mancje une part che i covente",
+  "Erase and move the apps": "Scancele e sposte lis aplicazions",
+  "Erase {drive}?": "Scancelâ {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Dut ce che al è su {drive} ({size}) al ven scancelât, e al ricêf un sisteme di files Linux par che lis aplicazions a puedin stâ li. Dopo Windows nol pues plui lei.",
+  "I understand that everything on this drive is deleted": "O capìs che dut ce che al è su chest disc al vignarà scancelât",
+  "Prepare it for apps…": "Prontilu pes aplicazions…",
+  "Preparing the drive…": "Daûr a prontâ il disc…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Chest disc nol pues jessi prontât: al ten il sisteme, Windows o alc altri che al à di restâ.",
+  "There are files on it now. Copy what you need somewhere else first.": "Cumò a son files parsore. Prime copie in altri puest ce che ti covente.",
+  "After erasing, the apps could go here:": "Dopo vê scancelât, lis aplicazions a podaressin lâ chi:"
 }

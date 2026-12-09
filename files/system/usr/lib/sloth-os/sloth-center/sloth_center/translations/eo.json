@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Riparado de la aplikaĵoj… Elŝutiĝas tio, kion ili bezonas.",
   "Repaired. The apps can start again.": "Riparite. La aplikaĵoj denove startas.",
   "Couldn't repair them. Check the internet connection, then try again.": "Ne eblis ripari ilin. Kontrolu la retkonekton, poste reprovu.",
-  "Can't start: a part it needs is missing": "Ne startas: mankas bezonata parto"
+  "Can't start: a part it needs is missing": "Ne startas: mankas bezonata parto",
+  "Erase and move the apps": "Forviŝi kaj movi la aplikaĵojn",
+  "Erase {drive}?": "Ĉu forviŝi {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Ĉio sur {drive} ({size}) estas forigita, kaj ĝi ricevas Linuksan dosiersistemon, por ke la aplikaĵoj povu loĝi tie. Poste Windows ne povas legi ĝin.",
+  "I understand that everything on this drive is deleted": "Mi komprenas, ke ĉio sur ĉi tiu disko estos forigita",
+  "Prepare it for apps…": "Prepari ĝin por aplikaĵoj…",
+  "Preparing the drive…": "Preparado de la disko…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tiun diskon oni ne povas prepari: ĝi enhavas la sistemon, Windows aŭ ion alian, kio devas resti.",
+  "There are files on it now. Copy what you need somewhere else first.": "Nun estas dosieroj sur ĝi. Unue kopiu aliloken tion, kion vi bezonas.",
+  "After erasing, the apps could go here:": "Post forviŝo, la aplikaĵoj povus iri ĉi tien:"
 }

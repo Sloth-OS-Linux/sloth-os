@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "ກຳລັງສ້ອມແປງແອັບ… ກຳລັງດາວໂຫຼດສິ່ງທີ່ຈຳເປັນ.",
   "Repaired. The apps can start again.": "ສ້ອມແປງແລ້ວ. ແອັບເປີດໄດ້ອີກ.",
   "Couldn't repair them. Check the internet connection, then try again.": "ສ້ອມແປງບໍ່ໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດ ແລ້ວລອງໃໝ່.",
-  "Can't start: a part it needs is missing": "ເປີດບໍ່ໄດ້: ຂາດສ່ວນທີ່ຈຳເປັນ"
+  "Can't start: a part it needs is missing": "ເປີດບໍ່ໄດ້: ຂາດສ່ວນທີ່ຈຳເປັນ",
+  "Erase and move the apps": "ລຶບ ແລະ ຍ້າຍແອັບ",
+  "Erase {drive}?": "ລຶບ {drive} ບໍ?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "ທຸກຢ່າງໃນ {drive} ({size}) ຈະຖືກລຶບ, ແລະ ມັນຈະໄດ້ລະບົບໄຟລ໌ Linux ເພື່ອໃຫ້ແອັບຢູ່ທີ່ນັ້ນໄດ້. ຫຼັງຈາກນັ້ນ Windows ຈະອ່ານບໍ່ໄດ້.",
+  "I understand that everything on this drive is deleted": "ຂ້ອຍເຂົ້າໃຈວ່າທຸກຢ່າງໃນໄດຣຟ໌ນີ້ຈະຖືກລຶບ",
+  "Prepare it for apps…": "ກຽມໄວ້ສຳລັບແອັບ…",
+  "Preparing the drive…": "ກຳລັງກຽມໄດຣຟ໌…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "ກຽມໄດຣຟ໌ນີ້ບໍ່ໄດ້: ມັນມີລະບົບ, Windows ຫຼື ສິ່ງອື່ນທີ່ຕ້ອງເກັບໄວ້.",
+  "There are files on it now. Copy what you need somewhere else first.": "ຕອນນີ້ມີໄຟລ໌ຢູ່. ສຳເນົາສິ່ງທີ່ຕ້ອງການໄປບ່ອນອື່ນກ່ອນ.",
+  "After erasing, the apps could go here:": "ຫຼັງຈາກລຶບ, ແອັບສາມາດມາຢູ່ນີ້ໄດ້:"
 }

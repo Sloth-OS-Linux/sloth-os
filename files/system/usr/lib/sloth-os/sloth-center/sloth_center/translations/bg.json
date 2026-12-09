@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Поправяне на приложенията… Изтегля се това, което им трябва.",
   "Repaired. The apps can start again.": "Поправено. Приложенията отново се стартират.",
   "Couldn't repair them. Check the internet connection, then try again.": "Не успяхме да ги поправим. Проверете интернет връзката и опитайте отново.",
-  "Can't start: a part it needs is missing": "Не се стартира: липсва нужна част"
+  "Can't start: a part it needs is missing": "Не се стартира: липсва нужна част",
+  "Erase and move the apps": "Изтрий и премести приложенията",
+  "Erase {drive}?": "Да се изтрие ли {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Всичко на {drive} ({size}) се изтрива и той получава файлова система на Linux, за да могат приложенията да живеят там. След това Windows не може да го чете.",
+  "I understand that everything on this drive is deleted": "Разбирам, че всичко на този диск ще бъде изтрито",
+  "Prepare it for apps…": "Подготви го за приложения…",
+  "Preparing the drive…": "Подготовка на диска…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Този диск не може да бъде подготвен: на него има системата, Windows или нещо друго, което трябва да остане.",
+  "There are files on it now. Copy what you need somewhere else first.": "Сега на него има файлове. Първо копирайте другаде това, което ви трябва.",
+  "After erasing, the apps could go here:": "След изтриване приложенията биха могли да отидат тук:"
 }

@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "正在修复应用… 会下载它们需要的内容。",
   "Repaired. The apps can start again.": "已修复。应用可以再次启动。",
   "Couldn't repair them. Check the internet connection, then try again.": "无法修复。请检查网络连接，然后重试。",
-  "Can't start: a part it needs is missing": "无法启动：缺少需要的组件"
+  "Can't start: a part it needs is missing": "无法启动：缺少需要的组件",
+  "Erase and move the apps": "清除并移动应用",
+  "Erase {drive}?": "清除 {drive}？",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive}（{size}）上的所有内容都会被删除，并改为 Linux 文件系统，让应用可以放在上面。之后 Windows 无法读取它。",
+  "I understand that everything on this drive is deleted": "我明白这块硬盘上的所有内容都会被删除",
+  "Prepare it for apps…": "为应用做准备…",
+  "Preparing the drive…": "正在准备硬盘…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "这块硬盘无法准备：上面有系统、Windows 或其他必须保留的内容。",
+  "There are files on it now. Copy what you need somewhere else first.": "上面现在有文件。请先把需要的内容复制到别处。",
+  "After erasing, the apps could go here:": "清除后，应用可以放到这里："
 }

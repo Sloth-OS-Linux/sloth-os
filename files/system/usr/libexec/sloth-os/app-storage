@@ -15,6 +15,8 @@ apps go there too. "back" brings everything home again.
                                    drive are deleted too
   app-storage games-drive <mount point> <uid>   a drive for Steam games (Sloth Center -> Games): mounted at every
                                    start (/etc/fstab, as for the apps), a SteamLibrary folder on it owned by the account
+  app-storage prepare <device>     an empty drive, or one with only NTFS/exFAT/FAT on it, is erased and gets a Btrfs
+                                   partition for the apps (never the system disk or a drive with Windows on it)
   app-storage adopt                a move done by hand earlier (bind mounts in /etc/fstab) becomes this script's own,
                                    with nothing copied
   app-storage prune                accounts deleted since: their mounts, units and copies go (a .path unit runs it
@@ -78,8 +80,9 @@ class Failure(Exception):
         self.key, self.detail = key, detail
 
 
-def run(cmd, check=True, timeout=600):
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+def run(cmd, check=True, timeout=600, input_text=None):
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, input=input_text,
+                       stdin=None if input_text is not None else subprocess.DEVNULL)
     if check and r.returncode != 0:
         raise Failure("failed", f"{' '.join(map(str, cmd))}: {(r.stderr or r.stdout).strip()[-400:]}")
     return r
@@ -748,6 +751,100 @@ def adopt():
     return {"ok": True, "adopted": len(adopted)}
 
 
+# partitions that mean Windows (or another system) is on the drive: never erased
+KEEP_PARTTYPES = {"c12a7328-f81f-11d2-ba4b-00a0c93ec93b",   # EFI system partition
+                  "e3c9e316-0b5c-4db8-817d-f92df00215ae",   # Microsoft reserved
+                  "de94bba4-06d1-4d40-a16a-bfd50179d6ac",   # Windows recovery
+                  "21686148-6449-6e6f-744e-656564454649",   # BIOS boot
+                  "0xef", "0x27"}
+ERASABLE_FS = {"", "ntfs", "exfat", "vfat"}                 # a Linux file system is a target already, not erased
+DEVICE_RE = re.compile(r"/dev/(sd[a-z]+|vd[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+)")
+MIN_PREPARE = 16 * 1024 ** 3
+
+
+def _tree(device):
+    """[the drive, everything on it (partitions and what is in them)] from lsblk."""
+    # NAME: lsblk makes a tree only with it
+    r = run(["lsblk", "--json", "-b", "-o", "NAME,PATH,TYPE,SIZE,FSTYPE,PARTTYPE,HOTPLUG,RM,MOUNTPOINTS", device],
+            check=False, timeout=10)
+    try:
+        top = json.loads(r.stdout)["blockdevices"]
+    except (ValueError, KeyError):
+        top = []
+    nodes = []
+    for n in top:                  # a tree normally; flat with some columns: every entry counts either way
+        nodes.extend(_all(n))
+    if not nodes or nodes[0].get("path") != device:
+        raise Failure("not-preparable", device)
+    return nodes
+
+
+def _all(node):
+    yield node
+    for c in node.get("children") or []:
+        yield from _all(c)
+
+
+def check_erasable(device):
+    """A whole internal drive with nothing on it that must stay (the system, Windows, a Linux file system, a RAID,
+    LVM or encrypted part). Raises Failure("not-preparable")."""
+    if not DEVICE_RE.fullmatch(device):
+        raise Failure("not-preparable", device)
+    nodes = _tree(device)
+    disk = nodes[0]
+    system = os.path.realpath(run(["findmnt", "-n", "-o", "SOURCE", "--target", "/var"]).stdout.strip()
+                              .split("[")[0])
+    why = ""
+    if disk.get("type") != "disk" or disk.get("hotplug") or disk.get("rm"):
+        why = "not an internal drive"
+    elif int(disk.get("size") or 0) < MIN_PREPARE:
+        why = "too small"
+    for n in nodes:
+        points = [p for p in (n.get("mountpoints") or []) if p]
+        if os.path.realpath(n.get("path") or "") == system:
+            why = "the system disk"
+        elif (n.get("parttype") or "").lower() in KEEP_PARTTYPES:
+            why = "a system partition"
+        elif (n.get("fstype") or "") not in ERASABLE_FS:
+            why = f"holds {n.get('fstype')}"
+        elif any(not p.startswith("/run/media/") for p in points):
+            why = f"mounted at {points[0]}"
+    # once more from the other side: the drives the system is on (through encryption, LVM, RAID too)
+    below = run(["lsblk", "-s", "-n", "-r", "-o", "PATH,TYPE", system], check=False, timeout=10).stdout.split("\n")
+    system_disks = {line.split()[0] for line in below if line.split()[1:2] == ["disk"]}
+    if not system or not system_disks or device in system_disks:
+        why = why or "the system disk"
+    if why:
+        raise Failure("not-preparable", f"{device}: {why}")
+    return nodes
+
+
+def prepare(device):
+    """The drive is erased and gets one Btrfs partition, mounted at every start (/etc/fstab, under /var/mnt), so the
+    apps can go there ("move" runs next). Only a drive check_erasable() allows."""
+    stage("checking", 0)
+    nodes = check_erasable(device)
+    stage("erasing", 10)
+    for n in reversed(nodes):
+        for p in n.get("mountpoints") or []:
+            if p:
+                run(["umount", p])
+    for n in reversed(nodes):
+        run(["wipefs", "--all", "--quiet", n["path"]], check=False)
+    run(["sfdisk", "--quiet", "--wipe", "always", device], input_text="label: gpt\n,,L\n")
+    run(["udevadm", "settle"], check=False, timeout=60)
+    parts_ = [n["path"] for n in _tree(device)[1:] if n.get("type") == "part"]
+    if len(parts_) != 1:
+        raise Failure("failed", "the new partition did not show up")
+    stage("formatting", 50)
+    run(["mkfs.btrfs", "--force", "--label", "Apps", parts_[0]], timeout=600)
+    run(["udevadm", "settle"], check=False, timeout=60)
+    uuid = run(["blkid", "-s", "UUID", "-o", "value", parts_[0]]).stdout.strip()
+    point = make_permanent({"target": "/nonexistent", "uuid": uuid, "source": parts_[0], "fstype": "btrfs",
+                            "label": "Apps"})
+    return {"ok": True, "target": point}
+
+
 def games_drive(target, uid):
     """A drive for an account's Steam games: the same drive checks as for the apps, mounted at every start, and a
     SteamLibrary folder the account owns (Sloth Center then makes it a Steam library and gives Steam access)."""
@@ -830,6 +927,8 @@ def main(argv):
             result = forget()
         elif op == "reset" and not args:
             result = forget(delete_copies=True)
+        elif op == "prepare" and len(args) == 1:
+            result = prepare(args[0])
         elif op == "adopt" and not args:
             result = adopt()
         elif op == "prune" and not args:

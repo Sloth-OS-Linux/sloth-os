@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Opravují se aplikace… Stahuje se, co potřebují.",
   "Repaired. The apps can start again.": "Opraveno. Aplikace se opět spouštějí.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nepodařilo se je opravit. Zkontrolujte připojení k internetu a zkuste to znovu.",
-  "Can't start: a part it needs is missing": "Nespustí se: chybí potřebná část"
+  "Can't start: a part it needs is missing": "Nespustí se: chybí potřebná část",
+  "Erase and move the apps": "Vymazat a přesunout aplikace",
+  "Erase {drive}?": "Vymazat {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Vše na {drive} ({size}) se smaže a disk dostane linuxový souborový systém, aby na něm mohly být aplikace. Windows ho pak nepřečte.",
+  "I understand that everything on this drive is deleted": "Rozumím, že vše na tomto disku se smaže",
+  "Prepare it for apps…": "Připravit pro aplikace…",
+  "Preparing the drive…": "Připravuje se disk…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tento disk nelze připravit: je na něm systém, Windows nebo něco jiného, co musí zůstat.",
+  "There are files on it now. Copy what you need somewhere else first.": "Jsou na něm teď soubory. Nejdřív zkopírujte jinam, co potřebujete.",
+  "After erasing, the apps could go here:": "Po vymazání by sem mohly jít aplikace:"
 }

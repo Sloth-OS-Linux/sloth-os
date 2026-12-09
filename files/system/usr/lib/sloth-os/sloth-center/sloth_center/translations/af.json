@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Herstel die toepassings… Wat hulle nodig het, word afgelaai.",
   "Repaired. The apps can start again.": "Herstel. Die toepassings begin weer.",
   "Couldn't repair them. Check the internet connection, then try again.": "Kon hulle nie herstel nie. Gaan die internetverbinding na en probeer weer.",
-  "Can't start: a part it needs is missing": "Begin nie: 'n nodige deel ontbreek"
+  "Can't start: a part it needs is missing": "Begin nie: 'n nodige deel ontbreek",
+  "Erase and move the apps": "Vee uit en skuif die toepassings",
+  "Erase {drive}?": "Vee {drive} uit?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Alles op {drive} ({size}) word uitgevee, en dit kry 'n Linux-lêerstelsel sodat die toepassings daar kan woon. Windows kan dit daarna nie lees nie.",
+  "I understand that everything on this drive is deleted": "Ek verstaan dat alles op hierdie skyf uitgevee word",
+  "Prepare it for apps…": "Berei dit voor vir toepassings…",
+  "Preparing the drive…": "Berei die skyf voor…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Daardie skyf kan nie voorberei word nie: die stelsel, Windows of iets anders wat moet bly, is daarop.",
+  "There are files on it now. Copy what you need somewhere else first.": "Daar is nou lêers op. Kopieer eers wat jy nodig het na 'n ander plek.",
+  "After erasing, the apps could go here:": "Ná uitvee kan die toepassings hierheen gaan:"
 }

@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "De apps worden gerepareerd… Wat ze nodig hebben wordt gedownload.",
   "Repaired. The apps can start again.": "Gerepareerd. De apps starten weer.",
   "Couldn't repair them. Check the internet connection, then try again.": "Repareren is niet gelukt. Controleer de internetverbinding en probeer het opnieuw.",
-  "Can't start: a part it needs is missing": "Start niet: een nodig onderdeel ontbreekt"
+  "Can't start: a part it needs is missing": "Start niet: een nodig onderdeel ontbreekt",
+  "Erase and move the apps": "Wissen en apps verplaatsen",
+  "Erase {drive}?": "{drive} wissen?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Alles op {drive} ({size}) wordt gewist en het krijgt een Linux-bestandssysteem, zodat de apps er kunnen wonen. Windows kan het daarna niet meer lezen.",
+  "I understand that everything on this drive is deleted": "Ik begrijp dat alles op deze schijf wordt gewist",
+  "Prepare it for apps…": "Voorbereiden voor apps…",
+  "Preparing the drive…": "Schijf wordt voorbereid…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Deze schijf kan niet worden voorbereid: er staat het systeem, Windows of iets anders op dat moet blijven.",
+  "There are files on it now. Copy what you need somewhere else first.": "Er staan nu bestanden op. Kopieer eerst wat je nodig hebt naar een andere plek.",
+  "After erasing, the apps could go here:": "Na het wissen kunnen de apps hierheen:"
 }

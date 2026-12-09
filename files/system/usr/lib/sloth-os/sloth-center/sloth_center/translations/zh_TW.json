@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "正在修復應用程式… 會下載它們需要的內容。",
   "Repaired. The apps can start again.": "已修復。應用程式可以再次啟動。",
   "Couldn't repair them. Check the internet connection, then try again.": "無法修復。請檢查網路連線，然後再試一次。",
-  "Can't start: a part it needs is missing": "無法啟動：缺少需要的元件"
+  "Can't start: a part it needs is missing": "無法啟動：缺少需要的元件",
+  "Erase and move the apps": "清除並移動應用程式",
+  "Erase {drive}?": "要清除 {drive} 嗎？",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive}（{size}）上的所有內容都會被刪除，並改為 Linux 檔案系統，讓應用程式可以放在上面。之後 Windows 無法讀取它。",
+  "I understand that everything on this drive is deleted": "我了解這顆磁碟上的所有內容都會被刪除",
+  "Prepare it for apps…": "為應用程式做準備…",
+  "Preparing the drive…": "正在準備磁碟…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "這顆磁碟無法準備：上面有系統、Windows 或其他必須保留的內容。",
+  "There are files on it now. Copy what you need somewhere else first.": "上面現在有檔案。請先把需要的內容複製到別處。",
+  "After erasing, the apps could go here:": "清除後，應用程式可以放到這裡："
 }

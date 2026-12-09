@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Popravak aplikacija… Preuzima se ono što im treba.",
   "Repaired. The apps can start again.": "Popravljeno. Aplikacije se opet pokreću.",
   "Couldn't repair them. Check the internet connection, then try again.": "Popravak nije uspio. Provjerite internetsku vezu pa pokušajte ponovno.",
-  "Can't start: a part it needs is missing": "Ne pokreće se: nedostaje potreban dio"
+  "Can't start: a part it needs is missing": "Ne pokreće se: nedostaje potreban dio",
+  "Erase and move the apps": "Izbriši i premjesti aplikacije",
+  "Erase {drive}?": "Izbrisati {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Sve na {drive} ({size}) se briše, a disk dobiva Linux datotečni sustav kako bi aplikacije mogle biti tamo. Windows ga nakon toga ne može čitati.",
+  "I understand that everything on this drive is deleted": "Razumijem da se sve na ovom disku briše",
+  "Prepare it for apps…": "Pripremi za aplikacije…",
+  "Preparing the drive…": "Priprema diska…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Ovaj disk nije moguće pripremiti: na njemu je sustav, Windows ili nešto drugo što mora ostati.",
+  "There are files on it now. Copy what you need somewhere else first.": "Na njemu su sada datoteke. Najprije kopirajte drugamo ono što vam treba.",
+  "After erasing, the apps could go here:": "Nakon brisanja, aplikacije bi mogle ići ovamo:"
 }

@@ -38,6 +38,8 @@ STAGES = {
     "switching": N_("Switching over…"),
     "verifying": N_("Checking that every app is there…"),
     "freeing": N_("Freeing up space…"),
+    "erasing": N_("Preparing the drive…"),
+    "formatting": N_("Preparing the drive…"),
 }
 ERRORS = {
     "apps-running": N_("Close all apps and Discover first (on other accounts too), then try again."),
@@ -51,6 +53,7 @@ ERRORS = {
     "by-hand": N_("The apps were moved by hand earlier, so Sloth Center leaves that as it is."),
     "drive-missing": N_("The drive with the apps isn't connected."),
     "busy": N_("An app update is still running. Try again a bit later."),
+    "not-preparable": N_("That drive can't be prepared: it holds the system, Windows, or something else that has to stay."),
 }
 
 
@@ -149,6 +152,52 @@ def targets():
     return sorted(by_source.values(), key=lambda t: t["name"].lower())
 
 
+# the same rules as app-storage's check_erasable() (which checks again, as root, before erasing)
+KEEP_PARTTYPES = {"c12a7328-f81f-11d2-ba4b-00a0c93ec93b", "e3c9e316-0b5c-4db8-817d-f92df00215ae",
+                  "de94bba4-06d1-4d40-a16a-bfd50179d6ac", "21686148-6449-6e6f-744e-656564454649", "0xef", "0x27"}
+ERASABLE_FS = {"", "ntfs", "exfat", "vfat"}
+MIN_PREPARE = 16 * 1024 ** 3
+
+
+def erasable():
+    """Internal drives that could hold the apps once erased: empty, or only NTFS/exFAT/FAT on them (no system,
+    no Windows, no Linux file system). [{"device", "name", "size", "hasData"}]"""
+    # NAME: lsblk makes a tree only with it
+    r = _run(["lsblk", "--json", "-b", "-o", "NAME,PATH,TYPE,SIZE,FSTYPE,PARTTYPE,HOTPLUG,RM,MOUNTPOINTS,MODEL,LABEL"])
+    try:
+        disks = json.loads(r.stdout or "{}").get("blockdevices", [])
+    except ValueError:
+        return []
+    system = _device("/var")
+    # the drives the system is on, from the other side (through encryption, LVM, RAID too)
+    below = _run(["lsblk", "-s", "-n", "-r", "-o", "PATH,TYPE", system]).stdout.split("\n") if system else []
+    system_disks = {line.split()[0] for line in below if line.split()[1:2] == ["disk"]}
+    if not system_disks:
+        return []                  # not known which drive the system is on: nothing is offered
+    out = []
+    for d in disks:
+        if d.get("path") in system_disks:
+            continue
+        if d.get("type") != "disk" or d.get("hotplug") or d.get("rm") or int(d.get("size") or 0) < MIN_PREPARE \
+                or not str(d.get("path", "")).startswith(("/dev/sd", "/dev/vd", "/dev/nvme", "/dev/mmcblk")):
+            continue
+        nodes, stack = [], [d]
+        while stack:
+            n = stack.pop()
+            nodes.append(n)
+            stack.extend(n.get("children") or [])
+        if any(n.get("path") == system or (n.get("parttype") or "").lower() in KEEP_PARTTYPES
+               or (n.get("fstype") or "") not in ERASABLE_FS
+               or any(p and not p.startswith("/run/media/") for p in (n.get("mountpoints") or []))
+               for n in nodes):
+            continue
+        label = next((n.get("label") for n in nodes if n.get("label")), "")
+        name = " · ".join(t for t in ((d.get("model") or "").strip(), label) if t) or Path(d["path"]).name
+        out.append({"device": d["path"], "name": name, "size": size_text(int(d["size"])),
+                    "hasData": any(n.get("fstype") for n in nodes)})
+    return out
+
+
 def status():
     """Where the apps are now. {"mode": "system" | "moved" | "missing" | "manual", "drive", "target", "pending",
     "pendingNames", "size", "sizeBytes", "targets"}; pending: accounts whose apps are still on the system disk (moved
@@ -181,6 +230,7 @@ def status():
         result["mode"] = "system"
         result["sizeBytes"] = _du([SYSTEM_DIR, *OWN_DIRS])
         result["targets"] = targets()
+        result["erasable"] = erasable() if not result["targets"] else []
     result["size"] = size_text(result["sizeBytes"]) if result["sizeBytes"] else ""
     for t in result["targets"]:
         t["enough"] = t["freeBytes"] >= result["sizeBytes"] + MARGIN
@@ -312,6 +362,11 @@ class AppStorageController(QObject):
     def forget(self):
         self._start(["forget"])
 
+    @Slot(str)
+    def prepareAndMove(self, device):
+        """The drive is erased for the apps, then they move there."""
+        self._start(["prepare", device])
+
     @Slot()
     def adopt(self):
         """A move done by hand is taken over (nothing is copied)."""
@@ -359,6 +414,10 @@ class AppStorageController(QObject):
     def _on_done(self, result, op):
         self._busy, self._progress, self._stage_text = False, -1, ""
         error = result.get("error", "")
+        if result.get("ok") and op == "prepare" and result.get("target"):
+            self._busy = False
+            self._start(["move", result["target"]])    # the drive is ready: the apps go there now
+            return
         if result.get("ok"):
             self._problem = False
             if op == "move":

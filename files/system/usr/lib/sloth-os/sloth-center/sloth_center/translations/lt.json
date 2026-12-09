@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Taisomos programos… Atsisiunčiama, ko joms reikia.",
   "Repaired. The apps can start again.": "Sutaisyta. Programos vėl pasileidžia.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nepavyko jų sutaisyti. Patikrinkite interneto ryšį ir bandykite dar kartą.",
-  "Can't start: a part it needs is missing": "Nepasileidžia: trūksta reikalingos dalies"
+  "Can't start: a part it needs is missing": "Nepasileidžia: trūksta reikalingos dalies",
+  "Erase and move the apps": "Ištrinti ir perkelti programas",
+  "Erase {drive}?": "Ištrinti {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Viskas diske {drive} ({size}) ištrinama, ir jis gauna Linux failų sistemą, kad programos galėtų ten gyventi. Po to Windows jo neperskaitys.",
+  "I understand that everything on this drive is deleted": "Suprantu, kad viskas šiame diske bus ištrinta",
+  "Prepare it for apps…": "Paruošti programoms…",
+  "Preparing the drive…": "Ruošiamas diskas…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Šio disko negalima paruošti: jame yra sistema, Windows ar kas nors kita, kas turi likti.",
+  "There are files on it now. Copy what you need somewhere else first.": "Jame dabar yra failų. Pirmiausia nukopijuokite, ko reikia, kitur.",
+  "After erasing, the apps could go here:": "Ištrynus programos galėtų keliauti čia:"
 }

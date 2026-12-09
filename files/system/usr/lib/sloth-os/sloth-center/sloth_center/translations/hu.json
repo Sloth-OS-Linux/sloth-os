@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Az appok javítása… Ez letölti, ami kell nekik.",
   "Repaired. The apps can start again.": "Megjavítva. Az appok újra elindulnak.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nem sikerült megjavítani őket. Nézd meg az internetkapcsolatot, aztán próbáld újra.",
-  "Can't start: a part it needs is missing": "Nem indul: hiányzik egy része, ami kell neki"
+  "Can't start: a part it needs is missing": "Nem indul: hiányzik egy része, ami kell neki",
+  "Erase and move the apps": "Törlés és az appok áthelyezése",
+  "Erase {drive}?": "Törlöd ezt: {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "A(z) {drive} ({size}) teljes tartalma törlődik, és Linux fájlrendszert kap, hogy az appok rajta lakhassanak. Utána a Windows nem tudja olvasni.",
+  "I understand that everything on this drive is deleted": "Megértettem, hogy ezen a meghajtón minden törlődik",
+  "Prepare it for apps…": "Előkészítés az appoknak…",
+  "Preparing the drive…": "A meghajtó előkészítése…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Ezt a meghajtót nem lehet előkészíteni: a rendszer, a Windows vagy más, megtartandó dolog van rajta.",
+  "There are files on it now. Copy what you need somewhere else first.": "Most fájlok vannak rajta. Előbb másold máshová, ami kell.",
+  "After erasing, the apps could go here:": "Törlés után ide kerülhetnének az appok:"
 }

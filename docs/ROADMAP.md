@@ -72,8 +72,15 @@ Sloth Center → Disks → "Where apps are stored":
 - [x] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth
       Center -> Apps with "Repair" (installs the missing runtime from the app's remote, into its installation).
       Tested in the VM (Extreme Tux Racer with its runtime removed: marked, repaired, starts)
-- [ ] Preparing an empty drive for the apps: when only an NTFS/exFAT or empty drive is there, offer to prepare it
-      (Linux file system, everything on it erased, a clear warning, the drive named), then the move offers it
+- [x] Preparing an empty drive for the apps: when only an NTFS/exFAT or empty drive is there, offer to prepare it
+      (Linux file system, everything on it erased, a clear warning, the drive named), then the move offers it.
+      Disks -> "Prepare it for apps…": a dialog (drive, size, "there are files on it", a tick box), then app-storage
+      prepare (GPT, one Btrfs partition "Apps", /etc/fstab) and the move right after. Only whole internal drives;
+      never the system disk (checked from both sides, through LUKS/LVM too) or a drive with an EFI, Microsoft
+      reserved, recovery or BIOS boot partition, a Linux file system, RAID/LVM/LUKS, or something mounted outside
+      /run/media. Tested in the VM: system disk, zram, CD and a "Windows" drive refused; an NTFS drive with a file
+      erased and the apps moved there, the app starts. (Found while testing: lsblk --json makes no tree without
+      the NAME column, so the first version saw no partitions; nothing was harmed, sfdisk refused the busy disk)
 
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP

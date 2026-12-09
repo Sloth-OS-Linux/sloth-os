@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "এপবোৰ মেৰামতি কৰি আছে… সিহঁতক যি লাগে তাক ডাউনলোড কৰি আছে।",
   "Repaired. The apps can start again.": "মেৰামতি হ'ল। এপবোৰ পুনৰ আৰম্ভ হয়।",
   "Couldn't repair them. Check the internet connection, then try again.": "মেৰামতি কৰিব নোৱাৰিলে। ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।",
-  "Can't start: a part it needs is missing": "আৰম্ভ নহয়: প্ৰয়োজনীয় অংশ নাই"
+  "Can't start: a part it needs is missing": "আৰম্ভ নহয়: প্ৰয়োজনীয় অংশ নাই",
+  "Erase and move the apps": "মচি এপবোৰ স্থানান্তৰ কৰক",
+  "Erase {drive}?": "{drive} মচিবনে?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size})ৰ সকলো মচা হ'ব, আৰু এপবোৰ তাত থাকিব পৰাকৈ ই Linux ফাইল চিষ্টেম পাব। তাৰ পিছত Windowsএ ইয়াক পঢ়িব নোৱাৰে।",
+  "I understand that everything on this drive is deleted": "মই বুজিছোঁ যে এই ড্ৰাইভৰ সকলো মচা হ'ব",
+  "Prepare it for apps…": "এপৰ বাবে প্ৰস্তুত কৰক…",
+  "Preparing the drive…": "ড্ৰাইভ প্ৰস্তুত কৰি আছে…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "এই ড্ৰাইভ প্ৰস্তুত কৰিব নোৱাৰি: ইয়াত চিষ্টেম, Windows বা থাকিবই লগা আন কিবা আছে।",
+  "There are files on it now. Copy what you need somewhere else first.": "এতিয়া ইয়াত ফাইল আছে। যি লাগে প্ৰথমে আন ঠাইলৈ কপি কৰক।",
+  "After erasing, the apps could go here:": "মচাৰ পিছত এপবোৰ ইয়ালৈ যাব পাৰে:"
 }

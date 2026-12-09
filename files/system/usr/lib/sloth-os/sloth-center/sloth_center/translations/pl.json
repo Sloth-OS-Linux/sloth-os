@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Naprawianie aplikacji… Pobierane jest to, czego potrzebują.",
   "Repaired. The apps can start again.": "Naprawione. Aplikacje znów się uruchamiają.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nie udało się ich naprawić. Sprawdź połączenie z internetem i spróbuj ponownie.",
-  "Can't start: a part it needs is missing": "Nie uruchamia się: brakuje potrzebnej części"
+  "Can't start: a part it needs is missing": "Nie uruchamia się: brakuje potrzebnej części",
+  "Erase and move the apps": "Wymaż i przenieś aplikacje",
+  "Erase {drive}?": "Wymazać {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Wszystko na {drive} ({size}) zostanie usunięte, a dysk dostanie system plików Linuksa, żeby aplikacje mogły na nim mieszkać. Windows nie odczyta go potem.",
+  "I understand that everything on this drive is deleted": "Rozumiem, że wszystko na tym dysku zostanie usunięte",
+  "Prepare it for apps…": "Przygotuj dla aplikacji…",
+  "Preparing the drive…": "Przygotowywanie dysku…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tego dysku nie można przygotować: jest na nim system, Windows lub coś innego, co musi zostać.",
+  "There are files on it now. Copy what you need somewhere else first.": "Są na nim teraz pliki. Najpierw skopiuj gdzie indziej to, czego potrzebujesz.",
+  "After erasing, the apps could go here:": "Po wymazaniu aplikacje mogłyby trafić tutaj:"
 }

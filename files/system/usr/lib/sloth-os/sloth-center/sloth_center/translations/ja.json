@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "アプリを修復しています… 必要なものをダウンロードします。",
   "Repaired. The apps can start again.": "修復しました。アプリはまた起動できます。",
   "Couldn't repair them. Check the internet connection, then try again.": "修復できませんでした。インターネット接続を確認して、もう一度お試しください。",
-  "Can't start: a part it needs is missing": "起動できません: 必要な部品がありません"
+  "Can't start: a part it needs is missing": "起動できません: 必要な部品がありません",
+  "Erase and move the apps": "消去してアプリを移動",
+  "Erase {drive}?": "{drive} を消去しますか?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size}) の中身はすべて削除され、アプリを置けるように Linux のファイルシステムになります。その後は Windows から読めなくなります。",
+  "I understand that everything on this drive is deleted": "このドライブの中身がすべて削除されることを理解しました",
+  "Prepare it for apps…": "アプリ用に準備…",
+  "Preparing the drive…": "ドライブを準備しています…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "このドライブは準備できません: システム、Windows、または残す必要のあるものが入っています。",
+  "There are files on it now. Copy what you need somewhere else first.": "今はファイルが入っています。必要なものを先に別の場所へコピーしてください。",
+  "After erasing, the apps could go here:": "消去すると、アプリをここに置けます:"
 }

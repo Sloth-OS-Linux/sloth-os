@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Қолданбаларды жөндеу… Оларға қажеттісі жүктеледі.",
   "Repaired. The apps can start again.": "Жөнделді. Қолданбалар қайта іске қосылады.",
   "Couldn't repair them. Check the internet connection, then try again.": "Оларды жөндеу мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз.",
-  "Can't start: a part it needs is missing": "Іске қосылмайды: қажет бөлік жоқ"
+  "Can't start: a part it needs is missing": "Іске қосылмайды: қажет бөлік жоқ",
+  "Erase and move the apps": "Өшіріп, қолданбаларды көшіру",
+  "Erase {drive}?": "{drive} өшірілсін бе?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "{drive} ({size}) ішіндегінің бәрі жойылады, ал оған қолданбалар тұруы үшін Linux файлдық жүйесі беріледі. Кейін Windows оны оқи алмайды.",
+  "I understand that everything on this drive is deleted": "Бұл дискідегінің бәрі жойылатынын түсінемін",
+  "Prepare it for apps…": "Қолданбаларға дайындау…",
+  "Preparing the drive…": "Дискіні дайындау…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Бұл дискіні дайындау мүмкін емес: онда жүйе, Windows немесе сақталуы керек басқа нәрсе бар.",
+  "There are files on it now. Copy what you need somewhere else first.": "Қазір онда файлдар бар. Алдымен керегін басқа жерге көшіріңіз.",
+  "After erasing, the apps could go here:": "Өшіргеннен кейін қолданбалар осында бара алады:"
 }

@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Korjataan sovelluksia… Niiden tarvitsemat osat ladataan.",
   "Repaired. The apps can start again.": "Korjattu. Sovellukset käynnistyvät taas.",
   "Couldn't repair them. Check the internet connection, then try again.": "Korjaus ei onnistunut. Tarkista internetyhteys ja yritä uudelleen.",
-  "Can't start: a part it needs is missing": "Ei käynnisty: tarvittava osa puuttuu"
+  "Can't start: a part it needs is missing": "Ei käynnisty: tarvittava osa puuttuu",
+  "Erase and move the apps": "Tyhjennä ja siirrä sovellukset",
+  "Erase {drive}?": "Tyhjennetäänkö {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Kaikki levyltä {drive} ({size}) poistetaan, ja se saa Linux-tiedostojärjestelmän, jotta sovellukset voivat asua siellä. Windows ei voi lukea sitä sen jälkeen.",
+  "I understand that everything on this drive is deleted": "Ymmärrän, että kaikki tältä levyltä poistetaan",
+  "Prepare it for apps…": "Valmistele sovelluksille…",
+  "Preparing the drive…": "Levyä valmistellaan…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tätä levyä ei voi valmistella: siinä on järjestelmä, Windows tai jotain muuta, minkä täytyy säilyä.",
+  "There are files on it now. Copy what you need somewhere else first.": "Siinä on nyt tiedostoja. Kopioi ensin tarvitsemasi muualle.",
+  "After erasing, the apps could go here:": "Tyhjennyksen jälkeen sovellukset voisivat mennä tänne:"
 }

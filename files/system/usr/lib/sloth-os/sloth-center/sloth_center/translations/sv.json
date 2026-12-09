@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Apparna repareras… Det de behöver laddas ner.",
   "Repaired. The apps can start again.": "Reparerat. Apparna startar igen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Det gick inte att reparera dem. Kontrollera internetanslutningen och försök igen.",
-  "Can't start: a part it needs is missing": "Startar inte: en del den behöver saknas"
+  "Can't start: a part it needs is missing": "Startar inte: en del den behöver saknas",
+  "Erase and move the apps": "Radera och flytta apparna",
+  "Erase {drive}?": "Radera {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Allt på {drive} ({size}) raderas, och den får ett Linux-filsystem så att apparna kan bo där. Windows kan inte läsa den efteråt.",
+  "I understand that everything on this drive is deleted": "Jag förstår att allt på den här enheten raderas",
+  "Prepare it for apps…": "Förbered för appar…",
+  "Preparing the drive…": "Förbereder enheten…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Den enheten kan inte förberedas: systemet, Windows eller något annat som ska vara kvar finns på den.",
+  "There are files on it now. Copy what you need somewhere else first.": "Det finns filer på den nu. Kopiera först det du behöver någon annanstans.",
+  "After erasing, the apps could go here:": "Efter radering kan apparna hamna här:"
 }

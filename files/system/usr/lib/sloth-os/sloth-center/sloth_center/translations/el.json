@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Επισκευή των εφαρμογών… Κατεβαίνει ό,τι χρειάζονται.",
   "Repaired. The apps can start again.": "Επισκευάστηκαν. Οι εφαρμογές ξεκινούν ξανά.",
   "Couldn't repair them. Check the internet connection, then try again.": "Δεν ήταν δυνατή η επισκευή. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά.",
-  "Can't start: a part it needs is missing": "Δεν ξεκινά: λείπει ένα απαραίτητο μέρος"
+  "Can't start: a part it needs is missing": "Δεν ξεκινά: λείπει ένα απαραίτητο μέρος",
+  "Erase and move the apps": "Διαγραφή και μεταφορά των εφαρμογών",
+  "Erase {drive}?": "Διαγραφή του {drive};",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Όλα στο {drive} ({size}) διαγράφονται και αποκτά σύστημα αρχείων Linux, ώστε να μπορούν να μείνουν εκεί οι εφαρμογές. Μετά τα Windows δεν μπορούν να τον διαβάσουν.",
+  "I understand that everything on this drive is deleted": "Καταλαβαίνω ότι όλα σε αυτόν τον δίσκο θα διαγραφούν",
+  "Prepare it for apps…": "Προετοιμασία για εφαρμογές…",
+  "Preparing the drive…": "Προετοιμασία του δίσκου…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Αυτός ο δίσκος δεν μπορεί να προετοιμαστεί: έχει το σύστημα, τα Windows ή κάτι άλλο που πρέπει να μείνει.",
+  "There are files on it now. Copy what you need somewhere else first.": "Έχει αρχεία τώρα. Αντιγράψτε πρώτα αλλού ό,τι χρειάζεστε.",
+  "After erasing, the apps could go here:": "Μετά τη διαγραφή, οι εφαρμογές θα μπορούσαν να πάνε εδώ:"
 }

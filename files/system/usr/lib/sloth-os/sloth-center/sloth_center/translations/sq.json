@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Po riparohen aplikacionet… Po shkarkohet ajo që u duhet.",
   "Repaired. The apps can start again.": "U riparua. Aplikacionet nisen sërish.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nuk u riparuan dot. Kontrolloni lidhjen me internetin dhe riprovoni.",
-  "Can't start: a part it needs is missing": "Nuk niset: mungon një pjesë e nevojshme"
+  "Can't start: a part it needs is missing": "Nuk niset: mungon një pjesë e nevojshme",
+  "Erase and move the apps": "Fshi dhe zhvendos aplikacionet",
+  "Erase {drive}?": "Të fshihet {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Gjithçka në {drive} ({size}) fshihet dhe merr një sistem skedarësh Linux që aplikacionet të jetojnë atje. Pas kësaj Windows nuk mund ta lexojë.",
+  "I understand that everything on this drive is deleted": "E kuptoj se gjithçka në këtë disk do të fshihet",
+  "Prepare it for apps…": "Përgatite për aplikacione…",
+  "Preparing the drive…": "Po përgatitet disku…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Ky disk nuk mund të përgatitet: ka sistemin, Windows ose diçka tjetër që duhet të mbetet.",
+  "There are files on it now. Copy what you need somewhere else first.": "Ka skedarë tani. Kopjoni më parë diku tjetër atë që ju duhet.",
+  "After erasing, the apps could go here:": "Pas fshirjes, aplikacionet mund të shkonin këtu:"
 }

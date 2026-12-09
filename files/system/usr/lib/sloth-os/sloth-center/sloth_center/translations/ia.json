@@ -1425,5 +1425,14 @@
   "Repairing the apps… This downloads what they need.": "Reparation del applicationes… Lo que illos necessita es discargate.",
   "Repaired. The apps can start again.": "Reparate. Le applicationes initia de novo.",
   "Couldn't repair them. Check the internet connection, then try again.": "Impossibile reparar los. Verifica le connexion a internet, postea reproba.",
-  "Can't start: a part it needs is missing": "Non initia: un parte necessari manca"
+  "Can't start: a part it needs is missing": "Non initia: un parte necessari manca",
+  "Erase and move the apps": "Dele e move le applicationes",
+  "Erase {drive}?": "Deler {drive}?",
+  "Everything on {drive} ({size}) is deleted, and it gets a Linux file system so the apps can live there. Windows can't read it after that.": "Toto sur {drive} ({size}) es delite, e illo recipe un systema de files Linux a fin que le applicationes pote viver illac. Postea Windows non pote leger lo.",
+  "I understand that everything on this drive is deleted": "Io comprende que toto sur iste disco essera delite",
+  "Prepare it for apps…": "Preparar lo pro applicationes…",
+  "Preparing the drive…": "Preparation del disco…",
+  "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Iste disco non pote esser preparate: illo contine le systema, Windows o altere cosa que debe remaner.",
+  "There are files on it now. Copy what you need somewhere else first.": "Il ha files sur illo ora. Copia primo alterubi lo que tu necessita.",
+  "After erasing, the apps could go here:": "Post le deletion, le applicationes poterea ir hic:"
 }
