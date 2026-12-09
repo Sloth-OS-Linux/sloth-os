@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "De apps staan op {drive}, dus ze kunnen nu niet starten. Sluit het aan en start de computer opnieuw.",
   "The drive with the apps isn't connected": "De schijf met de apps is niet aangesloten",
   "Old copies of the apps": "Oude kopieën van de apps",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op de systeemschijf achtergebleven toen de apps met de hand naar een andere schijf werden verplaatst. De apps gebruiken ze niet. Vraagt toestemming van een beheerder."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op de systeemschijf achtergebleven toen de apps met de hand naar een andere schijf werden verplaatst. De apps gebruiken ze niet. Vraagt toestemming van een beheerder.",
+  "Move all games here": "Alle games hierheen verplaatsen",
+  "Moving {name}… ({done} of {total})": "{name} wordt verplaatst… ({done} van {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Deze games konden niet worden verplaatst (te weinig ruimte, of ze staan er al): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. De games staan nu op {drive}. Start Steam en speel zoals altijd."
 }

@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Приложенията са на {drive}, затова сега не могат да се стартират. Свържете го и рестартирайте компютъра.",
   "The drive with the apps isn't connected": "Дискът с приложенията не е свързан",
   "Old copies of the apps": "Стари копия на приложенията",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Останали на системния диск, когато приложенията бяха преместени ръчно на друг диск. Приложенията не ги използват. Нужно е одобрение от администратор."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Останали на системния диск, когато приложенията бяха преместени ръчно на друг диск. Приложенията не ги използват. Нужно е одобрение от администратор.",
+  "Move all games here": "Премести всички игри тук",
+  "Moving {name}… ({done} of {total})": "Преместване на {name}… ({done} от {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Тези игри не можаха да се преместят (няма достатъчно място или вече са там): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Готово. Игрите вече са на {drive}. Стартирайте Steam и играйте както преди."
 }

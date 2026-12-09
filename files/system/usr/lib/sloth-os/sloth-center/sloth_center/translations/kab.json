@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Isnasen llan ɣef {drive}, ihi ur zmiren ara ad bdun tura. Qqen-it, syin ales asenker n uselkim.",
   "The drive with the apps isn't connected": "Aḍebsi n yisnasen ur yeqqin ara",
   "Old copies of the apps": "Inɣalen iqburen n yisnasen",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Qqimen ɣef uḍebsi n unagraw mi ttwasmuttgen yisnasen s ufus ɣer uḍebsi nniḍen. Isnasen ur ten-sseqdacen ara. Yesra tasiregt n unedbal."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Qqimen ɣef uḍebsi n unagraw mi ttwasmuttgen yisnasen s ufus ɣer uḍebsi nniḍen. Isnasen ur ten-sseqdacen ara. Yesra tasiregt n unedbal.",
+  "Move all games here": "Smutti akk uraren dagi",
+  "Moving {name}… ({done} of {total})": "Asmutti n {name}… ({done} seg {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Uraren-a ur ttwasmuttin ara (ulac adeg yekfan, neɣ llan dinna yakan): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Yemmed. Uraren tura atan ɣef {drive}. Senker Steam syen urar am zik."
 }

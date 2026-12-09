@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Rakendused on kettal {drive}, seega ei saa need praegu käivituda. Ühenda see ja taaskäivita arvuti.",
   "The drive with the apps isn't connected": "Rakenduste ketas pole ühendatud",
   "Old copies of the apps": "Rakenduste vanad koopiad",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Jäid süsteemikettale, kui rakendused käsitsi teisele kettale viidi. Rakendused ei kasuta neid. Vajab administraatori luba."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Jäid süsteemikettale, kui rakendused käsitsi teisele kettale viidi. Rakendused ei kasuta neid. Vajab administraatori luba.",
+  "Move all games here": "Teisalda kõik mängud siia",
+  "Moving {name}… ({done} of {total})": "Teisaldatakse: {name}… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Neid mänge ei saanud teisaldada (pole piisavalt ruumi või on need juba seal): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Valmis. Mängud on nüüd kettal {drive}. Käivita Steam ja mängi nagu varem."
 }

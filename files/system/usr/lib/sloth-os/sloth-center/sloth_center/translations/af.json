@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Die toepassings is op {drive}, so hulle kan nou nie begin nie. Koppel dit en herbegin die rekenaar.",
   "The drive with the apps isn't connected": "Die skyf met die toepassings is nie gekoppel nie",
   "Old copies of the apps": "Ou kopieë van die toepassings",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op die stelselskyf agtergelaat toe die toepassings met die hand na 'n ander skyf geskuif is. Die toepassings gebruik dit nie. Vra 'n administrateur se goedkeuring."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op die stelselskyf agtergelaat toe die toepassings met die hand na 'n ander skyf geskuif is. Die toepassings gebruik dit nie. Vra 'n administrateur se goedkeuring.",
+  "Move all games here": "Skuif al die speletjies hierheen",
+  "Moving {name}… ({done} of {total})": "Skuif tans {name}… ({done} van {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Hierdie speletjies kon nie geskuif word nie (nie genoeg spasie nie, of hulle is reeds daar): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. Die speletjies is nou op {drive}. Begin Steam en speel soos voorheen."
 }

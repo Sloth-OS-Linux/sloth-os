@@ -37,7 +37,7 @@ Kirigami.ScrollablePage {
         Kirigami.Action {
             text: L.t("Refresh")
             icon.name: "view-refresh"
-            onTriggered: games.refresh()
+            onTriggered: { games.refresh(); games.refreshDrives() }
         }
     ]
 
@@ -308,7 +308,26 @@ Kirigami.ScrollablePage {
                             text: L.t("Use it for games")
                             onClicked: games.addGameDrive(modelData.path)
                         }
+                        QQC2.Button {
+                            visible: modelData.added && modelData.others > 0 && !games.movingAll
+                            enabled: !games.steamRunning && games.movingId === ""
+                            icon.name: "go-next"
+                            text: L.t("Move all games here")
+                            onClicked: games.moveAllTo(modelData.path)
+                        }
                     }
+                }
+                QQC2.Label {
+                    visible: games.movingAll !== ""
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    text: games.moveAllText
+                }
+                QQC2.ProgressBar {
+                    visible: games.movingAll !== ""
+                    Layout.fillWidth: true
+                    from: 0; to: 100
+                    value: games.moveAllPercent
                 }
             }
         }

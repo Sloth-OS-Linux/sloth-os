@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Apparna finns på {drive}, så de kan inte starta nu. Anslut den och starta om datorn.",
   "The drive with the apps isn't connected": "Enheten med apparna är inte ansluten",
   "Old copies of the apps": "Gamla kopior av apparna",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Blev kvar på systemdisken när apparna flyttades för hand till en annan enhet. Apparna använder dem inte. Kräver en administratörs godkännande."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Blev kvar på systemdisken när apparna flyttades för hand till en annan enhet. Apparna använder dem inte. Kräver en administratörs godkännande.",
+  "Move all games here": "Flytta alla spel hit",
+  "Moving {name}… ({done} of {total})": "Flyttar {name}… ({done} av {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "De här spelen kunde inte flyttas (för lite utrymme, eller så finns de redan där): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Klart. Spelen finns nu på {drive}. Starta Steam och spela som vanligt."
 }

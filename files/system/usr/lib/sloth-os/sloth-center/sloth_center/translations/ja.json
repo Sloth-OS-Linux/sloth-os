@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "アプリは {drive} にあるため、今は起動できません。接続してコンピューターを再起動してください。",
   "The drive with the apps isn't connected": "アプリのあるドライブが接続されていません",
   "Old copies of the apps": "アプリの古いコピー",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "アプリを手作業で別のドライブへ移したときにシステムディスクに残ったものです。アプリは使っていません。管理者の承認が必要です。"
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "アプリを手作業で別のドライブへ移したときにシステムディスクに残ったものです。アプリは使っていません。管理者の承認が必要です。",
+  "Move all games here": "すべてのゲームをここに移動",
+  "Moving {name}… ({done} of {total})": "{name} を移動中… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "次のゲームは移動できませんでした (空き容量が足りないか、すでにそこにあります): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "完了しました。ゲームは {drive} に移動しました。Steam を起動して、これまでどおり遊べます。"
 }

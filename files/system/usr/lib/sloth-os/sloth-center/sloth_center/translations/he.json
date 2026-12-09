@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "האפליקציות נמצאות ב-{drive}, ולכן הן לא יכולות להיפתח עכשיו. יש לחבר אותו ולהפעיל מחדש את המחשב.",
   "The drive with the apps isn't connected": "הכונן עם האפליקציות לא מחובר",
   "Old copies of the apps": "עותקים ישנים של האפליקציות",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "נשארו בדיסק המערכת כשהאפליקציות הועברו ידנית לכונן אחר. האפליקציות לא משתמשות בהם. נדרש אישור מנהל."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "נשארו בדיסק המערכת כשהאפליקציות הועברו ידנית לכונן אחר. האפליקציות לא משתמשות בהם. נדרש אישור מנהל.",
+  "Move all games here": "להעביר לכאן את כל המשחקים",
+  "Moving {name}… ({done} of {total})": "מעביר את {name}… ({done} מתוך {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "לא ניתן היה להעביר את המשחקים האלה (אין מספיק מקום, או שהם כבר שם): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "הסתיים. המשחקים נמצאים עכשיו ב־{drive}. הפעילו את Steam ושחקו כמו קודם."
 }

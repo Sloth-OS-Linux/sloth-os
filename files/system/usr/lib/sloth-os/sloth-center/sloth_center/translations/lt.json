@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Programos yra diske {drive}, todėl dabar negali pasileisti. Prijunkite jį ir paleiskite kompiuterį iš naujo.",
   "The drive with the apps isn't connected": "Diskas su programomis neprijungtas",
   "Old copies of the apps": "Senos programų kopijos",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Liko sistemos diske, kai programos buvo ranka perkeltos į kitą diską. Programos jų nenaudoja. Reikia administratoriaus leidimo."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Liko sistemos diske, kai programos buvo ranka perkeltos į kitą diską. Programos jų nenaudoja. Reikia administratoriaus leidimo.",
+  "Move all games here": "Perkelti visus žaidimus čia",
+  "Moving {name}… ({done} of {total})": "Perkeliama: {name}… ({done} iš {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Šių žaidimų nepavyko perkelti (per mažai vietos arba jie jau ten): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Atlikta. Žaidimai dabar yra {drive}. Paleiskite Steam ir žaiskite kaip anksčiau."
 }

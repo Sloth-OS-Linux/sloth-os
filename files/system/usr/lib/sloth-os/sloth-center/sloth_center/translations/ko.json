@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "앱이 {drive}에 있어서 지금은 시작할 수 없습니다. 연결한 뒤 컴퓨터를 다시 시작하세요.",
   "The drive with the apps isn't connected": "앱이 있는 드라이브가 연결되어 있지 않습니다",
   "Old copies of the apps": "앱의 예전 사본",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "앱을 직접 다른 드라이브로 옮길 때 시스템 디스크에 남은 것입니다. 앱은 이것을 사용하지 않습니다. 관리자 승인이 필요합니다."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "앱을 직접 다른 드라이브로 옮길 때 시스템 디스크에 남은 것입니다. 앱은 이것을 사용하지 않습니다. 관리자 승인이 필요합니다.",
+  "Move all games here": "모든 게임을 여기로 옮기기",
+  "Moving {name}… ({done} of {total})": "{name} 옮기는 중… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "다음 게임은 옮기지 못했습니다(공간이 부족하거나 이미 거기에 있음): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "완료. 이제 게임이 {drive}에 있습니다. Steam을 실행하고 전처럼 플레이하세요."
 }

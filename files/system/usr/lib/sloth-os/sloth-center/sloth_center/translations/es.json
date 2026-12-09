@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Las aplicaciones están en {drive}, así que ahora no pueden iniciarse. Conéctalo y reinicia el equipo.",
   "The drive with the apps isn't connected": "El disco con las aplicaciones no está conectado",
   "Old copies of the apps": "Copias antiguas de las aplicaciones",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Quedaron en el disco del sistema cuando las aplicaciones se movieron a mano a otro disco. Las aplicaciones no las usan. Necesita la aprobación de un administrador."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Quedaron en el disco del sistema cuando las aplicaciones se movieron a mano a otro disco. Las aplicaciones no las usan. Necesita la aprobación de un administrador.",
+  "Move all games here": "Mover todos los juegos aquí",
+  "Moving {name}… ({done} of {total})": "Moviendo {name}… ({done} de {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Estos juegos no se pudieron mover (no hay espacio suficiente o ya están allí): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Listo. Los juegos están ahora en {drive}. Abre Steam y juega como antes."
 }

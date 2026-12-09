@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Az appok a(z) {drive} meghajtón vannak, ezért most nem indulnak el. Csatlakoztasd, és indítsd újra a gépet.",
   "The drive with the apps isn't connected": "Nincs csatlakoztatva az appok meghajtója",
   "Old copies of the apps": "Az appok régi másolatai",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "A rendszerlemezen maradtak, amikor az appokat kézzel áthelyezték egy másik meghajtóra. Az appok nem használják őket. Rendszergazdai jóváhagyás kell hozzá."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "A rendszerlemezen maradtak, amikor az appokat kézzel áthelyezték egy másik meghajtóra. Az appok nem használják őket. Rendszergazdai jóváhagyás kell hozzá.",
+  "Move all games here": "Az összes játék ide",
+  "Moving {name}… ({done} of {total})": "{name} áthelyezése… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Ezek a játékok nem kerültek át (nincs elég hely, vagy már ott vannak): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Kész. A játékok most a(z) {drive} meghajtón vannak. Indítsd a Steamet, és játssz úgy, mint eddig."
 }

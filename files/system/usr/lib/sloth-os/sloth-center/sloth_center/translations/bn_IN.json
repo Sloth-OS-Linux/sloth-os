@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "অ্যাপগুলো {drive}-এ আছে, তাই এখন চালু হতে পারছে না। এটি সংযুক্ত করে কম্পিউটার আবার চালু করুন।",
   "The drive with the apps isn't connected": "অ্যাপগুলোর ড্রাইভ সংযুক্ত নেই",
   "Old copies of the apps": "অ্যাপগুলোর পুরোনো কপি",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "অ্যাপগুলো হাতে করে অন্য ড্রাইভে সরানোর সময় সিস্টেম ডিস্কে থেকে গেছে। অ্যাপগুলো এগুলো ব্যবহার করে না। প্রশাসকের অনুমোদন দরকার।"
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "অ্যাপগুলো হাতে করে অন্য ড্রাইভে সরানোর সময় সিস্টেম ডিস্কে থেকে গেছে। অ্যাপগুলো এগুলো ব্যবহার করে না। প্রশাসকের অনুমোদন দরকার।",
+  "Move all games here": "সব গেম এখানে সরান",
+  "Moving {name}… ({done} of {total})": "{name} সরানো হচ্ছে… ({total}-এর মধ্যে {done})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "এই গেমগুলি সরানো যায়নি (যথেষ্ট জায়গা নেই, বা আগে থেকেই সেখানে আছে): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "হয়ে গেছে। গেমগুলি এখন {drive}-এ আছে। Steam চালু করুন এবং আগের মতো খেলুন।"
 }

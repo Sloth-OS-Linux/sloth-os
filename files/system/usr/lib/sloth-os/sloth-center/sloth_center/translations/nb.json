@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Appene ligger på {drive}, så de kan ikke starte nå. Koble den til og start datamaskinen på nytt.",
   "The drive with the apps isn't connected": "Disken med appene er ikke tilkoblet",
   "Old copies of the apps": "Gamle kopier av appene",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Ble liggende på systemdisken da appene ble flyttet for hånd til en annen disk. Appene bruker dem ikke. Krever godkjenning fra en administrator."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Ble liggende på systemdisken da appene ble flyttet for hånd til en annen disk. Appene bruker dem ikke. Krever godkjenning fra en administrator.",
+  "Move all games here": "Flytt alle spillene hit",
+  "Moving {name}… ({done} of {total})": "Flytter {name}… ({done} av {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Disse spillene kunne ikke flyttes (ikke nok plass, eller de er der allerede): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Ferdig. Spillene er nå på {drive}. Start Steam og spill som før."
 }

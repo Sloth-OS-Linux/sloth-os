@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Uygulamalar {drive} üzerinde, bu yüzden şu an açılamıyorlar. Sürücüyü bağlayıp bilgisayarı yeniden başlatın.",
   "The drive with the apps isn't connected": "Uygulamaların olduğu sürücü bağlı değil",
   "Old copies of the apps": "Uygulamaların eski kopyaları",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Uygulamalar elle başka bir sürücüye taşındığında sistem diskinde kalmış. Uygulamalar bunları kullanmıyor. Yönetici onayı gerekir."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Uygulamalar elle başka bir sürücüye taşındığında sistem diskinde kalmış. Uygulamalar bunları kullanmıyor. Yönetici onayı gerekir.",
+  "Move all games here": "Tüm oyunları buraya taşı",
+  "Moving {name}… ({done} of {total})": "{name} taşınıyor… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Bu oyunlar taşınamadı (yeterli yer yok ya da zaten oradalar): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Tamam. Oyunlar artık {drive} üzerinde. Steam'i başlatın ve eskisi gibi oynayın."
 }

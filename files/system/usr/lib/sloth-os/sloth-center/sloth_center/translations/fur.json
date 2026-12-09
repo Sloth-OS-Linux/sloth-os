@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Lis aplicazions a son su {drive}, duncje cumò no puedin partî. Coleilu e torne invie il computer.",
   "The drive with the apps isn't connected": "Il disc cu lis aplicazions nol è colegât",
   "Old copies of the apps": "Copiis vecjis des aplicazions",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Restadis sul disc dal sisteme cuant che lis aplicazions a son stadis spostadis a man suntun altri disc. Lis aplicazions no lis doprin. Al covente il permès di un aministradôr."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Restadis sul disc dal sisteme cuant che lis aplicazions a son stadis spostadis a man suntun altri disc. Lis aplicazions no lis doprin. Al covente il permès di un aministradôr.",
+  "Move all games here": "Sposte ca ducj i zûcs",
+  "Moving {name}… ({done} of {total})": "Daûr a spostâ {name}… ({done} di {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Chescj zûcs no son stâts spostâts (no 'nd è vonde puest, o a son za li): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Fat. Cumò i zûcs a son su {drive}. Invie Steam e zuie come prime."
 }

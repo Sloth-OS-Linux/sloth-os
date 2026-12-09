@@ -190,8 +190,29 @@ def place_label(path, root):
     return path.parent.name if path.name == steam_library.LIBRARY_NAME else path.name
 
 
+
+def _installed_games(root):
+    """[(appid, the device its library is on, name)] of the installed Steam games (Steamworks' shared parts are
+    left out: Steam keeps those itself)."""
+    out = []
+    for lib in steam.library_folders(root):
+        try:
+            dev = os.stat(lib).st_dev
+            manifests = sorted(Path(lib, "steamapps").glob("appmanifest_*.acf"))
+        except OSError:
+            continue
+        for m in manifests:
+            appid = m.stem.split("_", 1)[1]
+            if not appid.isdigit() or appid == "228980":
+                continue
+            state = steam_library.ci(steam_library._read_vdf(m), "AppState") or {}
+            out.append((appid, dev, steam_library.ci(state, "name") or ""))
+    return out
+
 class GamesController(QObject):
     changed = Signal()
+    _move_all_step = Signal(str, int)
+    _move_all_done = Signal(int, list, str)
     _moved = Signal(str, str, str)  # from the background thread: game id, error key ("" = done), new place
     _indexed = Signal(bool)  # from the background thread: the "Will it run?" list was downloaded
     _covered = Signal(str, str)  # from the background thread: a game id, its downloaded cover
@@ -207,6 +228,9 @@ class GamesController(QObject):
         self._steam_running = False
         self._moving = ""  # the id of the game being moved
         self._moved.connect(self._on_moved)
+        self._moving_all, self._move_all_text, self._move_all_percent = "", "", 0   # "Move all games here"
+        self._move_all_step.connect(self._on_move_all_step)
+        self._move_all_done.connect(self._on_move_all_done)
         # "Will it run?": the game list (kept on disk, downloaded weekly in the background)
         self._index, self._names, self._known = {}, {}, set()
         self._index_state = "loading"
@@ -452,19 +476,79 @@ class GamesController(QObject):
             root = steam_root()
             libraries = steam.library_folders(root)[1:] if root else []
             found = []
+            installed = _installed_games(root) if root else []
             for t in app_storage.targets():
                 try:
                     dev = os.stat(t["path"]).st_dev
-                    added = any(os.path.isdir(lib) and os.stat(lib).st_dev == dev for lib in libraries)
+                    library = next((str(lib) for lib in libraries
+                                    if os.path.isdir(lib) and os.stat(lib).st_dev == dev), "")
                 except OSError:
-                    added = False
-                found.append({"path": t["path"], "name": t["name"], "free": t["free"], "added": added})
+                    library = ""
+                elsewhere = [g for g in installed if g[1] != dev] if library else []
+                found.append({"path": t["path"], "name": t["name"], "free": t["free"], "added": bool(library),
+                              "library": library, "others": len(elsewhere)})
             self._drives_ready.emit(found)
         threading.Thread(target=work, daemon=True).start()
 
     def _on_drives(self, found):
         self._drives = found
         self.changed.emit()
+
+    movingAll = Property(str, lambda self: self._moving_all, notify=changed)
+    moveAllText = Property(str, lambda self: self._move_all_text, notify=changed)
+    moveAllPercent = Property(int, lambda self: self._move_all_percent, notify=changed)
+
+    @Slot(str)
+    def moveAllTo(self, mount_point):
+        """Every Steam game that is elsewhere moves into the drive's library, one after the other (move_game)."""
+        self._error, self._info = "", ""
+        root = steam_root()
+        drive = next((d for d in self._drives if d["path"] == mount_point and d.get("library")), None)
+        if self._moving or self._moving_all or not root or drive is None:
+            return
+        if steam_running():
+            self._error = tr("Close Steam first, then move the game: Steam would undo it while running.")
+            self.changed.emit()
+            return
+        self._moving_all, self._move_all_percent, self._move_all_text = mount_point, 0, ""
+        self.changed.emit()
+        target = drive["library"]
+
+        def work():
+            try:
+                dev = os.stat(target).st_dev
+                todo = [g for g in _installed_games(root) if g[1] != dev]
+            except OSError:
+                todo = []
+            moved, failed = 0, []
+            for i, (appid, _dev, name) in enumerate(todo):
+                self._move_all_step.emit(tr("Moving {name}… ({done} of {total})", name=name or appid,
+                                            done=i + 1, total=len(todo)), int(100 * i / max(1, len(todo))))
+                try:
+                    result = steam_library.move_game(root, appid, target, flatpak=steam.is_flatpak(root))
+                except OSError as e:
+                    log.warning("moving %s: %s", appid, e)
+                    result = "copy_failed"
+                if result:
+                    failed.append(name or appid)
+                else:
+                    moved += 1
+            self._move_all_done.emit(moved, failed, drive["name"])
+        threading.Thread(target=work, daemon=True).start()
+
+    def _on_move_all_step(self, text, percent):
+        self._move_all_text, self._move_all_percent = text, percent
+        self.changed.emit()
+
+    def _on_move_all_done(self, moved, failed, drive):
+        self._moving_all, self._move_all_text, self._move_all_percent = "", "", 0
+        if failed:
+            self._error = tr("These games couldn't move (not enough space, or they are there already): {names}",
+                             names=", ".join(failed))
+        if moved:
+            self._info = tr("Done. The games are on {drive} now. Start Steam and play as before.", drive=drive)
+        self.refresh()
+        self.refreshDrives()
 
     @Slot(str)
     def addGameDrive(self, mount_point):

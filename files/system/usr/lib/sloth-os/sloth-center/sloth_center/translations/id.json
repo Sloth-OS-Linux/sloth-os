@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikasi ada di {drive}, jadi sekarang tidak bisa berjalan. Sambungkan drive itu lalu mulai ulang komputer.",
   "The drive with the apps isn't connected": "Drive berisi aplikasi tidak tersambung",
   "Old copies of the apps": "Salinan lama aplikasi",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Tertinggal di disk sistem saat aplikasi dipindahkan secara manual ke drive lain. Aplikasi tidak memakainya. Perlu persetujuan administrator."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Tertinggal di disk sistem saat aplikasi dipindahkan secara manual ke drive lain. Aplikasi tidak memakainya. Perlu persetujuan administrator.",
+  "Move all games here": "Pindahkan semua game ke sini",
+  "Moving {name}… ({done} of {total})": "Memindahkan {name}… ({done} dari {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Game ini tidak bisa dipindahkan (ruang tidak cukup, atau sudah ada di sana): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Selesai. Game sekarang ada di {drive}. Buka Steam dan bermain seperti biasa."
 }

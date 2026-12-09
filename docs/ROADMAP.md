@@ -97,8 +97,10 @@ Sloth Center → Disks → "Where apps are stored":
       cleanup); new: "Old copies of the apps" (app-storage drop-leftovers) and the notification's "Clean up…",
       which opens Disks with the list measured (sloth-center --page disks:cleanup, also into an open window).
       The previous system version stays on purpose (it is the way back). Tested in the VM
-- [ ] Move all games to a games drive: "Move them all" next to the drive in Games, one progress bar
-      (steam_library.move_game one after the other; Steam closed)
+- [x] Move all games to a games drive: "Move them all" next to the drive in Games, one progress bar
+      (steam_library.move_game one after the other; Steam closed). VM-tested with two fake games in a library on
+      the system disk: both moved to the Apps drive with their manifests, libraryfolders.vdf updated, the button gone
+      afterwards. The Refresh button now re-reads the drives too
 - [ ] A warning when a drive starts failing: SMART turns bad (or gets worse) -> a notification to back up the
       files, said more strongly for the drive with the apps or the system; never twice for the same state
 

@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikacionet janë në {drive}, ndaj tani nuk nisen dot. Lidheni dhe rinisni kompjuterin.",
   "The drive with the apps isn't connected": "Disku me aplikacionet nuk është i lidhur",
   "Old copies of the apps": "Kopje të vjetra të aplikacioneve",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Mbetur në diskun e sistemit kur aplikacionet u zhvendosën me dorë në një disk tjetër. Aplikacionet nuk i përdorin. Kërkon miratimin e një administratori."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Mbetur në diskun e sistemit kur aplikacionet u zhvendosën me dorë në një disk tjetër. Aplikacionet nuk i përdorin. Kërkon miratimin e një administratori.",
+  "Move all games here": "Zhvendosi të gjitha lojërat këtu",
+  "Moving {name}… ({done} of {total})": "Po zhvendoset {name}… ({done} nga {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Këto lojëra nuk u zhvendosën (s'ka hapësirë të mjaftueshme, ose janë tashmë atje): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "U krye. Lojërat tani janë në {drive}. Hapni Steam dhe luani si më parë."
 }

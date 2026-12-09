@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Апликације су на {drive}, па се сада не могу покренути. Прикључите га и поново покрените рачунар.",
   "The drive with the apps isn't connected": "Диск са апликацијама није прикључен",
   "Old copies of the apps": "Старе копије апликација",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Остале су на системском диску када су апликације ручно премештене на други диск. Апликације их не користе. Потребно је одобрење администратора."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Остале су на системском диску када су апликације ручно премештене на други диск. Апликације их не користе. Потребно је одобрење администратора.",
+  "Move all games here": "Премести све игре овде",
+  "Moving {name}… ({done} of {total})": "Премештање {name}… ({done} од {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Ове игре није било могуће преместити (нема довољно места или су већ тамо): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Готово. Игре су сада на {drive}. Покрените Steam и играјте као пре."
 }

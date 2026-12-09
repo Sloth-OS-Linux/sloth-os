@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "ਐਪਾਂ {drive} ਉੱਤੇ ਹਨ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਇਸਨੂੰ ਜੋੜੋ ਅਤੇ ਕੰਪਿਊਟਰ ਮੁੜ ਚਾਲੂ ਕਰੋ।",
   "The drive with the apps isn't connected": "ਐਪਾਂ ਵਾਲੀ ਡਰਾਈਵ ਜੁੜੀ ਨਹੀਂ ਹੈ",
   "Old copies of the apps": "ਐਪਾਂ ਦੀਆਂ ਪੁਰਾਣੀਆਂ ਕਾਪੀਆਂ",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "ਜਦੋਂ ਐਪਾਂ ਹੱਥੀਂ ਕਿਸੇ ਹੋਰ ਡਰਾਈਵ 'ਤੇ ਭੇਜੀਆਂ ਗਈਆਂ ਤਾਂ ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਰਹਿ ਗਈਆਂ। ਐਪਾਂ ਇਹਨਾਂ ਨੂੰ ਨਹੀਂ ਵਰਤਦੀਆਂ। ਪ੍ਰਬੰਧਕ ਦੀ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ।"
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "ਜਦੋਂ ਐਪਾਂ ਹੱਥੀਂ ਕਿਸੇ ਹੋਰ ਡਰਾਈਵ 'ਤੇ ਭੇਜੀਆਂ ਗਈਆਂ ਤਾਂ ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਰਹਿ ਗਈਆਂ। ਐਪਾਂ ਇਹਨਾਂ ਨੂੰ ਨਹੀਂ ਵਰਤਦੀਆਂ। ਪ੍ਰਬੰਧਕ ਦੀ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ।",
+  "Move all games here": "ਸਾਰੀਆਂ ਗੇਮਾਂ ਇੱਥੇ ਲੈ ਜਾਓ",
+  "Moving {name}… ({done} of {total})": "{name} ਲਿਜਾਈ ਜਾ ਰਹੀ ਹੈ… ({total} ਵਿੱਚੋਂ {done})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "ਇਹ ਗੇਮਾਂ ਨਹੀਂ ਲਿਜਾਈਆਂ ਜਾ ਸਕੀਆਂ (ਲੋੜੀਂਦੀ ਥਾਂ ਨਹੀਂ, ਜਾਂ ਪਹਿਲਾਂ ਹੀ ਉੱਥੇ ਹਨ): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "ਹੋ ਗਿਆ। ਗੇਮਾਂ ਹੁਣ {drive} ਉੱਤੇ ਹਨ। Steam ਚਲਾਓ ਅਤੇ ਪਹਿਲਾਂ ਵਾਂਗ ਖੇਡੋ।"
 }

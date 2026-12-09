@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Қолданбалар {drive} дискісінде, сондықтан қазір іске қосылмайды. Оны жалғап, компьютерді қайта іске қосыңыз.",
   "The drive with the apps isn't connected": "Қолданбалар дискісі жалғанбаған",
   "Old copies of the apps": "Қолданбалардың ескі көшірмелері",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Қолданбалар басқа дискіге қолмен көшірілгенде жүйелік дискіде қалып қойған. Қолданбалар оларды пайдаланбайды. Әкімші рұқсаты керек."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Қолданбалар басқа дискіге қолмен көшірілгенде жүйелік дискіде қалып қойған. Қолданбалар оларды пайдаланбайды. Әкімші рұқсаты керек.",
+  "Move all games here": "Барлық ойындарды осында көшіру",
+  "Moving {name}… ({done} of {total})": "{name} көшірілуде… ({done}/{total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Бұл ойындар көшірілмеді (орын жеткіліксіз немесе олар сонда бар): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Дайын. Ойындар енді {drive} дискісінде. Steam-ді іске қосып, бұрынғыдай ойнаңыз."
 }

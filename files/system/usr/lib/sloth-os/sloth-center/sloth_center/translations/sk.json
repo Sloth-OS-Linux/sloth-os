@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikácie sú na {drive}, takže sa teraz nespustia. Pripojte ho a reštartujte počítač.",
   "The drive with the apps isn't connected": "Disk s aplikáciami nie je pripojený",
   "Old copies of the apps": "Staré kópie aplikácií",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Zostali na systémovom disku, keď sa aplikácie ručne presunuli na iný disk. Aplikácie ich nepoužívajú. Vyžaduje súhlas správcu."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Zostali na systémovom disku, keď sa aplikácie ručne presunuli na iný disk. Aplikácie ich nepoužívajú. Vyžaduje súhlas správcu.",
+  "Move all games here": "Presunúť sem všetky hry",
+  "Moving {name}… ({done} of {total})": "Presúva sa {name}… ({done} z {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Tieto hry sa nepodarilo presunúť (málo miesta, alebo už tam sú): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Hotovo. Hry sú teraz na {drive}. Spustite Steam a hrajte ako predtým."
 }

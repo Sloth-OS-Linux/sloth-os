@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "பயன்பாடுகள் {drive}-இல் உள்ளன, எனவே இப்போது தொடங்க முடியாது. அதை இணைத்து கணினியை மீண்டும் தொடங்கவும்.",
   "The drive with the apps isn't connected": "பயன்பாடுகள் உள்ள இயக்கி இணைக்கப்படவில்லை",
   "Old copies of the apps": "பயன்பாடுகளின் பழைய நகல்கள்",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "பயன்பாடுகள் கையால் வேறொரு இயக்கிக்கு நகர்த்தப்பட்டபோது கணினி வட்டில் மீதமிருந்தவை. பயன்பாடுகள் இவற்றைப் பயன்படுத்துவதில்லை. நிர்வாகியின் ஒப்புதல் தேவை."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "பயன்பாடுகள் கையால் வேறொரு இயக்கிக்கு நகர்த்தப்பட்டபோது கணினி வட்டில் மீதமிருந்தவை. பயன்பாடுகள் இவற்றைப் பயன்படுத்துவதில்லை. நிர்வாகியின் ஒப்புதல் தேவை.",
+  "Move all games here": "எல்லா விளையாட்டுகளையும் இங்கே நகர்த்து",
+  "Moving {name}… ({done} of {total})": "{name} நகர்த்தப்படுகிறது… ({total} இல் {done})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "இந்த விளையாட்டுகளை நகர்த்த முடியவில்லை (போதிய இடம் இல்லை, அல்லது ஏற்கனவே அங்கே உள்ளன): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "முடிந்தது. விளையாட்டுகள் இப்போது {drive} இல் உள்ளன. Steam ஐத் தொடங்கி முன்பு போலவே விளையாடுங்கள்."
 }

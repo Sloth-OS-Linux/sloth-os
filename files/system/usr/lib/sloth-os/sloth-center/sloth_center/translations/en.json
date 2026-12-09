@@ -282,5 +282,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "The apps are on {drive}, so they can't start now. Connect it and restart the computer.",
   "The drive with the apps isn't connected": "The drive with the apps isn't connected",
   "Old copies of the apps": "Old copies of the apps",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.",
+  "Move all games here": "Move all games here",
+  "Moving {name}… ({done} of {total})": "Moving {name}… ({done} of {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "These games couldn't move (not enough space, or they are there already): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Done. The games are on {drive} now. Start Steam and play as before."
 }

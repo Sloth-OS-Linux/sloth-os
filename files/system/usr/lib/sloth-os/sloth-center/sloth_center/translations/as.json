@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "এপবোৰ {drive}ত আছে, সেয়ে এতিয়া আৰম্ভ হ'ব নোৱাৰে। ইয়াক সংযোগ কৰি কম্পিউটাৰ পুনৰ আৰম্ভ কৰক।",
   "The drive with the apps isn't connected": "এপবোৰৰ ড্ৰাইভ সংযোগ কৰা নাই",
   "Old copies of the apps": "এপবোৰৰ পুৰণি কপি",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "এপবোৰ হাতেৰে আন এটা ড্ৰাইভলৈ নিওঁতে চিষ্টেম ডিস্কত ৰৈ গৈছিল। এপবোৰে এইবোৰ ব্যৱহাৰ নকৰে। প্ৰশাসকৰ অনুমতি লাগে।"
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "এপবোৰ হাতেৰে আন এটা ড্ৰাইভলৈ নিওঁতে চিষ্টেম ডিস্কত ৰৈ গৈছিল। এপবোৰে এইবোৰ ব্যৱহাৰ নকৰে। প্ৰশাসকৰ অনুমতি লাগে।",
+  "Move all games here": "সকলো খেল ইয়ালৈ নিয়ক",
+  "Moving {name}… ({done} of {total})": "{name} নিয়া হৈছে… ({total}ৰ ভিতৰত {done})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "এই খেলবোৰ নিব পৰা নগ'ল (যথেষ্ট ঠাই নাই, বা আগৰে পৰা তাত আছে): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "হ'ল। খেলবোৰ এতিয়া {drive}ত আছে। Steam আৰম্ভ কৰক আৰু আগৰ দৰে খেলক।"
 }

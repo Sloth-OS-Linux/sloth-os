@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "ແອັບຢູ່ໃນ {drive}, ສະນັ້ນຕອນນີ້ເປີດບໍ່ໄດ້. ເຊື່ອມຕໍ່ມັນ ແລ້ວເປີດຄອມພິວເຕີຄືນໃໝ່.",
   "The drive with the apps isn't connected": "ໄດຣຟ໌ທີ່ມີແອັບບໍ່ໄດ້ເຊື່ອມຕໍ່",
   "Old copies of the apps": "ສຳເນົາເກົ່າຂອງແອັບ",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "ຍັງເຫຼືອຢູ່ໃນດິສກ໌ລະບົບ ເມື່ອແອັບຖືກຍ້າຍໄປໄດຣຟ໌ອື່ນດ້ວຍມື. ແອັບບໍ່ໄດ້ໃຊ້ພວກມັນ. ຕ້ອງການການອະນຸມັດຈາກຜູ້ດູແລລະບົບ."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "ຍັງເຫຼືອຢູ່ໃນດິສກ໌ລະບົບ ເມື່ອແອັບຖືກຍ້າຍໄປໄດຣຟ໌ອື່ນດ້ວຍມື. ແອັບບໍ່ໄດ້ໃຊ້ພວກມັນ. ຕ້ອງການການອະນຸມັດຈາກຜູ້ດູແລລະບົບ.",
+  "Move all games here": "ຍ້າຍເກມທັງໝົດມາບ່ອນນີ້",
+  "Moving {name}… ({done} of {total})": "ກຳລັງຍ້າຍ {name}… ({done} ຈາກ {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "ເກມເຫຼົ່ານີ້ຍ້າຍບໍ່ໄດ້ (ບ່ອນບໍ່ພໍ ຫຼື ມີຢູ່ແລ້ວ): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "ສຳເລັດ. ຕອນນີ້ເກມຢູ່ໃນ {drive}. ເປີດ Steam ແລ້ວຫຼິ້ນຄືເກົ່າ."
 }

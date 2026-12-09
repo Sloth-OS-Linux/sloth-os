@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "التطبيقات على {drive}، لذا لا يمكنها العمل الآن. صِله وأعد تشغيل الحاسوب.",
   "The drive with the apps isn't connected": "القرص الذي عليه التطبيقات غير متصل",
   "Old copies of the apps": "نسخ قديمة من التطبيقات",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "بقيت على قرص النظام عندما نُقلت التطبيقات يدويًا إلى قرص آخر. لا تستخدمها التطبيقات. يحتاج إلى موافقة المسؤول."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "بقيت على قرص النظام عندما نُقلت التطبيقات يدويًا إلى قرص آخر. لا تستخدمها التطبيقات. يحتاج إلى موافقة المسؤول.",
+  "Move all games here": "نقل كل الألعاب إلى هنا",
+  "Moving {name}… ({done} of {total})": "جارٍ نقل {name}… ({done} من {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "تعذّر نقل هذه الألعاب (لا توجد مساحة كافية، أو أنها موجودة هناك بالفعل): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "تم. الألعاب الآن على {drive}. شغّل Steam والعب كما كنت تفعل."
 }

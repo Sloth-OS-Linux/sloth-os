@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Les aplicacions són a {drive}, així que ara no es poden iniciar. Connecta'l i reinicia l'ordinador.",
   "The drive with the apps isn't connected": "El disc amb les aplicacions no està connectat",
   "Old copies of the apps": "Còpies antigues de les aplicacions",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Es van quedar al disc del sistema quan les aplicacions es van moure a mà a un altre disc. Les aplicacions no les fan servir. Cal l'aprovació d'un administrador."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Es van quedar al disc del sistema quan les aplicacions es van moure a mà a un altre disc. Les aplicacions no les fan servir. Cal l'aprovació d'un administrador.",
+  "Move all games here": "Mou tots els jocs aquí",
+  "Moving {name}… ({done} of {total})": "S'està movent {name}… ({done} de {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "Aquests jocs no s'han pogut moure (no hi ha prou espai o ja hi són): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Fet. Ara els jocs són a {drive}. Obre Steam i juga com abans."
 }

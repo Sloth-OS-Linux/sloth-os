@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "應用程式在 {drive} 上，所以現在無法啟動。請連接它並重新啟動電腦。",
   "The drive with the apps isn't connected": "存放應用程式的磁碟未連接",
   "Old copies of the apps": "應用程式的舊副本",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "手動把應用程式移到另一顆磁碟時留在系統磁碟上的內容。應用程式不會用到它們。需要管理員核准。"
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "手動把應用程式移到另一顆磁碟時留在系統磁碟上的內容。應用程式不會用到它們。需要管理員核准。",
+  "Move all games here": "將所有遊戲移到這裡",
+  "Moving {name}… ({done} of {total})": "正在移動 {name}…（{done}/{total}）",
+  "These games couldn't move (not enough space, or they are there already): {names}": "這些遊戲無法移動（空間不足，或已經在那裡）：{names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "完成。遊戲現在位於 {drive}。啟動 Steam，像以前一樣玩。"
 }

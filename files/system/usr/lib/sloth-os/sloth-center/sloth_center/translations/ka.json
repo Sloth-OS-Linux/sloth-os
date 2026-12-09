@@ -1440,5 +1440,9 @@
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "აპები {drive}-ზეა, ამიტომ ახლა ვერ ეშვება. შეაერთეთ და გადატვირთეთ კომპიუტერი.",
   "The drive with the apps isn't connected": "აპების დისკი არ არის შეერთებული",
   "Old copies of the apps": "აპების ძველი ასლები",
-  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "სისტემურ დისკზე დარჩა, როცა აპები ხელით გადაიტანეს სხვა დისკზე. აპები მათ არ იყენებს. საჭიროა ადმინისტრატორის თანხმობა."
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "სისტემურ დისკზე დარჩა, როცა აპები ხელით გადაიტანეს სხვა დისკზე. აპები მათ არ იყენებს. საჭიროა ადმინისტრატორის თანხმობა.",
+  "Move all games here": "ყველა თამაშის აქ გადატანა",
+  "Moving {name}… ({done} of {total})": "{name} გადაიტანება… ({done} / {total})",
+  "These games couldn't move (not enough space, or they are there already): {names}": "ეს თამაშები ვერ გადაიტანა (ადგილი არ კმარა, ან უკვე იქ არიან): {names}",
+  "Done. The games are on {drive} now. Start Steam and play as before.": "მზადაა. თამაშები ახლა {drive}-ზეა. გაუშვით Steam და ითამაშეთ, როგორც ადრე."
 }
