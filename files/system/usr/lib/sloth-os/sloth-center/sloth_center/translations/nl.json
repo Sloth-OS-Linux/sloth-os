@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Er ontbreekt een onderdeel dat ze nodig hebben: {names}. Sloth OS kan ze repareren (het downloadt wat ze nodig hebben).",
   "Some apps can't start": "Sommige apps starten niet",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "De apps staan op {drive}, dus ze kunnen nu niet starten. Sluit het aan en start de computer opnieuw.",
-  "The drive with the apps isn't connected": "De schijf met de apps is niet aangesloten"
+  "The drive with the apps isn't connected": "De schijf met de apps is niet aangesloten",
+  "Old copies of the apps": "Oude kopieën van de apps",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op de systeemschijf achtergebleven toen de apps met de hand naar een andere schijf werden verplaatst. De apps gebruiken ze niet. Vraagt toestemming van een beheerder."
 }

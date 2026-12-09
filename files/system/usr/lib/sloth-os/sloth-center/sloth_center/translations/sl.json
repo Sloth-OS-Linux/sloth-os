@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Manjka del, ki ga potrebujejo: {names}. Sloth OS jih lahko popravi (prenese, kar potrebujejo).",
   "Some apps can't start": "Nekatere aplikacije se ne zaženejo",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikacije so na {drive}, zato se zdaj ne zaženejo. Priključite ga in znova zaženite računalnik.",
-  "The drive with the apps isn't connected": "Disk z aplikacijami ni priključen"
+  "The drive with the apps isn't connected": "Disk z aplikacijami ni priključen",
+  "Old copies of the apps": "Stare kopije aplikacij",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Ostale so na sistemskem disku, ko so bile aplikacije ročno premaknjene na drug disk. Aplikacije jih ne uporabljajo. Potrebna je odobritev skrbnika."
 }

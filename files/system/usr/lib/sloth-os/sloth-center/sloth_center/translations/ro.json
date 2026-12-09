@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Le lipsește o parte de care au nevoie: {names}. Sloth OS le poate repara (descarcă ce le trebuie).",
   "Some apps can't start": "Unele aplicații nu pornesc",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplicațiile sunt pe {drive}, așa că acum nu pot porni. Conectează-l și repornește calculatorul.",
-  "The drive with the apps isn't connected": "Discul cu aplicațiile nu este conectat"
+  "The drive with the apps isn't connected": "Discul cu aplicațiile nu este conectat",
+  "Old copies of the apps": "Copii vechi ale aplicațiilor",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Rămase pe discul de sistem când aplicațiile au fost mutate de mână pe alt disc. Aplicațiile nu le folosesc. Necesită aprobarea unui administrator."
 }

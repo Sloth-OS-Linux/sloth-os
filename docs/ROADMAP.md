@@ -90,9 +90,13 @@ Sloth Center → Disks → "Where apps are stored":
 - [x] Notification when the drive with the apps is missing: at sign-in, instead of only the red card in Disks;
       the button opens Disks. Once per start, the same apps_notify.py. Tested in
       the VM (started without the drive: the notification at sign-in, the button opens Disks, not twice)
-- [ ] "Free up space" in Disks: unused runtimes (flatpak uninstall --unused), old system versions (rpm-ostree
+- [x] "Free up space" in Disks: unused runtimes (flatpak uninstall --unused), old system versions (rpm-ostree
       cleanup), caches that are safe to delete, the .before-sloth-os folders left by a takeover; the size of each
-      shown first, then one click. The low space notification offers it before moving the apps
+      shown first, then one click. The low space notification offers it before moving the apps. Most of it was there
+      already (Disks -> "Delete unneeded files": caches, Trash, unused components, used installers, rpm-ostree
+      cleanup); new: "Old copies of the apps" (app-storage drop-leftovers) and the notification's "Clean up…",
+      which opens Disks with the list measured (sloth-center --page disks:cleanup, also into an open window).
+      The previous system version stays on purpose (it is the way back). Tested in the VM
 - [ ] Move all games to a games drive: "Move them all" next to the drive in Games, one progress bar
       (steam_library.move_game one after the other; Steam closed)
 - [ ] A warning when a drive starts failing: SMART turns bad (or gets worse) -> a notification to back up the

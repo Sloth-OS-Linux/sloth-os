@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "必要な部品がありません: {names}。Sloth OS で修復できます (必要なものをダウンロードします)。",
   "Some apps can't start": "起動できないアプリがあります",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "アプリは {drive} にあるため、今は起動できません。接続してコンピューターを再起動してください。",
-  "The drive with the apps isn't connected": "アプリのあるドライブが接続されていません"
+  "The drive with the apps isn't connected": "アプリのあるドライブが接続されていません",
+  "Old copies of the apps": "アプリの古いコピー",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "アプリを手作業で別のドライブへ移したときにシステムディスクに残ったものです。アプリは使っていません。管理者の承認が必要です。"
 }

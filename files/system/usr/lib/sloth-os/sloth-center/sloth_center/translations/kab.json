@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Ixuṣ-iten yiwen n uḥric i ten-yesran: {names}. Sloth OS yezmer ad ten-yesseggem (ad d-yessader ayen i sen-ilaqen).",
   "Some apps can't start": "Kra n yisnasen ur bdin ara",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Isnasen llan ɣef {drive}, ihi ur zmiren ara ad bdun tura. Qqen-it, syin ales asenker n uselkim.",
-  "The drive with the apps isn't connected": "Aḍebsi n yisnasen ur yeqqin ara"
+  "The drive with the apps isn't connected": "Aḍebsi n yisnasen ur yeqqin ara",
+  "Old copies of the apps": "Inɣalen iqburen n yisnasen",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Qqimen ɣef uḍebsi n unagraw mi ttwasmuttgen yisnasen s ufus ɣer uḍebsi nniḍen. Isnasen ur ten-sseqdacen ara. Yesra tasiregt n unedbal."
 }

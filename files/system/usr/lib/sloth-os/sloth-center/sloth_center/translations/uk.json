@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Бракує потрібної їм частини: {names}. Sloth OS може їх виправити (завантажить те, що їм потрібно).",
   "Some apps can't start": "Деякі застосунки не запускаються",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Застосунки на {drive}, тому зараз не запускаються. Під'єднайте його й перезапустіть комп'ютер.",
-  "The drive with the apps isn't connected": "Диск із застосунками не під'єднано"
+  "The drive with the apps isn't connected": "Диск із застосунками не під'єднано",
+  "Old copies of the apps": "Старі копії застосунків",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Лишилися на системному диску, коли застосунки вручну перенесли на інший диск. Застосунки їх не використовують. Потрібен дозвіл адміністратора."
 }

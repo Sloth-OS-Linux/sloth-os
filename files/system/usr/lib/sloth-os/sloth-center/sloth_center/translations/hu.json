@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Hiányzik egy részük, ami kell nekik: {names}. A Sloth OS meg tudja javítani őket (letölti, ami kell nekik).",
   "Some apps can't start": "Néhány app nem indul el",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Az appok a(z) {drive} meghajtón vannak, ezért most nem indulnak el. Csatlakoztasd, és indítsd újra a gépet.",
-  "The drive with the apps isn't connected": "Nincs csatlakoztatva az appok meghajtója"
+  "The drive with the apps isn't connected": "Nincs csatlakoztatva az appok meghajtója",
+  "Old copies of the apps": "Az appok régi másolatai",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "A rendszerlemezen maradtak, amikor az appokat kézzel áthelyezték egy másik meghajtóra. Az appok nem használják őket. Rendszergazdai jóváhagyás kell hozzá."
 }

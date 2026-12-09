@@ -280,5 +280,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).",
   "Some apps can't start": "Some apps can't start",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "The apps are on {drive}, so they can't start now. Connect it and restart the computer.",
-  "The drive with the apps isn't connected": "The drive with the apps isn't connected"
+  "The drive with the apps isn't connected": "The drive with the apps isn't connected",
+  "Old copies of the apps": "Old copies of the apps",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval."
 }

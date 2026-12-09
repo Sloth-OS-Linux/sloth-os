@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "ਇਹਨਾਂ ਨੂੰ ਲੋੜੀਂਦਾ ਇੱਕ ਹਿੱਸਾ ਗੁੰਮ ਹੈ: {names}। Sloth OS ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਕਰ ਸਕਦਾ ਹੈ (ਲੋੜੀਂਦੀ ਚੀਜ਼ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ)।",
   "Some apps can't start": "ਕੁਝ ਐਪਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀਆਂ",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "ਐਪਾਂ {drive} ਉੱਤੇ ਹਨ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਇਸਨੂੰ ਜੋੜੋ ਅਤੇ ਕੰਪਿਊਟਰ ਮੁੜ ਚਾਲੂ ਕਰੋ।",
-  "The drive with the apps isn't connected": "ਐਪਾਂ ਵਾਲੀ ਡਰਾਈਵ ਜੁੜੀ ਨਹੀਂ ਹੈ"
+  "The drive with the apps isn't connected": "ਐਪਾਂ ਵਾਲੀ ਡਰਾਈਵ ਜੁੜੀ ਨਹੀਂ ਹੈ",
+  "Old copies of the apps": "ਐਪਾਂ ਦੀਆਂ ਪੁਰਾਣੀਆਂ ਕਾਪੀਆਂ",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "ਜਦੋਂ ਐਪਾਂ ਹੱਥੀਂ ਕਿਸੇ ਹੋਰ ਡਰਾਈਵ 'ਤੇ ਭੇਜੀਆਂ ਗਈਆਂ ਤਾਂ ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਰਹਿ ਗਈਆਂ। ਐਪਾਂ ਇਹਨਾਂ ਨੂੰ ਨਹੀਂ ਵਰਤਦੀਆਂ। ਪ੍ਰਬੰਧਕ ਦੀ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ।"
 }

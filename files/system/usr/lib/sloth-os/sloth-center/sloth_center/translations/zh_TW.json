@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "缺少它們需要的元件：{names}。Sloth OS 可以修復它們（會下載需要的內容）。",
   "Some apps can't start": "有些應用程式無法啟動",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "應用程式在 {drive} 上，所以現在無法啟動。請連接它並重新啟動電腦。",
-  "The drive with the apps isn't connected": "存放應用程式的磁碟未連接"
+  "The drive with the apps isn't connected": "存放應用程式的磁碟未連接",
+  "Old copies of the apps": "應用程式的舊副本",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "手動把應用程式移到另一顆磁碟時留在系統磁碟上的內容。應用程式不會用到它們。需要管理員核准。"
 }

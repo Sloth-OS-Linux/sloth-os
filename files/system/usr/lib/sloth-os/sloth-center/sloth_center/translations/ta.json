@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "அவற்றுக்குத் தேவையான ஒரு பகுதி இல்லை: {names}. Sloth OS அவற்றைச் சரிசெய்யலாம் (தேவையானதைப் பதிவிறக்கும்).",
   "Some apps can't start": "சில பயன்பாடுகள் தொடங்கவில்லை",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "பயன்பாடுகள் {drive}-இல் உள்ளன, எனவே இப்போது தொடங்க முடியாது. அதை இணைத்து கணினியை மீண்டும் தொடங்கவும்.",
-  "The drive with the apps isn't connected": "பயன்பாடுகள் உள்ள இயக்கி இணைக்கப்படவில்லை"
+  "The drive with the apps isn't connected": "பயன்பாடுகள் உள்ள இயக்கி இணைக்கப்படவில்லை",
+  "Old copies of the apps": "பயன்பாடுகளின் பழைய நகல்கள்",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "பயன்பாடுகள் கையால் வேறொரு இயக்கிக்கு நகர்த்தப்பட்டபோது கணினி வட்டில் மீதமிருந்தவை. பயன்பாடுகள் இவற்றைப் பயன்படுத்துவதில்லை. நிர்வாகியின் ஒப்புதல் தேவை."
 }

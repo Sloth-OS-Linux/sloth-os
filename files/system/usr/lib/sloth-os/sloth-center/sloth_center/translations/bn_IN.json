@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "এদের দরকারি একটি অংশ নেই: {names}। Sloth OS এগুলো মেরামত করতে পারে (যা দরকার তা ডাউনলোড করে)।",
   "Some apps can't start": "কিছু অ্যাপ চালু হচ্ছে না",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "অ্যাপগুলো {drive}-এ আছে, তাই এখন চালু হতে পারছে না। এটি সংযুক্ত করে কম্পিউটার আবার চালু করুন।",
-  "The drive with the apps isn't connected": "অ্যাপগুলোর ড্রাইভ সংযুক্ত নেই"
+  "The drive with the apps isn't connected": "অ্যাপগুলোর ড্রাইভ সংযুক্ত নেই",
+  "Old copies of the apps": "অ্যাপগুলোর পুরোনো কপি",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "অ্যাপগুলো হাতে করে অন্য ড্রাইভে সরানোর সময় সিস্টেম ডিস্কে থেকে গেছে। অ্যাপগুলো এগুলো ব্যবহার করে না। প্রশাসকের অনুমোদন দরকার।"
 }

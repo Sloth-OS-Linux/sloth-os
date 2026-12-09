@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Neil puudub vajalik osa: {names}. Sloth OS saab need parandada (laadib alla, mida neil vaja on).",
   "Some apps can't start": "Mõned rakendused ei käivitu",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Rakendused on kettal {drive}, seega ei saa need praegu käivituda. Ühenda see ja taaskäivita arvuti.",
-  "The drive with the apps isn't connected": "Rakenduste ketas pole ühendatud"
+  "The drive with the apps isn't connected": "Rakenduste ketas pole ühendatud",
+  "Old copies of the apps": "Rakenduste vanad koopiad",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Jäid süsteemikettale, kui rakendused käsitsi teisele kettale viidi. Rakendused ei kasuta neid. Vajab administraatori luba."
 }

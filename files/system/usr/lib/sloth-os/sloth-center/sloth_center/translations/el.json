@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Λείπει ένα μέρος που χρειάζονται: {names}. Το Sloth OS μπορεί να τις επισκευάσει (κατεβάζει ό,τι χρειάζονται).",
   "Some apps can't start": "Κάποιες εφαρμογές δεν ξεκινούν",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Οι εφαρμογές είναι στο {drive}, οπότε δεν μπορούν να ξεκινήσουν τώρα. Συνδέστε τον και επανεκκινήστε τον υπολογιστή.",
-  "The drive with the apps isn't connected": "Ο δίσκος με τις εφαρμογές δεν είναι συνδεδεμένος"
+  "The drive with the apps isn't connected": "Ο δίσκος με τις εφαρμογές δεν είναι συνδεδεμένος",
+  "Old copies of the apps": "Παλιά αντίγραφα των εφαρμογών",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Έμειναν στον δίσκο συστήματος όταν οι εφαρμογές μεταφέρθηκαν με το χέρι σε άλλον δίσκο. Οι εφαρμογές δεν τα χρησιμοποιούν. Χρειάζεται έγκριση διαχειριστή."
 }

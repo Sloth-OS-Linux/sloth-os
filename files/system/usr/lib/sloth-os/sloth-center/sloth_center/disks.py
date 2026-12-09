@@ -186,6 +186,24 @@ def unused_flatpak_refs():
     return refs
 
 
+LEFTOVER = ".before-sloth-os"      # app-storage: what was under a folder moved by hand, set aside on "back"
+
+
+def _leftovers_size():
+    """The old copies set aside after a move done by hand was taken over and brought back (app-storage adopt,
+    back): the ones this account can measure (app-storage deletes every account's)."""
+    home = Path.home()
+    paths = [p for p in (Path("/var/lib/flatpak" + LEFTOVER), home / (".local/share/flatpak" + LEFTOVER),
+                         home / (".var/app" + LEFTOVER)) if p.is_dir()]
+    if not paths:
+        return 0
+    try:
+        r = subprocess.run(["du", "-s", "-B1", "-x", *map(str, paths)], capture_output=True, text=True, timeout=120)
+        return sum(int(line.split()[0]) for line in r.stdout.splitlines() if line.split()) or 1
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return 1
+
+
 def cleanup_items(apps_unused=None):
     """What "Clean up" could delete, measured: [{id, bytes, selected}] (the system's part has no size: it is only
     known after rpm-ostree has cleaned up). The user's own files (used installers) are not ticked by default."""
@@ -197,6 +215,7 @@ def cleanup_items(apps_unused=None):
         {"id": "apps", "bytes": sum(r.get_installed_size() for _, r in refs), "selected": True},
         {"id": "installers", "bytes": sum(s for _, s in installers), "selected": False},
         {"id": "system", "bytes": -1, "selected": True},
+        {"id": "leftovers", "bytes": _leftovers_size(), "selected": True},
     ]
     return [i for i in items if i["bytes"] != 0]
 
@@ -249,6 +268,9 @@ class DisksController(QObject):
         "apps": (N_("Components no app uses anymore"), N_("Left over after removing or updating apps.")),
         "installers": (N_("Windows installers already used"),
                        N_("A program was already installed from these. Only needed to install it again.")),
+        "leftovers": (N_("Old copies of the apps"),
+                      N_("Left on the system disk when the apps were moved to another drive by hand. The apps don't "
+                         "use them. Needs administrator approval.")),
         "system": (N_("Temporary system files and cached update data"),
                    N_("Needs administrator approval. The previous system version and the kept ones stay.")),
     }
@@ -392,6 +414,12 @@ class DisksController(QObject):
                 cl.empty_trash()
             if "installers" in chosen:
                 cl.delete_files(cl.used_installers(a.meta.get("installer", "") for a in library.all_apps()))
+            if "leftovers" in chosen:          # root's: /var/lib/flatpak's and every account's (administrator)
+                try:
+                    subprocess.run(["pkexec", "/usr/libexec/sloth-os/sloth-helper", "app-storage", "drop-leftovers"],
+                                   capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL)
+                except (OSError, subprocess.SubprocessError) as e:
+                    log.warning("leftovers: %s", e)
             refs = unused_flatpak_refs() if "apps" in chosen else []
             if not refs:
                 self._cleanup_ready.emit(None, freed_text())

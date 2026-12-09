@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Ur mancje une part che ur covente: {names}. Sloth OS al pues justâlis (al discjame ce che ur covente).",
   "Some apps can't start": "Cualchi aplicazion no partìs",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Lis aplicazions a son su {drive}, duncje cumò no puedin partî. Coleilu e torne invie il computer.",
-  "The drive with the apps isn't connected": "Il disc cu lis aplicazions nol è colegât"
+  "The drive with the apps isn't connected": "Il disc cu lis aplicazions nol è colegât",
+  "Old copies of the apps": "Copiis vecjis des aplicazions",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Restadis sul disc dal sisteme cuant che lis aplicazions a son stadis spostadis a man suntun altri disc. Lis aplicazions no lis doprin. Al covente il permès di un aministradôr."
 }

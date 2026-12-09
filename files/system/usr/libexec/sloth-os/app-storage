@@ -19,6 +19,7 @@ apps go there too. "back" brings everything home again.
                                    partition for the apps (never the system disk or a drive with Windows on it)
   app-storage adopt                a move done by hand earlier (bind mounts in /etc/fstab) becomes this script's own,
                                    with nothing copied
+  app-storage drop-leftovers       the old copies "back" set aside after a takeover (<folder>.before-sloth-os) go
   app-storage prune                accounts deleted since: their mounts, units and copies go (a .path unit runs it
                                    when /etc/passwd changes)
 move, back and forget print JSON line by line: {"stage": …, "percent": …}, at the end {"ok": …, "error": …}.
@@ -623,7 +624,7 @@ def back():
                 if where.is_dir() and not any(where.iterdir()):
                     where.rmdir()
                 elif where.is_dir():           # a move taken over (adopt): what was left under it by hand stays
-                    aside = where.with_name(where.name + ".before-sloth-os")
+                    aside = where.with_name(where.name + LEFTOVER)
                     if aside.exists():
                         delete_tree(aside)
                     os.rename(where, aside)
@@ -845,6 +846,21 @@ def prepare(device):
     return {"ok": True, "target": point}
 
 
+LEFTOVER = ".before-sloth-os"
+
+
+def drop_leftovers():
+    """What "back" set aside after a move done by hand was taken over (<folder>.before-sloth-os, see back()): old
+    copies the apps don't use. Deleted for every account (Sloth Center -> Disks -> Clean up)."""
+    gone = 0
+    for p in parts("/nonexistent"):
+        aside = Path(p["where"] + LEFTOVER)
+        if aside.is_dir() and not aside.is_symlink():
+            delete_tree(aside)
+            gone += 1
+    return {"ok": True, "deleted": gone}
+
+
 def games_drive(target, uid):
     """A drive for an account's Steam games: the same drive checks as for the apps, mounted at every start, and a
     SteamLibrary folder the account owns (Sloth Center then makes it a Steam library and gives Steam access)."""
@@ -927,6 +943,8 @@ def main(argv):
             result = forget()
         elif op == "reset" and not args:
             result = forget(delete_copies=True)
+        elif op == "drop-leftovers" and not args:
+            result = drop_leftovers()
         elif op == "prepare" and len(args) == 1:
             result = prepare(args[0])
         elif op == "adopt" and not args:

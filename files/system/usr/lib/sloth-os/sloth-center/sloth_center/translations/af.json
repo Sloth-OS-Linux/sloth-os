@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "'n Deel wat hulle nodig het, ontbreek: {names}. Sloth OS kan hulle herstel (dit laai af wat hulle nodig het).",
   "Some apps can't start": "Sommige toepassings begin nie",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Die toepassings is op {drive}, so hulle kan nou nie begin nie. Koppel dit en herbegin die rekenaar.",
-  "The drive with the apps isn't connected": "Die skyf met die toepassings is nie gekoppel nie"
+  "The drive with the apps isn't connected": "Die skyf met die toepassings is nie gekoppel nie",
+  "Old copies of the apps": "Ou kopieë van die toepassings",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Op die stelselskyf agtergelaat toe die toepassings met die hand na 'n ander skyf geskuif is. Die toepassings gebruik dit nie. Vra 'n administrateur se goedkeuring."
 }

@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Bagian yang dibutuhkan hilang: {names}. Sloth OS bisa memperbaikinya (mengunduh yang dibutuhkan).",
   "Some apps can't start": "Beberapa aplikasi tidak bisa berjalan",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikasi ada di {drive}, jadi sekarang tidak bisa berjalan. Sambungkan drive itu lalu mulai ulang komputer.",
-  "The drive with the apps isn't connected": "Drive berisi aplikasi tidak tersambung"
+  "The drive with the apps isn't connected": "Drive berisi aplikasi tidak tersambung",
+  "Old copies of the apps": "Salinan lama aplikasi",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Tertinggal di disk sistem saat aplikasi dipindahkan secara manual ke drive lain. Aplikasi tidak memakainya. Perlu persetujuan administrator."
 }

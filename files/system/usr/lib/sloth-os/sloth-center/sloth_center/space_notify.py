@@ -2,7 +2,8 @@
 
 It runs in the user's session (sloth-space-notify.service at login, sloth-space-notify.timer every hour). It speaks
 up once per level ("low", then "critical"), again only when it gets worse or a week later; with enough room again it
-forgets, so it can warn the next time. If the apps could go to another drive with more room, it says so.
+forgets, so it can warn the next time. If the apps could go to another drive with more room, it says so. "Clean up…" opens Disks with what could be
+deleted already measured (the first thing to try).
 Start: python3 -m sloth_center.space_notify
 """
 import os
@@ -78,13 +79,15 @@ def main():
     try:
         r = subprocess.run(["notify-send", "--app-name=Sloth OS", "--icon=drive-harddisk",
                             "--urgency=" + ("critical" if now == "critical" else "normal"), "--expire-time=0",
-                            "--action=open=" + tr("Open Sloth Center"),
+                            "--action=clean=" + tr("Clean up…"), "--action=open=" + tr("Open Sloth Center"),
                             tr("The system disk is getting full"), body],
                            capture_output=True, text=True)
     except OSError:
         return 0
     if r.stdout.strip() == "open":
         launch.open_center("disks")
+    elif r.stdout.strip() == "clean":
+        launch.open_center("disks:cleanup")     # what could be deleted, measured and shown at once
     return 0
 
 

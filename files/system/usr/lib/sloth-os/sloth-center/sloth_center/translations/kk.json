@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Оларға қажет бөлік жоқ: {names}. Sloth OS оларды жөндей алады (қажеттісін жүктейді).",
   "Some apps can't start": "Кейбір қолданбалар іске қосылмайды",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Қолданбалар {drive} дискісінде, сондықтан қазір іске қосылмайды. Оны жалғап, компьютерді қайта іске қосыңыз.",
-  "The drive with the apps isn't connected": "Қолданбалар дискісі жалғанбаған"
+  "The drive with the apps isn't connected": "Қолданбалар дискісі жалғанбаған",
+  "Old copies of the apps": "Қолданбалардың ескі көшірмелері",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Қолданбалар басқа дискіге қолмен көшірілгенде жүйелік дискіде қалып қойған. Қолданбалар оларды пайдаланбайды. Әкімші рұқсаты керек."
 }

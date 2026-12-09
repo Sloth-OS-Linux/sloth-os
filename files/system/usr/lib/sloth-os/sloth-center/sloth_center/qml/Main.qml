@@ -257,8 +257,8 @@ Kirigami.ApplicationWindow {
                         p.openGame(game);
                 });
             }
-            else if (page && modules.some(m => m.id === page && m.ready))
-                root.openModuleById(page);
+            else if (page && modules.some(m => m.id === page.split(":")[0] && m.ready))
+                root.openModuleWithAction(page);
             if (root.visibility === Window.Minimized || root.visibility === Window.Hidden)
                 root.showNormal();
             root.raise();
@@ -312,6 +312,18 @@ Kirigami.ApplicationWindow {
         } else {
             pageStack.push(comingSoon, { module: m });
         }
+    }
+
+    // "disks:cleanup": the page, then its startAction("cleanup") if it has one (e.g. from a notification)
+    function openModuleWithAction(page) {
+        const parts = page.split(":");
+        openModuleById(parts[0]);
+        if (parts.length > 1)
+            Qt.callLater(() => {
+                const p = pageStack.items.length ? pageStack.items[0] : null;
+                if (p && typeof p.startAction === "function")
+                    p.startAction(parts[1]);
+            });
     }
 
     // From another page (Help): opens a module by its id
@@ -692,8 +704,11 @@ Kirigami.ApplicationWindow {
         else
         {
             // without --page: System status (not the first row: the network row opens a window of its own)
-            const start = modules.findIndex(m => m.id === startPage && m.ready);
-            openModule(start >= 0 ? start : modules.findIndex(m => m.id === "status"));
+            const start = modules.findIndex(m => m.id === startPage.split(":")[0] && m.ready);
+            if (start >= 0)
+                openModuleWithAction(startPage);
+            else
+                openModule(modules.findIndex(m => m.id === "status"));
             // the list scrolls to the lit row; on a short screen that hid the everyday rows at the top
             if (start < 0)
                 Qt.callLater(() => moduleList.positionViewAtBeginning());

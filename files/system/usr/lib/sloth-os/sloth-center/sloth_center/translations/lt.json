@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Trūksta joms reikalingos dalies: {names}. Sloth OS gali jas sutaisyti (atsisiunčia, ko joms reikia).",
   "Some apps can't start": "Kai kurios programos nepasileidžia",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Programos yra diske {drive}, todėl dabar negali pasileisti. Prijunkite jį ir paleiskite kompiuterį iš naujo.",
-  "The drive with the apps isn't connected": "Diskas su programomis neprijungtas"
+  "The drive with the apps isn't connected": "Diskas su programomis neprijungtas",
+  "Old copies of the apps": "Senos programų kopijos",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Liko sistemos diske, kai programos buvo ranka perkeltos į kitą diską. Programos jų nenaudoja. Reikia administratoriaus leidimo."
 }

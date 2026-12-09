@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "En del, de har brug for, mangler: {names}. Sloth OS kan reparere dem (det henter det, de har brug for).",
   "Some apps can't start": "Nogle apps starter ikke",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Apps ligger på {drive}, så de kan ikke starte nu. Tilslut det, og genstart computeren.",
-  "The drive with the apps isn't connected": "Drevet med apps er ikke tilsluttet"
+  "The drive with the apps isn't connected": "Drevet med apps er ikke tilsluttet",
+  "Old copies of the apps": "Gamle kopier af apps",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Blev tilbage på systemdisken, da apps blev flyttet i hånden til et andet drev. Apps bruger dem ikke. Kræver en administrators godkendelse."
 }

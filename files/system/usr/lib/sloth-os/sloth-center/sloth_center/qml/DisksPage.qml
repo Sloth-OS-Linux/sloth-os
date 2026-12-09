@@ -47,6 +47,36 @@ Kirigami.ScrollablePage {
         sharing.refresh()
     }
 
+    // sloth-center --page disks:cleanup (the low space notification's "Clean up"): what could be deleted, shown
+    property bool showCleanup: false
+    function startAction(action) {
+        if (action !== "cleanup")
+            return
+        showCleanup = true
+        if (disks.cleanupItems.length === 0 && !disks.busy && !disks.scanning)
+            disks.scanCleanup()
+        else
+            scrollToCleanup()
+    }
+    // when the list is there (the cards above it have their size by then)
+    function scrollToCleanup() {
+        showCleanup = false
+        cleanupScroll.restart()
+    }
+    Timer {
+        id: cleanupScroll
+        interval: 300          // the list's rows have their height by then
+        onTriggered: page.flickable.contentY = Math.max(0, Math.min(
+            cleanupCard.y - Kirigami.Units.largeSpacing, page.flickable.contentHeight - page.flickable.height))
+    }
+    Connections {
+        target: disks
+        function onChanged() {
+            if (page.showCleanup && !disks.scanning && disks.cleanupItems.length > 0)
+                page.scrollToCleanup()
+        }
+    }
+
     // Back on the page (e.g. from the low space notification, with Sloth Center already open): fresh numbers.
     onVisibleChanged: if (visible) {
         disks.refresh()
@@ -1089,6 +1119,7 @@ Kirigami.ScrollablePage {
 
         // --- Deleting unneeded files: measured first, reviewed item by item (cleanup.py) -----
         Kirigami.AbstractCard {
+            id: cleanupCard
             Layout.fillWidth: true
             contentItem: ColumnLayout {
                 spacing: Kirigami.Units.largeSpacing

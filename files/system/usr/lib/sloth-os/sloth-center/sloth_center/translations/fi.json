@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Niiltä puuttuu tarvittava osa: {names}. Sloth OS voi korjata ne (se lataa tarvittavat osat).",
   "Some apps can't start": "Jotkin sovellukset eivät käynnisty",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Sovellukset ovat levyllä {drive}, joten ne eivät käynnisty nyt. Liitä se ja käynnistä tietokone uudelleen.",
-  "The drive with the apps isn't connected": "Sovellusten levyä ei ole liitetty"
+  "The drive with the apps isn't connected": "Sovellusten levyä ei ole liitetty",
+  "Old copies of the apps": "Sovellusten vanhat kopiot",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Jäivät järjestelmälevylle, kun sovellukset siirrettiin käsin toiselle levylle. Sovellukset eivät käytä niitä. Vaatii ylläpitäjän luvan."
 }

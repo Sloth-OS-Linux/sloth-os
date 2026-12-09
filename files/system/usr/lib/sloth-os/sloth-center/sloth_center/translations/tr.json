@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "İhtiyaç duydukları bir parça eksik: {names}. Sloth OS onları onarabilir (gerekenleri indirir).",
   "Some apps can't start": "Bazı uygulamalar açılmıyor",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Uygulamalar {drive} üzerinde, bu yüzden şu an açılamıyorlar. Sürücüyü bağlayıp bilgisayarı yeniden başlatın.",
-  "The drive with the apps isn't connected": "Uygulamaların olduğu sürücü bağlı değil"
+  "The drive with the apps isn't connected": "Uygulamaların olduğu sürücü bağlı değil",
+  "Old copies of the apps": "Uygulamaların eski kopyaları",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Uygulamalar elle başka bir sürücüye taşındığında sistem diskinde kalmış. Uygulamalar bunları kullanmıyor. Yönetici onayı gerekir."
 }

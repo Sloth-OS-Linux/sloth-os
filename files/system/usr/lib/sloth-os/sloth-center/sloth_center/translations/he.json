@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "חסר חלק שהן צריכות: {names}. Sloth OS יכול לתקן אותן (הוא מוריד את מה שהן צריכות).",
   "Some apps can't start": "חלק מהאפליקציות לא נפתחות",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "האפליקציות נמצאות ב-{drive}, ולכן הן לא יכולות להיפתח עכשיו. יש לחבר אותו ולהפעיל מחדש את המחשב.",
-  "The drive with the apps isn't connected": "הכונן עם האפליקציות לא מחובר"
+  "The drive with the apps isn't connected": "הכונן עם האפליקציות לא מחובר",
+  "Old copies of the apps": "עותקים ישנים של האפליקציות",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "נשארו בדיסק המערכת כשהאפליקציות הועברו ידנית לכונן אחר. האפליקציות לא משתמשות בהם. נדרש אישור מנהל."
 }

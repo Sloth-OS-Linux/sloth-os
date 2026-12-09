@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Un parte que illos necessita manca: {names}. Sloth OS pote reparar los (illo discarga lo que illos necessita).",
   "Some apps can't start": "Alcun applicationes non initia",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Le applicationes es sur {drive}, dunque illos non pote initiar ora. Connecte lo e reinitia le computator.",
-  "The drive with the apps isn't connected": "Le disco con le applicationes non es connectite"
+  "The drive with the apps isn't connected": "Le disco con le applicationes non es connectite",
+  "Old copies of the apps": "Vetule copias del applicationes",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Remanite sur le disco del systema quando le applicationes esseva movite a mano a un altere disco. Le applicationes non los usa. Require le approbation de un administrator."
 }

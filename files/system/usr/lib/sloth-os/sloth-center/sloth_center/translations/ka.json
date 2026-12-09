@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "აკლია საჭირო ნაწილი: {names}. Sloth OS-ს შეუძლია მათი შეკეთება (ჩამოტვირთავს, რაც სჭირდებათ).",
   "Some apps can't start": "ზოგი აპი არ ეშვება",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "აპები {drive}-ზეა, ამიტომ ახლა ვერ ეშვება. შეაერთეთ და გადატვირთეთ კომპიუტერი.",
-  "The drive with the apps isn't connected": "აპების დისკი არ არის შეერთებული"
+  "The drive with the apps isn't connected": "აპების დისკი არ არის შეერთებული",
+  "Old copies of the apps": "აპების ძველი ასლები",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "სისტემურ დისკზე დარჩა, როცა აპები ხელით გადაიტანეს სხვა დისკზე. აპები მათ არ იყენებს. საჭიროა ადმინისტრატორის თანხმობა."
 }

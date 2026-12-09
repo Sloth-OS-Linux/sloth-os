@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "সিহঁতৰ প্ৰয়োজনীয় এটা অংশ নাই: {names}। Sloth OSএ সেইবোৰ মেৰামতি কৰিব পাৰে (যি লাগে ডাউনলোড কৰে)।",
   "Some apps can't start": "কিছুমান এপ আৰম্ভ নহয়",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "এপবোৰ {drive}ত আছে, সেয়ে এতিয়া আৰম্ভ হ'ব নোৱাৰে। ইয়াক সংযোগ কৰি কম্পিউটাৰ পুনৰ আৰম্ভ কৰক।",
-  "The drive with the apps isn't connected": "এপবোৰৰ ড্ৰাইভ সংযোগ কৰা নাই"
+  "The drive with the apps isn't connected": "এপবোৰৰ ড্ৰাইভ সংযোগ কৰা নাই",
+  "Old copies of the apps": "এপবোৰৰ পুৰণি কপি",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "এপবোৰ হাতেৰে আন এটা ড্ৰাইভলৈ নিওঁতে চিষ্টেম ডিস্কত ৰৈ গৈছিল। এপবোৰে এইবোৰ ব্যৱহাৰ নকৰে। প্ৰশাসকৰ অনুমতি লাগে।"
 }

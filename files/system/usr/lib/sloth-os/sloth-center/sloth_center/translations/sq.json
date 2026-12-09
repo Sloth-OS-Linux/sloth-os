@@ -1438,5 +1438,7 @@
   "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "U mungon një pjesë që u duhet: {names}. Sloth OS mund t'i riparojë (shkarkon atë që u duhet).",
   "Some apps can't start": "Disa aplikacione nuk nisen",
   "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikacionet janë në {drive}, ndaj tani nuk nisen dot. Lidheni dhe rinisni kompjuterin.",
-  "The drive with the apps isn't connected": "Disku me aplikacionet nuk është i lidhur"
+  "The drive with the apps isn't connected": "Disku me aplikacionet nuk është i lidhur",
+  "Old copies of the apps": "Kopje të vjetra të aplikacioneve",
+  "Left on the system disk when the apps were moved to another drive by hand. The apps don't use them. Needs administrator approval.": "Mbetur në diskun e sistemit kur aplikacionet u zhvendosën me dorë në një disk tjetër. Aplikacionet nuk i përdorin. Kërkon miratimin e një administratori."
 }
