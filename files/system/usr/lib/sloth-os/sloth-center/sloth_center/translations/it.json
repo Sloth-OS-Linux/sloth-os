@@ -1444,5 +1444,10 @@
   "Move all games here": "Sposta qui tutti i giochi",
   "Moving {name}… ({done} of {total})": "Spostamento di {name}… ({done} di {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Questi giochi non sono stati spostati (spazio insufficiente, o sono già lì): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Fatto. Ora i giochi sono su {drive}. Avvia Steam e gioca come prima."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Fatto. Ora i giochi sono su {drive}. Avvia Steam e gioca come prima.",
+  "A drive may fail soon": "Un disco potrebbe guastarsi presto",
+  "A drive is showing signs of wear": "Un disco mostra segni di usura",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS è su questo disco: se si guasta, il computer non si avvia.",
+  "Your apps are on this drive: if it fails, they can't start.": "Le tue app sono su questo disco: se si guasta, non si avviano.",
+  "Show the drives": "Mostra i dischi"
 }

@@ -1444,5 +1444,10 @@
   "Move all games here": "Teisalda kõik mängud siia",
   "Moving {name}… ({done} of {total})": "Teisaldatakse: {name}… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Neid mänge ei saanud teisaldada (pole piisavalt ruumi või on need juba seal): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Valmis. Mängud on nüüd kettal {drive}. Käivita Steam ja mängi nagu varem."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Valmis. Mängud on nüüd kettal {drive}. Käivita Steam ja mängi nagu varem.",
+  "A drive may fail soon": "Ketas võib peagi rikki minna",
+  "A drive is showing signs of wear": "Kettal on kulumise märke",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS on sellel kettal: kui see rikki läheb, arvuti ei käivitu.",
+  "Your apps are on this drive: if it fails, they can't start.": "Sinu rakendused on sellel kettal: kui see rikki läheb, need ei käivitu.",
+  "Show the drives": "Näita kettaid"
 }

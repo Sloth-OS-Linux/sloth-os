@@ -1444,5 +1444,10 @@
   "Move all games here": "ຍ້າຍເກມທັງໝົດມາບ່ອນນີ້",
   "Moving {name}… ({done} of {total})": "ກຳລັງຍ້າຍ {name}… ({done} ຈາກ {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "ເກມເຫຼົ່ານີ້ຍ້າຍບໍ່ໄດ້ (ບ່ອນບໍ່ພໍ ຫຼື ມີຢູ່ແລ້ວ): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "ສຳເລັດ. ຕອນນີ້ເກມຢູ່ໃນ {drive}. ເປີດ Steam ແລ້ວຫຼິ້ນຄືເກົ່າ."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "ສຳເລັດ. ຕອນນີ້ເກມຢູ່ໃນ {drive}. ເປີດ Steam ແລ້ວຫຼິ້ນຄືເກົ່າ.",
+  "A drive may fail soon": "ໄດຣຟ໌ໜຶ່ງອາດເສຍໃນໄວໆນີ້",
+  "A drive is showing signs of wear": "ໄດຣຟ໌ໜຶ່ງມີສັນຍານການສຶກຫຼໍ່",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS ຢູ່ໃນໄດຣຟ໌ນີ້: ຖ້າມັນເສຍ, ຄອມພິວເຕີຈະເປີດບໍ່ຂຶ້ນ.",
+  "Your apps are on this drive: if it fails, they can't start.": "ແອັບຂອງທ່ານຢູ່ໃນໄດຣຟ໌ນີ້: ຖ້າມັນເສຍ, ແອັບຈະເປີດບໍ່ໄດ້.",
+  "Show the drives": "ສະແດງໄດຣຟ໌"
 }

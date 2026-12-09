@@ -1444,5 +1444,10 @@
   "Move all games here": "সব গেম এখানে সরান",
   "Moving {name}… ({done} of {total})": "{name} সরানো হচ্ছে… ({total}-এর মধ্যে {done})",
   "These games couldn't move (not enough space, or they are there already): {names}": "এই গেমগুলি সরানো যায়নি (যথেষ্ট জায়গা নেই, বা আগে থেকেই সেখানে আছে): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "হয়ে গেছে। গেমগুলি এখন {drive}-এ আছে। Steam চালু করুন এবং আগের মতো খেলুন।"
+  "Done. The games are on {drive} now. Start Steam and play as before.": "হয়ে গেছে। গেমগুলি এখন {drive}-এ আছে। Steam চালু করুন এবং আগের মতো খেলুন।",
+  "A drive may fail soon": "একটি ড্রাইভ শীঘ্রই নষ্ট হতে পারে",
+  "A drive is showing signs of wear": "একটি ড্রাইভে ক্ষয়ের লক্ষণ দেখা যাচ্ছে",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS এই ড্রাইভে আছে: এটি নষ্ট হলে কম্পিউটার চালু হবে না।",
+  "Your apps are on this drive: if it fails, they can't start.": "আপনার অ্যাপগুলি এই ড্রাইভে আছে: এটি নষ্ট হলে সেগুলি চালু হবে না।",
+  "Show the drives": "ড্রাইভগুলি দেখান"
 }

@@ -1444,5 +1444,10 @@
   "Move all games here": "Перанесці сюды ўсе гульні",
   "Moving {name}… ({done} of {total})": "Перанос {name}… ({done} з {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Гэтыя гульні не ўдалося перанесці (мала месца, або яны ўжо там): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Гатова. Гульні цяпер на {drive}. Запусціце Steam і гуляйце як раней."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Гатова. Гульні цяпер на {drive}. Запусціце Steam і гуляйце як раней.",
+  "A drive may fail soon": "Дыск можа хутка выйсці са строю",
+  "A drive is showing signs of wear": "Дыск мае прыкметы зносу",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "На гэтым дыску Sloth OS: калі ён выйдзе са строю, камп'ютар не запусціцца.",
+  "Your apps are on this drive: if it fails, they can't start.": "На гэтым дыску вашы праграмы: калі ён выйдзе са строю, яны не запусцяцца.",
+  "Show the drives": "Паказаць дыскі"
 }

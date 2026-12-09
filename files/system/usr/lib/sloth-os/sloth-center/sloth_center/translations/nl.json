@@ -1444,5 +1444,10 @@
   "Move all games here": "Alle games hierheen verplaatsen",
   "Moving {name}… ({done} of {total})": "{name} wordt verplaatst… ({done} van {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Deze games konden niet worden verplaatst (te weinig ruimte, of ze staan er al): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. De games staan nu op {drive}. Start Steam en speel zoals altijd."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. De games staan nu op {drive}. Start Steam en speel zoals altijd.",
+  "A drive may fail soon": "Een schijf kan binnenkort defect raken",
+  "A drive is showing signs of wear": "Een schijf vertoont tekenen van slijtage",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS staat op deze schijf: als die defect raakt, start de computer niet meer.",
+  "Your apps are on this drive: if it fails, they can't start.": "Je apps staan op deze schijf: als die defect raakt, starten ze niet meer.",
+  "Show the drives": "Schijven tonen"
 }

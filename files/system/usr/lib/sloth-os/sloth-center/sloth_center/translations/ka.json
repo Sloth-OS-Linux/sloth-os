@@ -1444,5 +1444,10 @@
   "Move all games here": "ყველა თამაშის აქ გადატანა",
   "Moving {name}… ({done} of {total})": "{name} გადაიტანება… ({done} / {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "ეს თამაშები ვერ გადაიტანა (ადგილი არ კმარა, ან უკვე იქ არიან): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "მზადაა. თამაშები ახლა {drive}-ზეა. გაუშვით Steam და ითამაშეთ, როგორც ადრე."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "მზადაა. თამაშები ახლა {drive}-ზეა. გაუშვით Steam და ითამაშეთ, როგორც ადრე.",
+  "A drive may fail soon": "დისკი შეიძლება მალე გაფუჭდეს",
+  "A drive is showing signs of wear": "დისკს ცვეთის ნიშნები აქვს",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "ამ დისკზეა Sloth OS: თუ გაფუჭდა, კომპიუტერი არ ჩაირთვება.",
+  "Your apps are on this drive: if it fails, they can't start.": "ამ დისკზეა თქვენი აპები: თუ გაფუჭდა, ისინი არ გაეშვება.",
+  "Show the drives": "დისკების ჩვენება"
 }

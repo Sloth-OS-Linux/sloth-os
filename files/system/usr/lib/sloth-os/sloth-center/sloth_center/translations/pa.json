@@ -1444,5 +1444,10 @@
   "Move all games here": "ਸਾਰੀਆਂ ਗੇਮਾਂ ਇੱਥੇ ਲੈ ਜਾਓ",
   "Moving {name}… ({done} of {total})": "{name} ਲਿਜਾਈ ਜਾ ਰਹੀ ਹੈ… ({total} ਵਿੱਚੋਂ {done})",
   "These games couldn't move (not enough space, or they are there already): {names}": "ਇਹ ਗੇਮਾਂ ਨਹੀਂ ਲਿਜਾਈਆਂ ਜਾ ਸਕੀਆਂ (ਲੋੜੀਂਦੀ ਥਾਂ ਨਹੀਂ, ਜਾਂ ਪਹਿਲਾਂ ਹੀ ਉੱਥੇ ਹਨ): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "ਹੋ ਗਿਆ। ਗੇਮਾਂ ਹੁਣ {drive} ਉੱਤੇ ਹਨ। Steam ਚਲਾਓ ਅਤੇ ਪਹਿਲਾਂ ਵਾਂਗ ਖੇਡੋ।"
+  "Done. The games are on {drive} now. Start Steam and play as before.": "ਹੋ ਗਿਆ। ਗੇਮਾਂ ਹੁਣ {drive} ਉੱਤੇ ਹਨ। Steam ਚਲਾਓ ਅਤੇ ਪਹਿਲਾਂ ਵਾਂਗ ਖੇਡੋ।",
+  "A drive may fail soon": "ਇੱਕ ਡਰਾਈਵ ਜਲਦੀ ਖਰਾਬ ਹੋ ਸਕਦੀ ਹੈ",
+  "A drive is showing signs of wear": "ਇੱਕ ਡਰਾਈਵ ਵਿੱਚ ਘਿਸਾਅ ਦੇ ਨਿਸ਼ਾਨ ਹਨ",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS ਇਸ ਡਰਾਈਵ ਉੱਤੇ ਹੈ: ਜੇ ਇਹ ਖਰਾਬ ਹੋ ਗਈ, ਤਾਂ ਕੰਪਿਊਟਰ ਚਾਲੂ ਨਹੀਂ ਹੋਵੇਗਾ।",
+  "Your apps are on this drive: if it fails, they can't start.": "ਤੁਹਾਡੀਆਂ ਐਪਾਂ ਇਸ ਡਰਾਈਵ ਉੱਤੇ ਹਨ: ਜੇ ਇਹ ਖਰਾਬ ਹੋ ਗਈ, ਤਾਂ ਉਹ ਨਹੀਂ ਚੱਲਣਗੀਆਂ।",
+  "Show the drives": "ਡਰਾਈਵਾਂ ਦਿਖਾਓ"
 }

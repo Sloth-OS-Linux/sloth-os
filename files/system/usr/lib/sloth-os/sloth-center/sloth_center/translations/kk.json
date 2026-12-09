@@ -1444,5 +1444,10 @@
   "Move all games here": "Барлық ойындарды осында көшіру",
   "Moving {name}… ({done} of {total})": "{name} көшірілуде… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Бұл ойындар көшірілмеді (орын жеткіліксіз немесе олар сонда бар): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Дайын. Ойындар енді {drive} дискісінде. Steam-ді іске қосып, бұрынғыдай ойнаңыз."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Дайын. Ойындар енді {drive} дискісінде. Steam-ді іске қосып, бұрынғыдай ойнаңыз.",
+  "A drive may fail soon": "Диск жақында істен шығуы мүмкін",
+  "A drive is showing signs of wear": "Дискіде тозу белгілері бар",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Бұл дискіде Sloth OS бар: ол істен шықса, компьютер іске қосылмайды.",
+  "Your apps are on this drive: if it fails, they can't start.": "Бұл дискіде қолданбаларыңыз бар: ол істен шықса, олар іске қосылмайды.",
+  "Show the drives": "Дискілерді көрсету"
 }

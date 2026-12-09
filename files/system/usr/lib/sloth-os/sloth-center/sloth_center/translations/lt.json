@@ -1444,5 +1444,10 @@
   "Move all games here": "Perkelti visus žaidimus čia",
   "Moving {name}… ({done} of {total})": "Perkeliama: {name}… ({done} iš {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Šių žaidimų nepavyko perkelti (per mažai vietos arba jie jau ten): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Atlikta. Žaidimai dabar yra {drive}. Paleiskite Steam ir žaiskite kaip anksčiau."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Atlikta. Žaidimai dabar yra {drive}. Paleiskite Steam ir žaiskite kaip anksčiau.",
+  "A drive may fail soon": "Diskas gali greitai sugesti",
+  "A drive is showing signs of wear": "Diske matyti nusidėvėjimo požymių",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Šiame diske yra Sloth OS: jei jis suges, kompiuteris nepasileis.",
+  "Your apps are on this drive: if it fails, they can't start.": "Šiame diske yra jūsų programos: jei jis suges, jos nepasileis.",
+  "Show the drives": "Rodyti diskus"
 }

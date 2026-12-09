@@ -1444,5 +1444,10 @@
   "Move all games here": "將所有遊戲移到這裡",
   "Moving {name}… ({done} of {total})": "正在移動 {name}…（{done}/{total}）",
   "These games couldn't move (not enough space, or they are there already): {names}": "這些遊戲無法移動（空間不足，或已經在那裡）：{names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "完成。遊戲現在位於 {drive}。啟動 Steam，像以前一樣玩。"
+  "Done. The games are on {drive} now. Start Steam and play as before.": "完成。遊戲現在位於 {drive}。啟動 Steam，像以前一樣玩。",
+  "A drive may fail soon": "一個磁碟機可能很快會損壞",
+  "A drive is showing signs of wear": "一個磁碟機出現磨損跡象",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS 在這個磁碟機上：如果它損壞，電腦將無法啟動。",
+  "Your apps are on this drive: if it fails, they can't start.": "你的應用程式在這個磁碟機上：如果它損壞，應用程式將無法啟動。",
+  "Show the drives": "顯示磁碟機"
 }

@@ -1444,5 +1444,10 @@
   "Move all games here": "Sposte ca ducj i zûcs",
   "Moving {name}… ({done} of {total})": "Daûr a spostâ {name}… ({done} di {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Chescj zûcs no son stâts spostâts (no 'nd è vonde puest, o a son za li): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Fat. Cumò i zûcs a son su {drive}. Invie Steam e zuie come prime."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Fat. Cumò i zûcs a son su {drive}. Invie Steam e zuie come prime.",
+  "A drive may fail soon": "Un disc al podarès rompisi ca di pôc",
+  "A drive is showing signs of wear": "Un disc al mostre segns di consum",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS al è su chest disc: se si romp, il computer nol partirà.",
+  "Your apps are on this drive: if it fails, they can't start.": "Lis tôs aplicazions a son su chest disc: se si romp, no partiran.",
+  "Show the drives": "Mostre i discs"
 }

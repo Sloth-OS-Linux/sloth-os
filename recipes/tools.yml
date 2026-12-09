@@ -77,6 +77,9 @@ modules:
         # an app that can't start (a runtime is missing) or the drive with the apps missing: a notification
         - sloth-apps-notify.service
         - sloth-apps-notify.path
+        # a drive starting to fail (SMART): a notification at sign-in and daily, to back up the files
+        - sloth-drive-notify.service
+        - sloth-drive-notify.timer
         # a notification when a system update was prepared in the background (it installs at the next restart)
         - sloth-update-notify.path
         - sloth-update-notify.service

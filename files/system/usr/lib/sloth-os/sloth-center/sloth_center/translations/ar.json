@@ -1444,5 +1444,10 @@
   "Move all games here": "نقل كل الألعاب إلى هنا",
   "Moving {name}… ({done} of {total})": "جارٍ نقل {name}… ({done} من {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "تعذّر نقل هذه الألعاب (لا توجد مساحة كافية، أو أنها موجودة هناك بالفعل): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "تم. الألعاب الآن على {drive}. شغّل Steam والعب كما كنت تفعل."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "تم. الألعاب الآن على {drive}. شغّل Steam والعب كما كنت تفعل.",
+  "A drive may fail soon": "قد يتعطل أحد الأقراص قريبًا",
+  "A drive is showing signs of wear": "يظهر على أحد الأقراص علامات تآكل",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "يوجد Sloth OS على هذا القرص: إذا تعطّل فلن يعمل الحاسوب.",
+  "Your apps are on this drive: if it fails, they can't start.": "تطبيقاتك على هذا القرص: إذا تعطّل فلن تعمل.",
+  "Show the drives": "عرض الأقراص"
 }

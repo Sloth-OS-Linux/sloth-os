@@ -1444,5 +1444,10 @@
   "Move all games here": "Smutti akk uraren dagi",
   "Moving {name}… ({done} of {total})": "Asmutti n {name}… ({done} seg {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Uraren-a ur ttwasmuttin ara (ulac adeg yekfan, neɣ llan dinna yakan): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Yemmed. Uraren tura atan ɣef {drive}. Senker Steam syen urar am zik."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Yemmed. Uraren tura atan ɣef {drive}. Senker Steam syen urar am zik.",
+  "A drive may fail soon": "Aḍebsi yezmer ad yexsar qrib",
+  "A drive is showing signs of wear": "Aḍebsi yesken-d ticraḍ n uḥulfu",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS atan ɣef uḍebsi-a: ma yexsar, aselkim ur yettnekkar ara.",
+  "Your apps are on this drive: if it fails, they can't start.": "Isnasen-ik llan ɣef uḍebsi-a: ma yexsar, ur ttnekkaren ara.",
+  "Show the drives": "Sken iḍebsiyen"
 }

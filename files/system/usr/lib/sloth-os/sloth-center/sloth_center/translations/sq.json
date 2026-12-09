@@ -1444,5 +1444,10 @@
   "Move all games here": "Zhvendosi të gjitha lojërat këtu",
   "Moving {name}… ({done} of {total})": "Po zhvendoset {name}… ({done} nga {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Këto lojëra nuk u zhvendosën (s'ka hapësirë të mjaftueshme, ose janë tashmë atje): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "U krye. Lojërat tani janë në {drive}. Hapni Steam dhe luani si më parë."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "U krye. Lojërat tani janë në {drive}. Hapni Steam dhe luani si më parë.",
+  "A drive may fail soon": "Një disk mund të prishet së shpejti",
+  "A drive is showing signs of wear": "Një disk tregon shenja konsumimi",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS është në këtë disk: nëse prishet, kompjuteri nuk do të niset.",
+  "Your apps are on this drive: if it fails, they can't start.": "Aplikacionet tuaja janë në këtë disk: nëse prishet, nuk do të hapen.",
+  "Show the drives": "Shfaq disqet"
 }

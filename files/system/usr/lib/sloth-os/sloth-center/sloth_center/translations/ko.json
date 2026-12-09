@@ -1444,5 +1444,10 @@
   "Move all games here": "모든 게임을 여기로 옮기기",
   "Moving {name}… ({done} of {total})": "{name} 옮기는 중… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "다음 게임은 옮기지 못했습니다(공간이 부족하거나 이미 거기에 있음): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "완료. 이제 게임이 {drive}에 있습니다. Steam을 실행하고 전처럼 플레이하세요."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "완료. 이제 게임이 {drive}에 있습니다. Steam을 실행하고 전처럼 플레이하세요.",
+  "A drive may fail soon": "드라이브가 곧 고장 날 수 있습니다",
+  "A drive is showing signs of wear": "드라이브에 마모 징후가 있습니다",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "이 드라이브에 Sloth OS가 있습니다. 고장 나면 컴퓨터가 시작되지 않습니다.",
+  "Your apps are on this drive: if it fails, they can't start.": "이 드라이브에 앱이 있습니다. 고장 나면 앱이 실행되지 않습니다.",
+  "Show the drives": "드라이브 보기"
 }

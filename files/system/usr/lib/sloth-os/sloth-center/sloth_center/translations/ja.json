@@ -1444,5 +1444,10 @@
   "Move all games here": "すべてのゲームをここに移動",
   "Moving {name}… ({done} of {total})": "{name} を移動中… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "次のゲームは移動できませんでした (空き容量が足りないか、すでにそこにあります): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "完了しました。ゲームは {drive} に移動しました。Steam を起動して、これまでどおり遊べます。"
+  "Done. The games are on {drive} now. Start Steam and play as before.": "完了しました。ゲームは {drive} に移動しました。Steam を起動して、これまでどおり遊べます。",
+  "A drive may fail soon": "ドライブがまもなく故障する可能性があります",
+  "A drive is showing signs of wear": "ドライブに劣化の兆候があります",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "このドライブには Sloth OS があります。故障するとコンピューターが起動しなくなります。",
+  "Your apps are on this drive: if it fails, they can't start.": "このドライブにはアプリがあります。故障するとアプリが起動しなくなります。",
+  "Show the drives": "ドライブを表示"
 }

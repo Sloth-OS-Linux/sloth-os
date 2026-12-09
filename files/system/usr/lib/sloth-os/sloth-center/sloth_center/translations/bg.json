@@ -1444,5 +1444,10 @@
   "Move all games here": "Премести всички игри тук",
   "Moving {name}… ({done} of {total})": "Преместване на {name}… ({done} от {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Тези игри не можаха да се преместят (няма достатъчно място или вече са там): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Готово. Игрите вече са на {drive}. Стартирайте Steam и играйте както преди."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Готово. Игрите вече са на {drive}. Стартирайте Steam и играйте както преди.",
+  "A drive may fail soon": "Един диск може скоро да се повреди",
+  "A drive is showing signs of wear": "Един диск показва признаци на износване",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS е на този диск: ако се повреди, компютърът няма да стартира.",
+  "Your apps are on this drive: if it fails, they can't start.": "Приложенията ви са на този диск: ако се повреди, няма да се стартират.",
+  "Show the drives": "Показване на дисковете"
 }

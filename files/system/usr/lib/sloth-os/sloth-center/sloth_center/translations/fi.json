@@ -1444,5 +1444,10 @@
   "Move all games here": "Siirrä kaikki pelit tänne",
   "Moving {name}… ({done} of {total})": "Siirretään: {name}… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Näitä pelejä ei voitu siirtää (tila ei riitä, tai ne ovat jo siellä): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Valmis. Pelit ovat nyt asemalla {drive}. Käynnistä Steam ja pelaa kuten ennenkin."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Valmis. Pelit ovat nyt asemalla {drive}. Käynnistä Steam ja pelaa kuten ennenkin.",
+  "A drive may fail soon": "Asema voi pian hajota",
+  "A drive is showing signs of wear": "Asemassa näkyy kulumisen merkkejä",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS on tällä asemalla: jos se hajoaa, tietokone ei käynnisty.",
+  "Your apps are on this drive: if it fails, they can't start.": "Sovelluksesi ovat tällä asemalla: jos se hajoaa, ne eivät käynnisty.",
+  "Show the drives": "Näytä asemat"
 }

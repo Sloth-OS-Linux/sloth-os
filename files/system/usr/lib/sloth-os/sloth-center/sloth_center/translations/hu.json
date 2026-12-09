@@ -1444,5 +1444,10 @@
   "Move all games here": "Az összes játék ide",
   "Moving {name}… ({done} of {total})": "{name} áthelyezése… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Ezek a játékok nem kerültek át (nincs elég hely, vagy már ott vannak): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Kész. A játékok most a(z) {drive} meghajtón vannak. Indítsd a Steamet, és játssz úgy, mint eddig."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Kész. A játékok most a(z) {drive} meghajtón vannak. Indítsd a Steamet, és játssz úgy, mint eddig.",
+  "A drive may fail soon": "Egy meghajtó hamarosan tönkremehet",
+  "A drive is showing signs of wear": "Egy meghajtón kopás jelei látszanak",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Ezen a meghajtón van a Sloth OS: ha tönkremegy, a számítógép nem indul el.",
+  "Your apps are on this drive: if it fails, they can't start.": "Ezen a meghajtón vannak az appjaid: ha tönkremegy, nem indulnak el.",
+  "Show the drives": "Meghajtók megjelenítése"
 }

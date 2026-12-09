@@ -1444,5 +1444,10 @@
   "Move all games here": "להעביר לכאן את כל המשחקים",
   "Moving {name}… ({done} of {total})": "מעביר את {name}… ({done} מתוך {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "לא ניתן היה להעביר את המשחקים האלה (אין מספיק מקום, או שהם כבר שם): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "הסתיים. המשחקים נמצאים עכשיו ב־{drive}. הפעילו את Steam ושחקו כמו קודם."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "הסתיים. המשחקים נמצאים עכשיו ב־{drive}. הפעילו את Steam ושחקו כמו קודם.",
+  "A drive may fail soon": "כונן עלול להתקלקל בקרוב",
+  "A drive is showing signs of wear": "כונן מראה סימני שחיקה",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS נמצא בכונן הזה: אם הוא יתקלקל, המחשב לא יעלה.",
+  "Your apps are on this drive: if it fails, they can't start.": "האפליקציות שלך נמצאות בכונן הזה: אם הוא יתקלקל, הן לא ייפתחו.",
+  "Show the drives": "הצגת הכוננים"
 }

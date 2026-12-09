@@ -1444,5 +1444,10 @@
   "Move all games here": "Flytt alle spela hit",
   "Moving {name}… ({done} of {total})": "Flyttar {name}… ({done} av {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Desse spela kunne ikkje flyttast (ikkje nok plass, eller dei er der alt): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Ferdig. Spela er no på {drive}. Start Steam og spel som før."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Ferdig. Spela er no på {drive}. Start Steam og spel som før.",
+  "A drive may fail soon": "Ein disk kan snart svikte",
+  "A drive is showing signs of wear": "Ein disk viser teikn på slitasje",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS er på denne disken: viss han sviktar, startar ikkje datamaskina.",
+  "Your apps are on this drive: if it fails, they can't start.": "Appane dine er på denne disken: viss han sviktar, startar dei ikkje.",
+  "Show the drives": "Vis diskane"
 }

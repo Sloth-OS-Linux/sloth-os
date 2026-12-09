@@ -1444,5 +1444,10 @@
   "Move all games here": "সকলো খেল ইয়ালৈ নিয়ক",
   "Moving {name}… ({done} of {total})": "{name} নিয়া হৈছে… ({total}ৰ ভিতৰত {done})",
   "These games couldn't move (not enough space, or they are there already): {names}": "এই খেলবোৰ নিব পৰা নগ'ল (যথেষ্ট ঠাই নাই, বা আগৰে পৰা তাত আছে): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "হ'ল। খেলবোৰ এতিয়া {drive}ত আছে। Steam আৰম্ভ কৰক আৰু আগৰ দৰে খেলক।"
+  "Done. The games are on {drive} now. Start Steam and play as before.": "হ'ল। খেলবোৰ এতিয়া {drive}ত আছে। Steam আৰম্ভ কৰক আৰু আগৰ দৰে খেলক।",
+  "A drive may fail soon": "এটা ড্ৰাইভ সোনকালে বেয়া হ'ব পাৰে",
+  "A drive is showing signs of wear": "এটা ড্ৰাইভত ক্ষয়ৰ চিন দেখা গৈছে",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS এই ড্ৰাইভত আছে: ই বেয়া হ'লে কম্পিউটাৰ নচলিব।",
+  "Your apps are on this drive: if it fails, they can't start.": "আপোনাৰ এপবোৰ এই ড্ৰাইভত আছে: ই বেয়া হ'লে সেইবোৰ নচলিব।",
+  "Show the drives": "ড্ৰাইভবোৰ দেখুৱাওক"
 }

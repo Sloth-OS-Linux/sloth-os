@@ -1444,5 +1444,10 @@
   "Move all games here": "Flyt alle spil hertil",
   "Moving {name}… ({done} of {total})": "Flytter {name}… ({done} af {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Disse spil kunne ikke flyttes (ikke nok plads, eller de er der allerede): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Færdig. Spillene er nu på {drive}. Start Steam, og spil som før."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Færdig. Spillene er nu på {drive}. Start Steam, og spil som før.",
+  "A drive may fail soon": "Et drev kan snart gå i stykker",
+  "A drive is showing signs of wear": "Et drev viser tegn på slid",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS er på dette drev: hvis det går i stykker, starter computeren ikke.",
+  "Your apps are on this drive: if it fails, they can't start.": "Dine apps er på dette drev: hvis det går i stykker, starter de ikke.",
+  "Show the drives": "Vis drevene"
 }

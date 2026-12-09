@@ -1,0 +1,12 @@
+[Unit]
+Description=Sloth OS: the drives' health checked once a day (a notification when one starts failing)
+# not for the sign-in screen's own user (plasmalogin) or other system users: only people's accounts
+ConditionUser=!@system
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target

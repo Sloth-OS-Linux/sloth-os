@@ -1444,5 +1444,10 @@
   "Move all games here": "எல்லா விளையாட்டுகளையும் இங்கே நகர்த்து",
   "Moving {name}… ({done} of {total})": "{name} நகர்த்தப்படுகிறது… ({total} இல் {done})",
   "These games couldn't move (not enough space, or they are there already): {names}": "இந்த விளையாட்டுகளை நகர்த்த முடியவில்லை (போதிய இடம் இல்லை, அல்லது ஏற்கனவே அங்கே உள்ளன): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "முடிந்தது. விளையாட்டுகள் இப்போது {drive} இல் உள்ளன. Steam ஐத் தொடங்கி முன்பு போலவே விளையாடுங்கள்."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "முடிந்தது. விளையாட்டுகள் இப்போது {drive} இல் உள்ளன. Steam ஐத் தொடங்கி முன்பு போலவே விளையாடுங்கள்.",
+  "A drive may fail soon": "ஒரு இயக்ககம் விரைவில் பழுதடையலாம்",
+  "A drive is showing signs of wear": "ஒரு இயக்ககத்தில் தேய்மான அறிகுறிகள் தெரிகின்றன",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS இந்த இயக்ககத்தில் உள்ளது: இது பழுதடைந்தால், கணினி தொடங்காது.",
+  "Your apps are on this drive: if it fails, they can't start.": "உங்கள் பயன்பாடுகள் இந்த இயக்ககத்தில் உள்ளன: இது பழுதடைந்தால், அவை தொடங்காது.",
+  "Show the drives": "இயக்ககங்களைக் காட்டு"
 }

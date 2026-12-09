@@ -1444,5 +1444,10 @@
   "Move all games here": "Μεταφορά όλων των παιχνιδιών εδώ",
   "Moving {name}… ({done} of {total})": "Μεταφορά του {name}… ({done} από {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Αυτά τα παιχνίδια δεν μεταφέρθηκαν (δεν υπάρχει αρκετός χώρος ή είναι ήδη εκεί): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Έτοιμο. Τα παιχνίδια είναι τώρα στο {drive}. Ανοίξτε το Steam και παίξτε όπως πριν."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Έτοιμο. Τα παιχνίδια είναι τώρα στο {drive}. Ανοίξτε το Steam και παίξτε όπως πριν.",
+  "A drive may fail soon": "Ένας δίσκος μπορεί να χαλάσει σύντομα",
+  "A drive is showing signs of wear": "Ένας δίσκος δείχνει σημάδια φθοράς",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Το Sloth OS είναι σε αυτόν τον δίσκο: αν χαλάσει, ο υπολογιστής δεν θα ξεκινά.",
+  "Your apps are on this drive: if it fails, they can't start.": "Οι εφαρμογές σας είναι σε αυτόν τον δίσκο: αν χαλάσει, δεν θα ανοίγουν.",
+  "Show the drives": "Εμφάνιση των δίσκων"
 }

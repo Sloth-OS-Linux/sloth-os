@@ -1444,5 +1444,10 @@
   "Move all games here": "Přesunout sem všechny hry",
   "Moving {name}… ({done} of {total})": "Přesouvá se {name}… ({done} z {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Tyto hry se nepodařilo přesunout (málo místa, nebo už tam jsou): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Hotovo. Hry jsou teď na {drive}. Spusťte Steam a hrajte jako dřív."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Hotovo. Hry jsou teď na {drive}. Spusťte Steam a hrajte jako dřív.",
+  "A drive may fail soon": "Disk může brzy selhat",
+  "A drive is showing signs of wear": "Disk vykazuje známky opotřebení",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Na tomto disku je Sloth OS: pokud selže, počítač se nespustí.",
+  "Your apps are on this drive: if it fails, they can't start.": "Na tomto disku jsou vaše aplikace: pokud selže, nespustí se.",
+  "Show the drives": "Zobrazit disky"
 }

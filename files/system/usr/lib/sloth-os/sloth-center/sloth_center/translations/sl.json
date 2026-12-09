@@ -1444,5 +1444,10 @@
   "Move all games here": "Premakni vse igre sem",
   "Moving {name}… ({done} of {total})": "Premikanje {name}… ({done} od {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Teh iger ni bilo mogoče premakniti (premalo prostora ali pa so že tam): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Končano. Igre so zdaj na {drive}. Zaženite Steam in igrajte kot prej."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Končano. Igre so zdaj na {drive}. Zaženite Steam in igrajte kot prej.",
+  "A drive may fail soon": "Disk bo morda kmalu odpovedal",
+  "A drive is showing signs of wear": "Disk kaže znake obrabe",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Na tem disku je Sloth OS: če odpove, se računalnik ne bo zagnal.",
+  "Your apps are on this drive: if it fails, they can't start.": "Na tem disku so vaše aplikacije: če odpove, se ne bodo zagnale.",
+  "Show the drives": "Pokaži diske"
 }

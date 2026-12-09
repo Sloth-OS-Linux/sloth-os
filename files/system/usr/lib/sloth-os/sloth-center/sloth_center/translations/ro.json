@@ -1444,5 +1444,10 @@
   "Move all games here": "Mută aici toate jocurile",
   "Moving {name}… ({done} of {total})": "Se mută {name}… ({done} din {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Aceste jocuri nu au putut fi mutate (spațiu insuficient sau sunt deja acolo): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Gata. Jocurile sunt acum pe {drive}. Pornește Steam și joacă la fel ca înainte."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Gata. Jocurile sunt acum pe {drive}. Pornește Steam și joacă la fel ca înainte.",
+  "A drive may fail soon": "Un disc s-ar putea defecta în curând",
+  "A drive is showing signs of wear": "Un disc arată semne de uzură",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS este pe acest disc: dacă se defectează, calculatorul nu va porni.",
+  "Your apps are on this drive: if it fails, they can't start.": "Aplicațiile tale sunt pe acest disc: dacă se defectează, nu vor porni.",
+  "Show the drives": "Arată discurile"
 }

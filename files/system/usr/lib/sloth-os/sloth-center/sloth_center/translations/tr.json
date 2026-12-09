@@ -1444,5 +1444,10 @@
   "Move all games here": "Tüm oyunları buraya taşı",
   "Moving {name}… ({done} of {total})": "{name} taşınıyor… ({done}/{total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Bu oyunlar taşınamadı (yeterli yer yok ya da zaten oradalar): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Tamam. Oyunlar artık {drive} üzerinde. Steam'i başlatın ve eskisi gibi oynayın."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Tamam. Oyunlar artık {drive} üzerinde. Steam'i başlatın ve eskisi gibi oynayın.",
+  "A drive may fail soon": "Bir sürücü yakında arızalanabilir",
+  "A drive is showing signs of wear": "Bir sürücüde yıpranma belirtileri var",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS bu sürücüde: arızalanırsa bilgisayar açılmaz.",
+  "Your apps are on this drive: if it fails, they can't start.": "Uygulamalarınız bu sürücüde: arızalanırsa açılmazlar.",
+  "Show the drives": "Sürücüleri göster"
 }

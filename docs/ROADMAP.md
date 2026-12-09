@@ -101,8 +101,12 @@ Sloth Center → Disks → "Where apps are stored":
       (steam_library.move_game one after the other; Steam closed). VM-tested with two fake games in a library on
       the system disk: both moved to the Apps drive with their manifests, libraryfolders.vdf updated, the button gone
       afterwards. The Refresh button now re-reads the drives too
-- [ ] A warning when a drive starts failing: SMART turns bad (or gets worse) -> a notification to back up the
-      files, said more strongly for the drive with the apps or the system; never twice for the same state
+- [x] A warning when a drive starts failing: SMART turns bad (or gets worse) -> a notification to back up the
+      files, said more strongly for the drive with the apps or the system; never twice for the same state.
+      sloth_center/drive_notify.py (sign-in + daily timer). VM-tested with faked SMART states (the VM has no real
+      SMART): the system disk "failing" and the apps drive "worn" gave two notifications with the right extra
+      sentence, "Back up now" opened File backup, "Show the drives" opened Disks, the same states again stayed
+      quiet, worn -> failing spoke again, a drive fine again was forgotten; the real service ran clean (all ok)
 
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP

@@ -1444,5 +1444,10 @@
   "Move all games here": "Skuif al die speletjies hierheen",
   "Moving {name}… ({done} of {total})": "Skuif tans {name}… ({done} van {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Hierdie speletjies kon nie geskuif word nie (nie genoeg spasie nie, of hulle is reeds daar): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. Die speletjies is nou op {drive}. Begin Steam en speel soos voorheen."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Klaar. Die speletjies is nou op {drive}. Begin Steam en speel soos voorheen.",
+  "A drive may fail soon": "'n Skyf kan binnekort faal",
+  "A drive is showing signs of wear": "'n Skyf toon tekens van slytasie",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS is op hierdie skyf: as dit faal, sal die rekenaar nie begin nie.",
+  "Your apps are on this drive: if it fails, they can't start.": "Jou toepassings is op hierdie skyf: as dit faal, sal hulle nie begin nie.",
+  "Show the drives": "Wys die skywe"
 }

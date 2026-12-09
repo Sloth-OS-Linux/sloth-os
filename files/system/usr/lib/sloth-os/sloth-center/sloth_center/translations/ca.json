@@ -1444,5 +1444,10 @@
   "Move all games here": "Mou tots els jocs aquí",
   "Moving {name}… ({done} of {total})": "S'està movent {name}… ({done} de {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Aquests jocs no s'han pogut moure (no hi ha prou espai o ja hi són): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Fet. Ara els jocs són a {drive}. Obre Steam i juga com abans."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Fet. Ara els jocs són a {drive}. Obre Steam i juga com abans.",
+  "A drive may fail soon": "Un disc podria fallar aviat",
+  "A drive is showing signs of wear": "Un disc mostra signes de desgast",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS és en aquest disc: si falla, l'ordinador no arrencarà.",
+  "Your apps are on this drive: if it fails, they can't start.": "Les teves aplicacions són en aquest disc: si falla, no s'obriran.",
+  "Show the drives": "Mostra els discs"
 }

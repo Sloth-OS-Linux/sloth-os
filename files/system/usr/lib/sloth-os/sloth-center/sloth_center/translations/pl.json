@@ -1444,5 +1444,10 @@
   "Move all games here": "Przenieś tu wszystkie gry",
   "Moving {name}… ({done} of {total})": "Przenoszenie {name}… ({done} z {total})",
   "These games couldn't move (not enough space, or they are there already): {names}": "Tych gier nie udało się przenieść (za mało miejsca albo już tam są): {names}",
-  "Done. The games are on {drive} now. Start Steam and play as before.": "Gotowe. Gry są teraz na {drive}. Uruchom Steam i graj jak dotąd."
+  "Done. The games are on {drive} now. Start Steam and play as before.": "Gotowe. Gry są teraz na {drive}. Uruchom Steam i graj jak dotąd.",
+  "A drive may fail soon": "Dysk może wkrótce ulec awarii",
+  "A drive is showing signs of wear": "Dysk wykazuje oznaki zużycia",
+  "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS jest na tym dysku: jeśli ulegnie awarii, komputer się nie uruchomi.",
+  "Your apps are on this drive: if it fails, they can't start.": "Twoje aplikacje są na tym dysku: jeśli ulegnie awarii, nie uruchomią się.",
+  "Show the drives": "Pokaż dyski"
 }
