@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam uzas ĝin",
   "Close Steam first: it would undo the change while running.": "Unue fermu Steam: dum ĝi funkcias, ĝi malfarus la ŝanĝon.",
   "Couldn't prepare the drive.": "Ne eblis prepari la diskon.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Farite. Kiam vi instalas ludon, Steam proponas ankaŭ {drive}, kaj ludoj povas translokiĝi tien."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Farite. Kiam vi instalas ludon, Steam proponas ankaŭ {drive}, kaj ludoj povas translokiĝi tien.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Farite. Sloth Center nun zorgas pri la aplikaĵoj sur {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center ne povis transpreni ĝin, do ĉio restis kiel antaŭe.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Sur {drive}, movitaj tien mane antaŭe. Sloth Center povas transpreni ĝin: tiam ĝi povas revenigi la aplikaĵojn, diras al vi kiam la disko mankas kaj purigas post forigitaj kontoj. La aplikaĵoj restas kie ili estas.",
+  "Take it over": "Transpreni"
 }

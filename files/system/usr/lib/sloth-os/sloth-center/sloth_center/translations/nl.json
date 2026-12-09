@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam gebruikt hem",
   "Close Steam first: it would undo the change while running.": "Sluit Steam eerst: terwijl het draait, zou het de wijziging ongedaan maken.",
   "Couldn't prepare the drive.": "De schijf kon niet worden voorbereid.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klaar. Als je een game installeert, biedt Steam ook {drive} aan, en games kunnen erheen verhuizen."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klaar. Als je een game installeert, biedt Steam ook {drive} aan, en games kunnen erheen verhuizen.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Klaar. Sloth Center zorgt nu voor de apps op {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center kon het niet overnemen, dus alles is gebleven zoals het was.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Op {drive}, daar eerder met de hand heen verplaatst. Sloth Center kan het overnemen: dan kan het de apps terugzetten, meldt het als de schijf ontbreekt en ruimt het op na verwijderde accounts. De apps blijven waar ze zijn.",
+  "Take it over": "Overnemen"
 }

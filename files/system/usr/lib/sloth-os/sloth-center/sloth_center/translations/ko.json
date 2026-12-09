@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam이 사용 중",
   "Close Steam first: it would undo the change while running.": "먼저 Steam을 닫으세요. 실행 중이면 변경을 되돌립니다.",
   "Couldn't prepare the drive.": "드라이브를 준비하지 못했습니다.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "완료했습니다. 게임을 설치할 때 Steam이 {drive}도 제안하고, 게임을 그곳으로 옮길 수도 있습니다."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "완료했습니다. 게임을 설치할 때 Steam이 {drive}도 제안하고, 게임을 그곳으로 옮길 수도 있습니다.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "완료했습니다. 이제 Sloth Center가 {drive}의 앱을 관리합니다.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center가 넘겨받지 못해 모든 것이 그대로입니다.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}에 있으며, 이전에 직접 옮겼습니다. Sloth Center가 넘겨받으면 앱을 다시 옮겨 올 수 있고, 드라이브가 없을 때 알려 주며, 삭제된 계정의 흔적도 정리합니다. 앱은 지금 위치에 그대로 있습니다.",
+  "Take it over": "넘겨받기"
 }

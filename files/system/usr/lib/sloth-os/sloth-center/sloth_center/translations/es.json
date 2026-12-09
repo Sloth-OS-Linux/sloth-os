@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam lo usa",
   "Close Steam first: it would undo the change while running.": "Cierra Steam primero: desharía el cambio mientras está abierto.",
   "Couldn't prepare the drive.": "No se pudo preparar el disco.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Listo. Al instalar un juego, Steam también ofrece {drive}, y los juegos pueden pasar allí."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Listo. Al instalar un juego, Steam también ofrece {drive}, y los juegos pueden pasar allí.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Listo. Sloth Center se encarga ahora de las aplicaciones en {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center no pudo hacerse cargo, así que todo quedó como estaba.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "En {drive}, movidas allí a mano antes. Sloth Center puede hacerse cargo: así podrá traer las aplicaciones de vuelta, avisarte si falta el disco y limpiar tras las cuentas eliminadas. Las aplicaciones se quedan donde están.",
+  "Take it over": "Hacerse cargo"
 }

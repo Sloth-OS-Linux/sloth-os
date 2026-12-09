@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam இதைப் பயன்படுத்துகிறது",
   "Close Steam first: it would undo the change while running.": "முதலில் Steam-ஐ மூடுங்கள்: இயங்கும்போது அது மாற்றத்தைத் திரும்பப் பெறும்.",
   "Couldn't prepare the drive.": "இயக்கியைத் தயார் செய்ய முடியவில்லை.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "முடிந்தது. விளையாட்டை நிறுவும்போது Steam {drive}-ஐயும் வழங்கும், விளையாட்டுகளையும் அங்கு நகர்த்தலாம்."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "முடிந்தது. விளையாட்டை நிறுவும்போது Steam {drive}-ஐயும் வழங்கும், விளையாட்டுகளையும் அங்கு நகர்த்தலாம்.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "முடிந்தது. இனி {drive}-இல் உள்ள பயன்பாடுகளை Sloth Center கவனிக்கும்.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center-ஆல் பொறுப்பேற்க முடியவில்லை, எனவே எல்லாம் முன்பு போலவே உள்ளது.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}-இல், முன்பு கையால் நகர்த்தப்பட்டது. Sloth Center இதைப் பொறுப்பேற்கலாம்: அப்போது பயன்பாடுகளைத் திரும்பக் கொண்டுவர முடியும், இயக்கி இல்லாதபோது சொல்லும், நீக்கப்பட்ட கணக்குகளுக்குப் பின் சுத்தம் செய்யும். பயன்பாடுகள் இருக்கும் இடத்திலேயே இருக்கும்.",
+  "Take it over": "பொறுப்பேற்கவும்"
 }

@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam го използва",
   "Close Steam first: it would undo the change while running.": "Първо затворете Steam: докато работи, ще отмени промяната.",
   "Couldn't prepare the drive.": "Дискът не можа да бъде подготвен.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Готово. Когато инсталирате игра, Steam предлага и {drive}, а игрите могат да се преместят там."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Готово. Когато инсталирате игра, Steam предлага и {drive}, а игрите могат да се преместят там.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Готово. Sloth Center вече се грижи за приложенията на {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center не успя да го поеме, затова всичко остана както беше.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "На {drive}, преместени там ръчно по-рано. Sloth Center може да го поеме: тогава може да върне приложенията, казва ви, когато дискът липсва, и почиства след изтрити акаунти. Приложенията остават, където са.",
+  "Take it over": "Поеми го"
 }

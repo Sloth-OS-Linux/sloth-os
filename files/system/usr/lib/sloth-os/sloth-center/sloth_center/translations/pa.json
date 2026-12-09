@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam ਇਸਨੂੰ ਵਰਤਦਾ ਹੈ",
   "Close Steam first: it would undo the change while running.": "ਪਹਿਲਾਂ Steam ਬੰਦ ਕਰੋ: ਚੱਲਦੇ ਹੋਏ ਇਹ ਬਦਲਾਅ ਨੂੰ ਵਾਪਸ ਕਰ ਦੇਵੇਗਾ।",
   "Couldn't prepare the drive.": "ਡਰਾਈਵ ਤਿਆਰ ਨਹੀਂ ਹੋ ਸਕੀ।",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "ਹੋ ਗਿਆ। ਗੇਮ ਇੰਸਟਾਲ ਕਰਨ ਵੇਲੇ Steam {drive} ਵੀ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਅਤੇ ਗੇਮਾਂ ਉੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ।"
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "ਹੋ ਗਿਆ। ਗੇਮ ਇੰਸਟਾਲ ਕਰਨ ਵੇਲੇ Steam {drive} ਵੀ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਅਤੇ ਗੇਮਾਂ ਉੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ।",
+  "Done. Sloth Center looks after the apps on {drive} now.": "ਹੋ ਗਿਆ। ਹੁਣ {drive} ਉੱਤੇ ਐਪਾਂ ਦੀ ਦੇਖਭਾਲ Sloth Center ਕਰਦਾ ਹੈ।",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center ਇਸਨੂੰ ਸੰਭਾਲ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਸਭ ਕੁਝ ਪਹਿਲਾਂ ਵਾਂਗ ਰਿਹਾ।",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} ਉੱਤੇ, ਪਹਿਲਾਂ ਹੱਥੀਂ ਉੱਥੇ ਭੇਜੀਆਂ ਗਈਆਂ। Sloth Center ਇਸਨੂੰ ਸੰਭਾਲ ਸਕਦਾ ਹੈ: ਫਿਰ ਇਹ ਐਪਾਂ ਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦਾ ਹੈ, ਡਰਾਈਵ ਨਾ ਹੋਣ 'ਤੇ ਦੱਸਦਾ ਹੈ, ਅਤੇ ਮਿਟਾਏ ਖਾਤਿਆਂ ਤੋਂ ਬਾਅਦ ਸਫ਼ਾਈ ਕਰਦਾ ਹੈ। ਐਪਾਂ ਜਿੱਥੇ ਹਨ ਉੱਥੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।",
+  "Take it over": "ਸੰਭਾਲੋ"
 }

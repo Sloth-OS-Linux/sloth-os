@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam が使用中",
   "Close Steam first: it would undo the change while running.": "先に Steam を閉じてください。実行中だと変更を元に戻してしまいます。",
   "Couldn't prepare the drive.": "ドライブを準備できませんでした。",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "完了しました。ゲームをインストールするとき、Steam は {drive} も選べるようになり、ゲームを移すこともできます。"
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "完了しました。ゲームをインストールするとき、Steam は {drive} も選べるようになり、ゲームを移すこともできます。",
+  "Done. Sloth Center looks after the apps on {drive} now.": "完了しました。これからは Sloth Center が {drive} のアプリを管理します。",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center が引き継げなかったため、何も変わっていません。",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} にあり、以前に手作業で移されました。Sloth Center が引き継ぐと、アプリを元に戻せるようになり、ドライブがないときに知らせ、削除したアカウントの後片付けもします。アプリは今の場所のままです。",
+  "Take it over": "引き継ぐ"
 }

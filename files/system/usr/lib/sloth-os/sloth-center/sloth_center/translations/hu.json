@@ -1416,5 +1416,9 @@
   "Steam uses it": "A Steam használja",
   "Close Steam first: it would undo the change while running.": "Előbb zárd be a Steamet: futás közben visszacsinálná a változtatást.",
   "Couldn't prepare the drive.": "Nem sikerült előkészíteni a meghajtót.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Kész. Ha játékot telepítesz, a Steam ezt is felajánlja: {drive}, és a játékok át is költözhetnek oda."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Kész. Ha játékot telepítesz, a Steam ezt is felajánlja: {drive}, és a játékok át is költözhetnek oda.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Kész. Mostantól a Sloth Center gondoskodik a(z) {drive} meghajtón lévő appokról.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "A Sloth Center nem tudta átvenni, ezért minden maradt a régiben.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "A(z) {drive} meghajtón, korábban kézzel áthelyezve. A Sloth Center átveheti: akkor vissza tudja hozni az appokat, szól, ha hiányzik a meghajtó, és rendet rak a törölt fiókok után. Az appok ott maradnak, ahol vannak.",
+  "Take it over": "Átveszem"
 }

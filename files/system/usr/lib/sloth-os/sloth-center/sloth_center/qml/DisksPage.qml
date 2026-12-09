@@ -201,6 +201,8 @@ Kirigami.ScrollablePage {
                                     + " " + L.t("If another drive in this computer has more room, they can live there. Discover and the Start menu work the same, and new apps go there too.")
                                   : appStorageCard.mode === "moved"
                                     ? L.tf("On {drive}. New apps go there too. Keep this drive in the computer: the apps need it.", { drive: appStorageCard.info.drive })
+                                    : appStorageCard.mode === "manual" && appStorageCard.info.adoptable
+                                      ? L.tf("On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.", { drive: appStorageCard.info.drive })
                                     : appStorageCard.mode === "manual"
                                       ? L.tf("On {drive}, moved there by hand earlier. Sloth Center leaves that as it is.", { drive: appStorageCard.info.drive })
                                       : ""
@@ -277,6 +279,12 @@ Kirigami.ScrollablePage {
                         icon.name: "go-next"
                         text: L.t("Move to another drive…")
                         onClicked: moveAppsDialog.open()
+                    }
+                    QQC2.Button {
+                        visible: appStorageCard.mode === "manual" && !!appStorageCard.info.adoptable
+                        icon.name: "dialog-ok-apply"
+                        text: L.t("Take it over")
+                        onClicked: appStorage.adopt()
                     }
                     QQC2.Button {
                         visible: appStorageCard.mode === "moved"

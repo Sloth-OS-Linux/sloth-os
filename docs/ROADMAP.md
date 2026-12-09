@@ -64,8 +64,11 @@ Sloth Center → Disks → "Where apps are stored":
       Center -> Games -> "Drives for games": pick a drive, it gets a SteamLibrary folder (root, mounted for good),
       Steam lists it and gets access (flatpak override --filesystem), in a click. Tested in the VM (fake Steam
       folder: folder, libraryfolders.vdf, override, "Steam uses it"; the root account is refused)
-- [ ] Taking over a move done by hand (the user's machine: /etc/fstab binds, "manual" mode): "Take it over" turns
-      it into app-storage's own setup (units, state), so move back, a missing drive and deleted accounts work there
+- [x] Taking over a move done by hand (the user's machine: /etc/fstab binds, "manual" mode): "Take it over" turns
+      it into app-storage's own setup (units, state), so move back, a missing drive and deleted accounts work there.
+      Nothing is copied or unmounted; /etc/fstab.before-sloth-os keeps the old file; a folder left non-empty under a
+      mount is not locked, and "back" sets it aside as <name>.before-sloth-os. Tested in the VM: take over, reboot,
+      sign-in mounts, move back
 - [ ] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth
       Center with "Repair" (installs what is missing / flatpak repair)
 - [ ] Preparing an empty drive for the apps: when only an NTFS/exFAT or empty drive is there, offer to prepare it

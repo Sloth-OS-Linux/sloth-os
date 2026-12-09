@@ -81,9 +81,10 @@ Operations:
                                                  administrator, emptied when it signs out and at every start
                                                  (JSON on the input: {"fullname"}; /usr/libexec/sloth-os/guest-reset)
   guest-off                                      deletes the guest account
-  app-storage move <mount point>|back|forget     the apps (Flatpak) on another internal drive, or back on the system
-                                                 disk; forget: that drive is gone for good (/usr/libexec/sloth-os/
-                                                 app-storage; JSON lines on the output)
+  app-storage move <mount point>|back|forget|adopt  the apps (Flatpak) on another internal drive, or back on the
+                                                 system disk; forget: that drive is gone for good; adopt: a move
+                                                 done by hand is taken over (/usr/libexec/sloth-os/app-storage;
+                                                 JSON lines on the output)
   app-storage games-drive <mount point>          a drive for the caller's Steam games: mounted at every start, a
                                                  SteamLibrary folder on it owned by the caller
 
@@ -1147,7 +1148,7 @@ def main(argv):
         sys.stdout.flush()
         os.execv(FACTORY_RESET, [FACTORY_RESET, "prepare", args[0]])
     elif op == "app-storage" and not VERSIONS_ONLY and (
-            args in (["back"], ["forget"]) or (len(args) == 2 and args[0] == "move" and MOUNT_POINT_RE.match(args[1])
+            args in (["back"], ["forget"], ["adopt"]) or (len(args) == 2 and args[0] == "move" and MOUNT_POINT_RE.match(args[1])
                                                and ".." not in args[1].split("/"))):
         # copying the apps takes minutes and prints its progress line by line, so it produces the output directly
         sys.stdout.flush()

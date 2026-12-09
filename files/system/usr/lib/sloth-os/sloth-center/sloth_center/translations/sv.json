@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam använder den",
   "Close Steam first: it would undo the change while running.": "Stäng Steam först: medan det körs skulle det ångra ändringen.",
   "Couldn't prepare the drive.": "Enheten kunde inte förberedas.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klart. När du installerar ett spel erbjuder Steam även {drive}, och spel kan flytta dit."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klart. När du installerar ett spel erbjuder Steam även {drive}, och spel kan flytta dit.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Klart. Sloth Center tar nu hand om apparna på {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center kunde inte ta över, så allt är som förut.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "På {drive}, flyttade dit för hand tidigare. Sloth Center kan ta över: då kan den flytta tillbaka apparna, säger till när enheten saknas och städar efter borttagna konton. Apparna stannar där de är.",
+  "Take it over": "Ta över"
 }

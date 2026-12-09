@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam e përdor",
   "Close Steam first: it would undo the change while running.": "Mbyllni fillimisht Steam: ndërsa punon, do ta zhbënte ndryshimin.",
   "Couldn't prepare the drive.": "Disku nuk u përgatit dot.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "U krye. Kur instaloni një lojë, Steam ofron edhe {drive}, dhe lojërat mund të kalojnë atje."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "U krye. Kur instaloni një lojë, Steam ofron edhe {drive}, dhe lojërat mund të kalojnë atje.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "U krye. Sloth Center tani kujdeset për aplikacionet në {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center nuk e mori dot përsipër, ndaj gjithçka mbeti siç ishte.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Në {drive}, zhvendosur atje me dorë më parë. Sloth Center mund ta marrë përsipër: atëherë mund t'i kthejë aplikacionet, ju thotë kur disku mungon dhe pastron pas llogarive të fshira. Aplikacionet mbeten ku janë.",
+  "Take it over": "Merre përsipër"
 }

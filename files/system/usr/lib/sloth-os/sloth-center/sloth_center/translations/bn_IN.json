@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam এটি ব্যবহার করছে",
   "Close Steam first: it would undo the change while running.": "আগে Steam বন্ধ করুন: চালু থাকলে এটি পরিবর্তনটি বাতিল করে দেবে।",
   "Couldn't prepare the drive.": "ড্রাইভটি প্রস্তুত করা গেল না।",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "হয়ে গেছে। গেম ইনস্টল করার সময় Steam {drive}-ও দেখাবে, আর গেমগুলো সেখানে সরানো যায়।"
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "হয়ে গেছে। গেম ইনস্টল করার সময় Steam {drive}-ও দেখাবে, আর গেমগুলো সেখানে সরানো যায়।",
+  "Done. Sloth Center looks after the apps on {drive} now.": "হয়ে গেছে। এখন থেকে {drive}-এর অ্যাপগুলো Sloth Center দেখবে।",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center এটি নিজের হাতে নিতে পারেনি, তাই সব আগের মতোই আছে।",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}-এ, আগে হাতে করে সেখানে সরানো হয়েছিল। Sloth Center এটি নিজের হাতে নিতে পারে: তখন এটি অ্যাপগুলো ফিরিয়ে আনতে পারবে, ড্রাইভ না থাকলে জানাবে, আর মুছে ফেলা অ্যাকাউন্টের পরে পরিষ্কার করবে। অ্যাপগুলো যেখানে আছে সেখানেই থাকবে।",
+  "Take it over": "নিজের হাতে নিন"
 }

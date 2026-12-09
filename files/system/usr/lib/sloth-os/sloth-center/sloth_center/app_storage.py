@@ -175,7 +175,7 @@ def status():
         r = _run(["findmnt", "-n", "-o", "SOURCE", "--mountpoint", where])
         dev = r.stdout.strip().split("[")[0]
         top = _run(["findmnt", "-n", "-o", "TARGET", "--first-only", "--source", dev]).stdout.strip()
-        result.update(mode="manual", drive=_drive_name(top) if top else dev)
+        result.update(mode="manual", drive=_drive_name(top) if top else dev, adoptable=_bound_in_fstab())
         result["sizeBytes"] = 0
     else:
         result["mode"] = "system"
@@ -185,6 +185,21 @@ def status():
     for t in result["targets"]:
         t["enough"] = t["freeBytes"] >= result["sizeBytes"] + MARGIN
     return result
+
+
+def _bound_in_fstab():
+    """Whether the hand-made move is bind mounts in /etc/fstab (app-storage adopt can take those over)."""
+    mine = {os.path.realpath(p) for p in (SYSTEM_DIR, *OWN_DIRS)}
+    try:
+        lines = Path("/etc/fstab").read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return False
+    for line in lines:
+        f = line.split()
+        if len(f) >= 4 and not f[0].startswith("#") and "bind" in f[3].split(",") \
+                and os.path.realpath(f[1].replace("\\040", " ")) in mine:
+            return True
+    return False
 
 
 def running_apps():
@@ -297,6 +312,11 @@ class AppStorageController(QObject):
     def forget(self):
         self._start(["forget"])
 
+    @Slot()
+    def adopt(self):
+        """A move done by hand is taken over (nothing is copied)."""
+        self._start(["adopt"])
+
     def _start(self, args):
         if self._busy:
             return
@@ -346,6 +366,8 @@ class AppStorageController(QObject):
                                    drive=self._target_name())
             elif op == "back":
                 self._message = tr("Done. The apps are back on the system disk.")
+            elif op == "adopt":
+                self._message = tr("Done. Sloth Center looks after the apps on {drive} now.", drive=self._target_name())
             else:
                 self._message = tr("Done. Apps can be installed again on the system disk.")
         else:
@@ -355,6 +377,8 @@ class AppStorageController(QObject):
                 self._message = tr("That didn't work. This needs administrator approval.")
             elif error in ERRORS:
                 self._message = tr(ERRORS[error])
+            elif op == "adopt":
+                self._message = tr("Sloth Center couldn't take it over, so everything stayed as it was.")
             else:
                 self._message = tr("Moving the apps didn't work, so everything stayed as it was.")
         self.refresh()

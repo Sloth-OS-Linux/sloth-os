@@ -15,6 +15,8 @@ apps go there too. "back" brings everything home again.
                                    drive are deleted too
   app-storage games-drive <mount point> <uid>   a drive for Steam games (Sloth Center -> Games): mounted at every
                                    start (/etc/fstab, as for the apps), a SteamLibrary folder on it owned by the account
+  app-storage adopt                a move done by hand earlier (bind mounts in /etc/fstab) becomes this script's own,
+                                   with nothing copied
   app-storage prune                accounts deleted since: their mounts, units and copies go (a .path unit runs it
                                    when /etc/passwd changes)
 move, back and forget print JSON line by line: {"stage": …, "percent": …}, at the end {"ok": …, "error": …}.
@@ -617,6 +619,11 @@ def back():
                 unmount(p)                     # 2. the mount goes, the copy home takes the empty folder's place
                 if where.is_dir() and not any(where.iterdir()):
                     where.rmdir()
+                elif where.is_dir():           # a move taken over (adopt): what was left under it by hand stays
+                    aside = where.with_name(where.name + ".before-sloth-os")
+                    if aside.exists():
+                        delete_tree(aside)
+                    os.rename(where, aside)
                 os.rename(new, where)
                 state["parts"] = [q for q in state["parts"] if q["where"] != p["where"]]
                 save_state(state)
@@ -652,6 +659,93 @@ def forget(delete_copies=False):
     STATE.unlink(missing_ok=True)
     run(["systemctl", "daemon-reload"], check=False)
     return {"ok": True}
+
+
+def _fstab_field(text):
+    return re.sub(r"\\([0-7]{3})", lambda m: chr(int(m.group(1), 8)), text)   # \040 is a space
+
+
+class UnderMount:
+    """The folder under a mount point, as it is on the system disk: its parent bound elsewhere, not recursively
+    (so the mount on top is not there)."""
+
+    def __init__(self, where):
+        self.where = Path(where)
+        self.view = Path("/run") / f"sloth-os-under-{os.getpid()}"
+
+    def __enter__(self):
+        self.view.mkdir(mode=0o700)
+        run(["mount", "--bind", "--make-private", str(self.where.parent), str(self.view)])
+        return self.view / self.where.name
+
+    def __exit__(self, *exc):
+        run(["umount", str(self.view)], check=False)
+        try:
+            self.view.rmdir()
+        except OSError:
+            pass
+        return False
+
+
+def adopt():
+    """A move done by hand earlier (bind mounts in /etc/fstab onto the apps' folders) becomes app-storage's own:
+    a mount unit per folder instead of its /etc/fstab line, and the state. Nothing is copied or unmounted: the apps
+    stay where they are, and "back", a missing drive and deleted accounts work as after "move". The folder under a
+    mount is locked only if it is empty (what was left in it by hand stays)."""
+    if load_state().get("parts"):
+        raise Failure("failed", "already set up")
+    stage("checking", 0)
+    lines = FSTAB.read_text(encoding="utf-8").splitlines(keepends=True)
+    known = {p["where"]: p for p in parts("/nonexistent")}
+    found = []                                  # (fstab line index, the folder on the drive, the part)
+    for i, line in enumerate(lines):
+        f = line.split()
+        if len(f) < 4 or f[0].startswith("#") or "bind" not in f[3].split(","):
+            continue
+        where = os.path.realpath(_fstab_field(f[1]))
+        if where in known and not any(p["where"] == where for _i, _s, p in found):
+            found.append((i, os.path.realpath(_fstab_field(f[0])), dict(known[where])))
+    if not found:
+        raise Failure("failed", "no bind mounts of the apps' folders in /etc/fstab")
+    for _i, src, p in found:
+        if not is_mounted(p["where"]) or not os.path.isdir(src):
+            raise Failure("drive-missing", p["where"])
+    tops = {run(["findmnt", "-n", "-o", "TARGET", "-T", src]).stdout.strip() for _i, src, _p in found}
+    if len(tops) != 1:
+        raise Failure("failed", "the folders are on more than one drive")
+    target = make_permanent(check_target(tops.pop()))
+    name = run(["findmnt", "-n", "-o", "LABEL", "--mountpoint", target], check=False,
+               timeout=10).stdout.strip() or Path(target).name
+    backup = FSTAB.with_name("fstab.before-sloth-os")
+    if not backup.exists():
+        shutil.copy2(FSTAB, backup)
+    adopted = []
+    try:
+        for _i, src, p in found:
+            p["what"] = src
+            with UnderMount(p["where"]) as under:
+                p["mode"] = os.lstat(under).st_mode & 0o7777
+                if not any(under.iterdir()):
+                    lock_under(p, under)
+            p["unit"] = write_unit(p, target)
+            adopted.append(p)
+        drop = {i for i, _s, _p in found}
+        tmp = FSTAB.with_name("fstab.sloth-tmp")
+        tmp.write_text("".join(line for i, line in enumerate(lines) if i not in drop), encoding="utf-8")
+        shutil.copymode(FSTAB, tmp)
+        tmp.replace(FSTAB)
+        run(["restorecon", str(FSTAB)], check=False)
+    except Exception:
+        for p in adopted:                      # the mounts themselves were never touched
+            (UNIT_DIR / p["unit"]).unlink(missing_ok=True)
+        raise
+    # the units take over the mounts that are there (same names as the ones made from /etc/fstab)
+    run(["systemctl", "daemon-reload"])
+    for p in adopted:
+        run(["systemctl", "enable", p["unit"]])
+    save_state({"target": target, "root": f"{target}/{DIR_NAME}", "name": name, "parts": adopted})
+    settle(load_state())
+    return {"ok": True, "adopted": len(adopted)}
 
 
 def games_drive(target, uid):
@@ -736,6 +830,8 @@ def main(argv):
             result = forget()
         elif op == "reset" and not args:
             result = forget(delete_copies=True)
+        elif op == "adopt" and not args:
+            result = adopt()
         elif op == "prune" and not args:
             result = prune()
         elif op == "games-drive" and len(args) == 2 and args[0].startswith("/") and args[1].isdigit():

@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam lu dopre",
   "Close Steam first: it would undo the change while running.": "Siere prime Steam: intant che al va al disfarès il cambiament.",
   "Couldn't prepare the drive.": "No si è rivâts a prontâ il disc.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Fat. Cuant che tu instalis un zûc, Steam al propon ancje {drive}, e i zûcs a puedin lâ li."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Fat. Cuant che tu instalis un zûc, Steam al propon ancje {drive}, e i zûcs a puedin lâ li.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Fat. Cumò Sloth Center si cure des aplicazions su {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center nol è rivât a cjapâle sù, duncje dut al è restât come prime.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Su {drive}, spostadis li a man prime. Sloth Center al pues cjapâle sù: alore al pues tornâ a puartâ indaûr lis aplicazions, ti dîs cuant che il disc al mancje e al nete dopo dai account eliminâts. Lis aplicazions a restin dulà che a son.",
+  "Take it over": "Cjapile sù"
 }

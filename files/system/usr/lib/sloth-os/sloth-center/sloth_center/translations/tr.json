@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam kullanıyor",
   "Close Steam first: it would undo the change while running.": "Önce Steam'i kapatın: açıkken değişikliği geri alır.",
   "Couldn't prepare the drive.": "Sürücü hazırlanamadı.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Tamam. Bir oyun kurarken Steam {drive} sürücüsünü de önerir ve oyunlar oraya taşınabilir."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Tamam. Bir oyun kurarken Steam {drive} sürücüsünü de önerir ve oyunlar oraya taşınabilir.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Tamam. Artık {drive} üzerindeki uygulamalarla Sloth Center ilgileniyor.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center devralamadı, bu yüzden her şey olduğu gibi kaldı.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} üzerinde, daha önce elle taşınmış. Sloth Center bunu devralabilir: o zaman uygulamaları geri getirebilir, sürücü eksikse haber verir ve silinen hesaplardan kalanları temizler. Uygulamalar olduğu yerde kalır.",
+  "Take it over": "Devral"
 }

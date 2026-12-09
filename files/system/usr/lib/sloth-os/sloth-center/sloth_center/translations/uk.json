@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam використовує його",
   "Close Steam first: it would undo the change while running.": "Спершу закрийте Steam: поки він працює, він скасує зміну.",
   "Couldn't prepare the drive.": "Не вдалося підготувати диск.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Готово. Під час встановлення гри Steam запропонує й {drive}, а ігри можна перенести туди."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Готово. Під час встановлення гри Steam запропонує й {drive}, а ігри можна перенести туди.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Готово. Тепер Sloth Center дбає про застосунки на {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center не зміг перейняти це, тому все лишилося як було.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "На {drive}, перенесені туди вручну раніше. Sloth Center може перейняти це: тоді він зможе повернути застосунки, повідомить, якщо диска немає, і прибере після видалених облікових записів. Застосунки лишаються на місці.",
+  "Take it over": "Перейняти"
 }

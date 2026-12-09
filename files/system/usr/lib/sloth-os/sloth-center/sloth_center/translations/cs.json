@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam ho používá",
   "Close Steam first: it would undo the change while running.": "Nejdřív zavřete Steam: za běhu by změnu vrátil.",
   "Couldn't prepare the drive.": "Disk se nepodařilo připravit.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Hotovo. Při instalaci hry Steam nabídne i {drive} a hry se tam mohou přesunout."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Hotovo. Při instalaci hry Steam nabídne i {drive} a hry se tam mohou přesunout.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Hotovo. O aplikace na {drive} se teď stará Sloth Center.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center to nedokázal převzít, takže vše zůstalo, jak bylo.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Na {drive}, dříve tam přesunuto ručně. Sloth Center to může převzít: pak umí aplikace vrátit zpět, upozorní, když disk chybí, a uklidí po smazaných účtech. Aplikace zůstanou, kde jsou.",
+  "Take it over": "Převzít"
 }

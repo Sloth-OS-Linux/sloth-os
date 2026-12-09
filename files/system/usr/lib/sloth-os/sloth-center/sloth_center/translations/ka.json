@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam მას იყენებს",
   "Close Steam first: it would undo the change while running.": "ჯერ დახურეთ Steam: გაშვებული ცვლილებას გააუქმებდა.",
   "Couldn't prepare the drive.": "დისკის მომზადება ვერ მოხერხდა.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "მზადაა. თამაშის დაყენებისას Steam {drive}-საც შემოგთავაზებთ, და თამაშები იქ გადავა."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "მზადაა. თამაშის დაყენებისას Steam {drive}-საც შემოგთავაზებთ, და თამაშები იქ გადავა.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "მზადაა. ახლა {drive}-ზე არსებულ აპებზე Sloth Center ზრუნავს.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center-მა ვერ გადაიბარა, ამიტომ ყველაფერი ისე დარჩა, როგორც იყო.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}-ზე, ადრე ხელით გადატანილი. Sloth Center-ს შეუძლია მისი გადაბარება: მაშინ შეძლებს აპების დაბრუნებას, შეგატყობინებთ, თუ დისკი აკლია, და წაშლილი ანგარიშების შემდეგ დაალაგებს. აპები იქვე რჩება.",
+  "Take it over": "გადაბარება"
 }

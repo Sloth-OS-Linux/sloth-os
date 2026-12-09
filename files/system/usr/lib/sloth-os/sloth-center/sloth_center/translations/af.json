@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam gebruik dit",
   "Close Steam first: it would undo the change while running.": "Maak Steam eers toe: terwyl dit loop, sal dit die verandering ongedaan maak.",
   "Couldn't prepare the drive.": "Kon nie die skyf voorberei nie.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klaar. Wanneer jy 'n speletjie installeer, bied Steam ook {drive} aan, en speletjies kan soontoe skuif."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klaar. Wanneer jy 'n speletjie installeer, bied Steam ook {drive} aan, en speletjies kan soontoe skuif.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Klaar. Sloth Center sorg nou vir die toepassings op {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center kon dit nie oorneem nie, so alles het gebly soos dit was.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Op {drive}, vroeër met die hand soontoe geskuif. Sloth Center kan dit oorneem: dan kan dit die toepassings terugbring, sê vir jou wanneer die skyf ontbreek en ruim op ná geskrapte rekeninge. Die toepassings bly waar hulle is.",
+  "Take it over": "Neem dit oor"
 }

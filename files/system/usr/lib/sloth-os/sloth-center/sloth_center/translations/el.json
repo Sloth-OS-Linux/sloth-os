@@ -1416,5 +1416,9 @@
   "Steam uses it": "Το Steam τον χρησιμοποιεί",
   "Close Steam first: it would undo the change while running.": "Κλείστε πρώτα το Steam: όσο τρέχει θα αναιρούσε την αλλαγή.",
   "Couldn't prepare the drive.": "Δεν ήταν δυνατή η προετοιμασία του δίσκου.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Έτοιμο. Όταν εγκαθιστάτε παιχνίδι, το Steam προτείνει και το {drive}, και τα παιχνίδια μπορούν να μεταφερθούν εκεί."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Έτοιμο. Όταν εγκαθιστάτε παιχνίδι, το Steam προτείνει και το {drive}, και τα παιχνίδια μπορούν να μεταφερθούν εκεί.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Έτοιμο. Το Sloth Center φροντίζει τώρα τις εφαρμογές στο {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Το Sloth Center δεν μπόρεσε να το αναλάβει, οπότε όλα έμειναν όπως ήταν.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Στο {drive}, μεταφερμένες εκεί με το χέρι παλαιότερα. Το Sloth Center μπορεί να το αναλάβει: τότε μπορεί να φέρει πίσω τις εφαρμογές, σας λέει όταν λείπει ο δίσκος και καθαρίζει μετά από διαγραμμένους λογαριασμούς. Οι εφαρμογές μένουν εκεί που είναι.",
+  "Take it over": "Ανάληψη"
 }

@@ -1416,5 +1416,9 @@
   "Steam uses it": "Steam go używa",
   "Close Steam first: it would undo the change while running.": "Najpierw zamknij Steam: działając, cofnąłby zmianę.",
   "Couldn't prepare the drive.": "Nie udało się przygotować dysku.",
-  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Gotowe. Przy instalacji gry Steam zaproponuje też {drive}, a gry mogą się tam przenieść."
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Gotowe. Przy instalacji gry Steam zaproponuje też {drive}, a gry mogą się tam przenieść.",
+  "Done. Sloth Center looks after the apps on {drive} now.": "Gotowe. Sloth Center dba teraz o aplikacje na {drive}.",
+  "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center nie zdołał tego przejąć, więc wszystko zostało jak było.",
+  "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Na {drive}, przeniesione tam wcześniej ręcznie. Sloth Center może to przejąć: wtedy potrafi przenieść aplikacje z powrotem, powie, gdy dysku brakuje, i posprząta po usuniętych kontach. Aplikacje zostają tam, gdzie są.",
+  "Take it over": "Przejmij"
 }
