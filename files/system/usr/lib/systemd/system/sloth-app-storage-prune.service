@@ -1,0 +1,13 @@
+[Unit]
+Description=Sloth OS: apps on another drive, tidying up after deleted accounts
+# Only when the apps were moved to another drive (Sloth Center -> Disks -> Where apps are stored)
+ConditionPathExists=/etc/sloth-os/app-storage.json
+
+[Service]
+Type=oneshot
+# A deleted account's mount units, and its apps' copy on the other drive, go too
+ExecStart=/usr/libexec/sloth-os/app-storage prune
+
+[Install]
+# at startup too: an account may have been deleted while this did not watch (e.g. before an update)
+WantedBy=multi-user.target

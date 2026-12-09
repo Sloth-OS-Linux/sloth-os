@@ -61,6 +61,7 @@ Kirigami.ScrollablePage {
             onTriggered: {
                 disks.refresh()
                 sharing.refresh()
+                appStorage.refresh()
             }
         }
     ]
@@ -240,7 +241,7 @@ Kirigami.ScrollablePage {
                     Layout.fillWidth: true
                     visible: appStorageCard.mode === "moved" && (appStorageCard.info.pending || []).length > 0 && !appStorage.busy
                     type: Kirigami.MessageType.Information
-                    text: L.tf("The apps of these accounts are still on the system disk: {names}", { names: (appStorageCard.info.pending || []).join(", ") })
+                    text: L.tf("The apps of these accounts are still on the system disk: {names}", { names: (appStorageCard.info.pendingNames || []).join(", ") })
                     actions: Kirigami.Action {
                         text: L.t("Move them too")
                         icon.name: "go-next"
@@ -284,13 +285,25 @@ Kirigami.ScrollablePage {
         // Choosing the drive
         Kirigami.Dialog {
             id: moveAppsDialog
+            padding: Kirigami.Units.largeSpacing
             title: L.t("Move apps to another drive")
             preferredWidth: Kirigami.Units.gridUnit * 30
             standardButtons: Kirigami.Dialog.NoButton
             property string chosen: ""
-            onOpened: {
+            // the first drive with enough room, unless the chosen one is still in the list
+            function pick() {
                 var t = (appStorageCard.info.targets || []).filter(d => d.enough)
-                chosen = t.length > 0 ? t[0].path : ""
+                if (!t.some(d => d.path === chosen))
+                    chosen = t.length > 0 ? t[0].path : ""
+            }
+            onOpened: {
+                pick()
+                appStorage.refresh()     // a drive just opened in the file manager shows up too
+            }
+            Connections {
+                target: appStorage
+                enabled: moveAppsDialog.opened
+                function onChanged() { moveAppsDialog.pick() }
             }
             customFooterActions: [
                 Kirigami.Action {
@@ -312,6 +325,7 @@ Kirigami.ScrollablePage {
                 spacing: Kirigami.Units.largeSpacing
                 QQC2.Label {
                     Layout.fillWidth: true
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 28
                     wrapMode: Text.Wrap
                     text: L.t("The apps, their settings and data go to the drive you choose, for every account on this computer. While they move, apps can't be used; big apps can take a while.")
                 }
@@ -336,8 +350,13 @@ Kirigami.ScrollablePage {
             property string action: ""     // move (to target), rest (the accounts still on the system disk), back
             property string target: ""
             title: L.t("Close the open apps first")
-            subtitle: L.tf("These are open now: {apps}. Close them, or let Sloth Center close them (unsaved work in them is lost).",
-                           { apps: appStorage.runningApps.join(", ") })
+            // own Label instead of subtitle: subtitle does not wrap, it makes the dialog as wide as the sentence
+            QQC2.Label {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                wrapMode: Text.Wrap
+                text: L.tf("These are open now: {apps}. Close them, or let Sloth Center close them (unsaved work in them is lost).",
+                                  { apps: appStorage.runningApps.join(", ") })
+            }
             standardButtons: Kirigami.Dialog.NoButton
             customFooterActions: [
                 Kirigami.Action {
@@ -360,7 +379,12 @@ Kirigami.ScrollablePage {
         Kirigami.PromptDialog {
             id: moveBackDialog
             title: L.t("Move the apps back to the system disk?")
-            subtitle: L.t("The apps, their settings and data come back to the system disk, for every account. It needs as much free space there as they take on the other drive.")
+            // own Label instead of subtitle: subtitle does not wrap, it makes the dialog as wide as the sentence
+            QQC2.Label {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                wrapMode: Text.Wrap
+                text: L.t("The apps, their settings and data come back to the system disk, for every account. It needs as much free space there as they take on the other drive.")
+            }
             standardButtons: Kirigami.Dialog.NoButton
             customFooterActions: [
                 Kirigami.Action {
@@ -382,7 +406,12 @@ Kirigami.ScrollablePage {
         Kirigami.PromptDialog {
             id: forgetDialog
             title: L.t("Forget the drive with the apps?")
-            subtitle: L.t("Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.")
+            // own Label instead of subtitle: subtitle does not wrap, it makes the dialog as wide as the sentence
+            QQC2.Label {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                wrapMode: Text.Wrap
+                text: L.t("Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.")
+            }
             standardButtons: Kirigami.Dialog.NoButton
             customFooterActions: [
                 Kirigami.Action {
@@ -820,9 +849,14 @@ Kirigami.ScrollablePage {
             property string name: ""
             property bool thenAdd: false   // opened by "Add a share": the folder is chosen next
             title: L.t("You're on a public network")
-            subtitle: L.tf("{name} is a public network, for example in a café or a hotel. If you share folders here, everyone on this network can try to open them. From now on, sharing stays allowed on this network; you can change it any time in {where}.",
-                           { name: publicNetworkDialog.name,
-                             where: L.t("Sloth Center") + " → " + L.t("Disks") + " → " + L.t("Networks") })
+            // own Label instead of subtitle: subtitle does not wrap, it makes the dialog as wide as the sentence
+            QQC2.Label {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 26
+                wrapMode: Text.Wrap
+                text: L.tf("{name} is a public network, for example in a café or a hotel. If you share folders here, everyone on this network can try to open them. From now on, sharing stays allowed on this network; you can change it any time in {where}.",
+                                  { name: publicNetworkDialog.name,
+                                    where: L.t("Sloth Center") + " → " + L.t("Disks") + " → " + L.t("Networks") })
+            }
             standardButtons: Kirigami.Dialog.NoButton
             customFooterActions: [
                 Kirigami.Action {
@@ -849,6 +883,7 @@ Kirigami.ScrollablePage {
 
         Kirigami.Dialog {
             id: shareDialog
+            padding: Kirigami.Units.largeSpacing
             title: L.t("Share a folder")
             preferredWidth: Kirigami.Units.gridUnit * 30
             standardButtons: Kirigami.Dialog.NoButton

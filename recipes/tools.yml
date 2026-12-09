@@ -63,6 +63,9 @@ modules:
         - sloth-screen-time.service   # parental controls: a child's screen time (does nothing without a child)
         - sloth-family-web.service    # parental controls: the web filter (does nothing without a child who has it)
         - sloth-guest-reset.service   # the guest account starts empty (does nothing without one)
+        # apps on another drive (Sloth Center → Disks): a deleted account's mounts and copies go too
+        - sloth-app-storage-prune.path
+        - sloth-app-storage-prune.service
     user:
       enabled:
         - sloth-github-bundle-update.timer   # daily update of the apps installed as GitHub packages (e.g. ArtCraft)

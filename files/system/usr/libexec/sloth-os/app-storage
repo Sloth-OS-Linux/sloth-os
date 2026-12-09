@@ -13,13 +13,18 @@ apps go there too. "back" brings everything home again.
                                    (the apps that were on it have to be installed again)
   app-storage reset                "Remove everything" (factory-reset): like forget, and the copies on the other
                                    drive are deleted too
+  app-storage prune                accounts deleted since: their mounts, units and copies go (a .path unit runs it
+                                   when /etc/passwd changes)
 move, back and forget print JSON line by line: {"stage": …, "percent": …}, at the end {"ok": …, "error": …}.
 
 Safety:
   - nothing is deleted before its copy is in place, mounted and checked (the same apps are listed as before);
     on any error the parts already switched go back, and the copy on the other drive is removed;
-  - the folder left under a mount point is empty and made immutable (chattr +i): if the other drive is missing at
-    startup, an app can't be installed into the hidden, wrong place, and Sloth Center says what is wrong;
+  - the folder left under a mount point is empty and locked: /var/lib/flatpak immutable (chattr +i), an account's
+    folders owned by root, read-only. If the other drive is missing at startup, an app can't be installed into the
+    hidden, wrong place, and Sloth Center says what is wrong;
+  - an account's folders are mounted only while it is signed in (the units are part of its user@<uid>.service): so
+    deleting the account (Accounts, KDE) finds an ordinary home folder, and "prune" then removes the rest;
   - only an internal drive with a Linux file system that is mounted at every start (/etc/fstab) is accepted; a
     drive mounted by the file manager (/run/media) gets an /etc/fstab line first, under /var/mnt;
   - every account's apps go (not the guest account, which is emptied at every sign-out); accounts made later keep
@@ -27,6 +32,7 @@ Safety:
 The state: /etc/sloth-os/app-storage.json (everyone may read it). factory-reset keeps it in "keep" mode and runs
 "reset" in "all" mode.
 """
+import fcntl
 import json
 import os
 import pwd
@@ -48,6 +54,7 @@ MOUNT_ROOTS = ("/var/mnt/", "/run/media/")
 MARGIN = 2 * 1024 ** 3                # this much stays free on the drive the apps go to
 # While the apps move, nothing may change them: the system helper (installs from Discover), the automatic updates
 SERVICES = ("flatpak-system-helper.service", "flatpak-system-update.service", "system-flatpak-setup.service")
+LOCK = "/run/sloth-os-app-storage.lock"  # one run at a time (prune may start while a move runs)
 UNIT_MARK = "# Sloth OS: apps on another drive (/usr/libexec/sloth-os/app-storage). Sloth Center -> Disks.\n"
 
 
@@ -115,9 +122,10 @@ def accounts():
 def parts(root):
     """Every folder that goes, with its copy's place on the other drive: [{"where", "what", "user"}]."""
     items = [{"where": "/var/lib/flatpak", "what": f"{root}/system", "user": ""}]
-    for name, _uid, _gid, home in accounts():
-        items.append({"where": f"{home}/.local/share/flatpak", "what": f"{root}/users/{name}/flatpak", "user": name})
-        items.append({"where": f"{home}/.var/app", "what": f"{root}/users/{name}/app-data", "user": name})
+    for name, uid, _gid, home in accounts():
+        items.append({"where": f"{home}/.local/share/flatpak", "what": f"{root}/users/{name}/flatpak", "user": name,
+                      "uid": uid})
+        items.append({"where": f"{home}/.var/app", "what": f"{root}/users/{name}/app-data", "user": name, "uid": uid})
     return items
 
 
@@ -313,26 +321,49 @@ def immutable(path, on):
 
 
 def write_unit(part, target):
+    """The part's mount unit. /var/lib/flatpak: at every start. An account's folders: while it is signed in (part of
+    its user@<uid>.service, mounted before it starts), so its home folder is an ordinary one when the account is
+    deleted."""
     unit = unit_name(part["where"])
+    if part.get("user"):
+        user_unit = f"user@{int(part['uid'])}.service"
+        # JobTimeoutSec: if the drive is gone, signing in waits for it 20 s at most
+        when, wanted_by = f"Before={user_unit}\nPartOf={user_unit}\nJobTimeoutSec=20s\n", user_unit
+    else:
+        when, wanted_by = "Before=flatpak-system-helper.service\n", "local-fs.target"
     (UNIT_DIR / unit).write_text(
         UNIT_MARK +
         "[Unit]\n"
         f"Description=Apps on another drive: {part['where']}\n"
         f"RequiresMountsFor={target}\n"
-        "Before=flatpak-system-helper.service\n\n"
+        f"{when}\n"
         "[Mount]\n"
         f"What={part['what']}\n"
         f"Where={part['where']}\n"
         "Type=none\n"
-        "Options=bind\n\n"
+        # nofail: the start does not wait for the drive (it would wait up to 90 s if it is gone); the folder under
+        # the mount is empty and locked meanwhile, so nothing is written onto the system disk instead.
+        "Options=bind,nofail\n\n"
         "[Install]\n"
-        "WantedBy=local-fs.target\n", encoding="utf-8")
+        f"WantedBy={wanted_by}\n", encoding="utf-8")
     run(["restorecon", str(UNIT_DIR / unit)], check=False)
     return unit
 
 
+def lock_under(part, where):
+    """The empty folder under a mount point: nothing can be written into it while the drive is missing.
+    /var/lib/flatpak: immutable. An account's folder: owned by root, read-only (immutable would stop deleting the
+    account: userdel could not remove it)."""
+    if part.get("user"):
+        os.chown(where, 0, 0)
+        os.chmod(where, 0o555)
+    else:
+        immutable(where, True)
+
+
 def unmount(part):
-    """Stops a part's bind mount and deletes its unit; the folder under it becomes an ordinary one again."""
+    """Stops a part's bind mount and deletes its unit; the folder under it becomes an ordinary one again (the
+    account's own, as it was)."""
     unit = part.get("unit") or unit_name(part["where"])
     run(["systemctl", "disable", "--now", unit], check=False)
     (UNIT_DIR / unit).unlink(missing_ok=True)
@@ -342,6 +373,32 @@ def unmount(part):
     if is_mounted(part["where"]):
         run(["umount", "--lazy", part["where"]])
     immutable(part["where"], False)
+    if part.get("user") and os.path.isdir(part["where"]):
+        try:
+            pw = pwd.getpwnam(part["user"])
+            os.chown(part["where"], pw.pw_uid, pw.pw_gid)
+            os.chmod(part["where"], part.get("mode", 0o700))
+        except (KeyError, OSError):
+            pass                               # the account is gone: prune removes the folder
+
+
+def mount_all(state):
+    """Every part mounted (an account's folders are mounted only while it is signed in): before "back" and "move",
+    which read them. Raises drive-missing if one does not come up."""
+    for p in state.get("parts", []):
+        if not is_mounted(p["where"]):
+            run(["systemctl", "start", p.get("unit") or unit_name(p["where"])], check=False, timeout=60)
+    if any(not is_mounted(p["where"]) for p in state.get("parts", [])):
+        raise Failure("drive-missing")
+
+
+def settle(state):
+    """The folders of the accounts not signed in are unmounted again (they come back at their next sign-in)."""
+    for p in state.get("parts", []):
+        if p.get("user") and is_mounted(p["where"]):
+            r = run(["systemctl", "is-active", f"user@{int(p['uid'])}.service"], check=False)
+            if r.stdout.strip() in ("inactive", "failed"):
+                run(["systemctl", "stop", p.get("unit") or unit_name(p["where"])], check=False)
 
 
 def switch(part, target):
@@ -353,7 +410,8 @@ def switch(part, target):
     try:
         where.mkdir()
         same_attrs(old, where)
-        immutable(where, True)
+        part["mode"] = os.lstat(old).st_mode & 0o7777       # unmount() gives it back
+        lock_under(part, where)
         part["unit"] = write_unit(part, target)
         run(["systemctl", "daemon-reload"])
         run(["systemctl", "enable", "--now", part["unit"]])
@@ -423,6 +481,8 @@ def move(target):
     if state.get("parts") and os.path.realpath(state.get("target", "")) != os.path.realpath(fs["target"]):
         raise Failure("elsewhere", state.get("target", ""))     # the rest goes where the others are
     target = make_permanent(fs)
+    if state.get("parts"):
+        mount_all(state)                        # the accounts moved earlier: their apps are compared below too
     root = f"{target}/{DIR_NAME}"
     done_parts = {p["where"] for p in state.get("parts", [])}
     todo = [p for p in parts(root) if p["where"] not in done_parts]
@@ -451,6 +511,9 @@ def move(target):
             os.chmod(d, 0o700)
         switched = []
         try:
+            # the drive's name, for Sloth Center when the drive is missing (its label can't be read then)
+            name = run(["findmnt", "-n", "-o", "LABEL", "--mountpoint", target], check=False,
+                       timeout=10).stdout.strip() or Path(target).name
             done = 0
             for p in todo:                     # 1. the big copy, while the apps are where they were
                 done += rsync(p["where"], p["what"], done, total, 2, 85)
@@ -463,7 +526,8 @@ def move(target):
                 same_attrs(p["where"], p["what"])
                 switch(p, target)
                 switched.append(p)
-                state = {"target": target, "root": root, "parts": load_state().get("parts", []) + [p]}
+                state = {"target": target, "root": root, "name": name,
+                         "parts": load_state().get("parts", []) + [p]}
                 save_state(state)
                 stage("switching", 86 + 8 * (i + 1) / len(todo))
             stage("verifying", 95)
@@ -488,6 +552,7 @@ def move(target):
     stage("freeing", 97)
     for p in switched:                         # 3. only now: the originals go, the space is free
         delete_tree(Path(p["where"]).with_name(Path(p["where"]).name + OLD))
+    settle(load_state())
     return {"ok": True, "moved": len(switched)}
 
 
@@ -524,8 +589,7 @@ def back():
     todo = state.get("parts", [])
     if not todo:
         return {"ok": True, "moved": 0}
-    if any(not is_mounted(p["where"]) for p in todo):
-        raise Failure("drive-missing")
+    mount_all(state)                           # also the folders of the accounts not signed in now
     total = du([p["what"] for p in todo])
     if shutil.disk_usage("/var").free < total + MARGIN:
         raise Failure("no-space-home", str(total + MARGIN))
@@ -587,11 +651,60 @@ def forget(delete_copies=False):
     return {"ok": True}
 
 
+def account_exists(name):
+    try:
+        pwd.getpwnam(name)
+        return True
+    except KeyError:
+        return False
+
+
+def prune():
+    """The accounts deleted since the move (or deleted and made again with the same name): their mount units go,
+    and their apps' copy on the other drive. Their home folder is already gone (userdel)."""
+    state = load_state()
+    keep, gone = [], []
+    for p in state.get("parts", []):
+        if p.get("user"):
+            try:
+                pw = pwd.getpwnam(p["user"])
+            except KeyError:
+                pw = None
+            if pw is None or ("uid" in p and pw.pw_uid != p["uid"]):
+                gone.append(p)
+                continue
+        keep.append(p)
+    if not gone:
+        return {"ok": True, "pruned": 0}
+    for p in gone:
+        unmount(p)
+        if os.path.isdir(p["what"]) and not is_mounted(p["what"]):
+            shutil.rmtree(p["what"], ignore_errors=True)
+        try:
+            os.rmdir(Path(p["what"]).parent)    # users/<name>, when both of its folders are gone
+        except OSError:
+            pass
+        # what userdel could not remove: empty folders only (rmdir), up to the home folder; not when an account of
+        # the same name was made again (those are its folders now)
+        d = Path(p["where"])
+        while not account_exists(p["user"]) and str(d).startswith("/var/home/") and d != Path("/var/home"):
+            try:
+                d.rmdir()
+            except OSError:
+                break
+            d = d.parent
+    state["parts"] = keep
+    save_state(state)
+    return {"ok": True, "pruned": len(gone)}
+
+
 def main(argv):
     if os.geteuid() != 0:
         out(ok=False, error="root needed")
         return 1
     op, args = (argv[0], argv[1:]) if argv else ("", [])
+    lock = open(LOCK, "a")                     # noqa: SIM115 (held until the end)
+    fcntl.flock(lock, fcntl.LOCK_EX)
     try:
         recover()
         if op == "move" and len(args) == 1 and args[0].startswith("/"):
@@ -602,6 +715,8 @@ def main(argv):
             result = forget()
         elif op == "reset" and not args:
             result = forget(delete_copies=True)
+        elif op == "prune" and not args:
+            result = prune()
         else:
             out(ok=False, error="unknown operation")
             return 2

@@ -1,0 +1,10 @@
+[Unit]
+Description=Sloth OS: apps on another drive, watching for deleted accounts
+
+[Path]
+# an account was added or deleted (Accounts, KDE's Users page, parental controls); prune does nothing for an added one
+PathChanged=/etc/passwd
+Unit=sloth-app-storage-prune.service
+
+[Install]
+WantedBy=multi-user.target

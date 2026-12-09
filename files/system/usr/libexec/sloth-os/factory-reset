@@ -284,6 +284,9 @@ def app_storage_keep(etc="/etc"):
         unit = part.get("unit") if isinstance(part, dict) else None
         if isinstance(unit, str) and re.fullmatch(r"[\w\\.-]+\.mount", unit):
             keep.update({f"systemd/system/{unit}", f"systemd/system/local-fs.target.wants/{unit}"})
+            uid = part.get("uid")
+            if isinstance(uid, int):           # an account's folders: mounted while it is signed in
+                keep.add(f"systemd/system/user@{uid}.service.wants/{unit}")
     return keep
 
 

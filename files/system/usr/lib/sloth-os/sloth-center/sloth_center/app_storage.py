@@ -110,6 +110,14 @@ def _accounts():
                   and os.path.realpath(pw.pw_dir).startswith("/var/home/") and os.path.isdir(pw.pw_dir))
 
 
+def _full_name(user):
+    """An account's name as the user sees it (Accounts page, login screen): the full name, or the login name."""
+    try:
+        return pwd.getpwnam(user).pw_gecos.split(",")[0].strip() or user
+    except KeyError:
+        return user
+
+
 def targets():
     """The drives the apps can go to: internal, Linux file system, not the system disk, one entry per drive
     (the /var/mnt mount point before the file manager's). [{"path", "name", "free", "freeBytes"}]"""
@@ -143,17 +151,23 @@ def targets():
 
 def status():
     """Where the apps are now. {"mode": "system" | "moved" | "missing" | "manual", "drive", "target", "pending",
-    "size", "sizeBytes", "targets"}; pending: accounts whose apps are still on the system disk (moved mode)."""
+    "pendingNames", "size", "sizeBytes", "targets"}; pending: accounts whose apps are still on the system disk (moved
+    mode), pendingNames: their full names."""
     state = load_state()
     points = _mount_points()
     result = {"drive": "", "target": "", "pending": [], "targets": []}
     if state.get("parts"):
         target = state.get("target", "")
-        result["target"], result["drive"] = target, _drive_name(target) if target in points else Path(target).name
-        mounted = all(p.get("where") in points for p in state["parts"])
-        result["mode"] = "moved" if mounted else "missing"
+        result["target"] = target
+        result["drive"] = (_drive_name(target) if target in points
+                           else state.get("name") or Path(target).name)
+        # an account's folders are mounted only while it is signed in: the system's and this account's count
+        me = pwd.getpwuid(os.getuid()).pw_name
+        mounted = all(p.get("where") in points for p in state["parts"] if p.get("user") in ("", me))
+        result["mode"] = "moved" if mounted and target in points else "missing"
         moved_users = {p.get("user") for p in state["parts"]}
         result["pending"] = [u for u in _accounts() if u not in moved_users]
+        result["pendingNames"] = [_full_name(u) for u in result["pending"]]
         result["sizeBytes"] = 0          # not shown: the system disk is what this card is about
     elif any(str(p) in points for p in (SYSTEM_DIR, *OWN_DIRS)):
         # moved by hand earlier (e.g. bind mounts in /etc/fstab): shown, left as it is

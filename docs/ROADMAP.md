@@ -28,8 +28,35 @@ Sloth Center → Disks → "Where apps are stored":
 - [x] Found on the way: Disks counted apps on another drive as the system disk's (fixed: only what is really on it),
       free space as btrfs' free blocks instead of what can be used, and a drive's main mount point was UDisks' first
       one (/boot on the system disk: no "System disk" heading; the apps' folder on the data drive: "Open" went there)
-- [ ] Tested in a VM with a second disk: move (btrfs and ext4), reboot, Discover installs onto it, move back, missing
-      drive at startup, forget, factory reset (keep)
+- [x] VM test (2026-12-09, out/vm2, `run_data.sh` with a second disk, `NODATA=1` starts it without): move to btrfs
+      (Data, in fstab) and to ext4 (Games, opened in the file manager: fstab line added), reboot (mounts up), the apps
+      run from there, Discover installs onto it (KWeather), drive missing at startup (red card, the drive's name),
+      move back, an account made later ("Move them too"). Fixed on the way:
+      - the automatic app update (ublue's flatpak-system-update: `uninstall --unused` first) deleted the runtimes of an
+        app being installed: skipped while a flatpak command or Discover runs (55-sloth-installing.conf)
+      - a missing drive held up the start 45 s (bind mounts before local-fs.target): `Options=bind,nofail`
+      - system-flatpak-setup / flatpak-add-fedora-repos failed with the drive missing: they wait for the mount and are
+        skipped without it (45-sloth-app-storage.conf)
+      - dialogs as wide as their sentence, no padding; a drive opened meanwhile not in the list; the missing drive
+        named by its folder; accounts by login name
+      - deleting an account whose apps moved (KDE Users page, AccountsService): userdel failed (code 12), the home
+        folder with the mounts stayed. Now an account's folders are mounted only while it is signed in (units
+        `Before=`/`PartOf=user@<uid>.service`, the folder under them root-owned 0555 instead of chattr +i), and
+        `sloth-app-storage-prune.path` (watches /etc/passwd) runs `app-storage prune`: a deleted account's units and
+        copy go. Prune tested (it cleaned up the account deleted before); the rest below is not tested yet
+- [ ] **NEXT (start here):** VM test of the session-bound account mounts (code done 2026-12-09, untested):
+      1. Pack: `tar czf out/vm2/upd-as.tgz -C files/system --exclude=__pycache__ usr/libexec/sloth-os
+         usr/lib/sloth-os/sloth-center usr/lib/sloth-os/common usr/lib/systemd/system`; in the VM (served from the
+         container: `http://10.0.2.2:8000/`): `rpm-ostree usroverlay`, `tar xzf … -C / --no-same-owner`, `restorecon`,
+         `systemctl daemon-reload`, `systemctl enable --now sloth-app-storage-prune.path`. Test user: test (set its password with chpasswd in the VM). Run app-storage through
+         Sloth Center or `systemd-run`, NOT from the serial debug shell: that shell is initrc_t, rsync then runs as
+         rsync_t and SELinux denies the unlabeled drive (that is why the last move failed, not a code bug)
+      2. Move back, move again: the account units must say `WantedBy=user@<uid>.service`, the folder under them
+         root:root 0555; a signed-out account's folders unmounted after the move (settle)
+      3. Sign out and in: the folders mount before the session; with the drive missing sign-in waits max 20 s
+      4. Delete a signed-out account in KDE's Users page: no error, home gone, prune removes its units and copy
+      5. Factory reset "keep" (user@<uid>.service.wants links kept), then the CI image of this commit
+      Then tick this, and the test branch can go to main with the user's OK
 
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
