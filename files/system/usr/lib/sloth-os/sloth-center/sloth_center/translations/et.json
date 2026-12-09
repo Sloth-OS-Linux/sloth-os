@@ -1406,5 +1406,8 @@
   "Move back": "Too tagasi",
   "Forget the drive with the apps?": "Kas unustada rakendustega ketas?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Ainult siis, kui see ketas on jäädavalt kadunud. Sellel olnud rakendused tuleb uuesti paigaldada ja siis lähevad need süsteemikettale.",
-  "Forget it": "Unusta"
+  "Forget it": "Unusta",
+  "The system disk is getting full": "Süsteemiketas saab täis",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Süsteemikettal on alles ainult {free}. Rakendused saavad kolida kettale {drive}, kus on rohkem ruumi: Sloth Center teeb selle sinu eest.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Süsteemikettal on alles ainult {free}. Uuendused ja uued rakendused vajavad ruumi: Sloth Center näitab, mis ruumi võtab ja mida saab eemaldada."
 }

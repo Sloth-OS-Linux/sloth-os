@@ -1406,5 +1406,8 @@
   "Move back": "Trazer de volta",
   "Forget the drive with the apps?": "Esquecer a unidade com os apps?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Só se essa unidade sumiu de vez. Os apps que estavam nela precisam ser reinstalados e então vão para o disco do sistema.",
-  "Forget it": "Esquecer"
+  "Forget it": "Esquecer",
+  "The system disk is getting full": "O disco do sistema está ficando cheio",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Restam só {free} no disco do sistema. Os apps podem ir para {drive}, que tem mais espaço: o Sloth Center faz isso para você.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Restam só {free} no disco do sistema. Atualizações e novos apps precisam de espaço: o Sloth Center mostra o que ocupa o espaço e o que pode sair."
 }

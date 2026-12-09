@@ -1406,5 +1406,8 @@
   "Move back": "되돌리기",
   "Forget the drive with the apps?": "앱이 있는 드라이브를 잊을까요?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "그 드라이브가 영영 사라진 경우에만 하세요. 그곳에 있던 앱은 다시 설치해야 하며, 그러면 시스템 디스크에 설치됩니다.",
-  "Forget it": "잊기"
+  "Forget it": "잊기",
+  "The system disk is getting full": "시스템 디스크가 가득 차고 있습니다",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "시스템 디스크에 {free}만 남았습니다. 앱을 공간이 더 많은 {drive}(으)로 옮길 수 있습니다. Sloth Center가 대신 해 드립니다.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "시스템 디스크에 {free}만 남았습니다. 업데이트와 새 앱에는 공간이 필요합니다. Sloth Center에서 무엇이 공간을 차지하는지, 무엇을 지울 수 있는지 보여 줍니다."
 }

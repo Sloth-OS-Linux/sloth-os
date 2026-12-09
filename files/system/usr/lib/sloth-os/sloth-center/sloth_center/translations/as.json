@@ -1406,5 +1406,8 @@
   "Move back": "ঘূৰাই নিয়ক",
   "Forget the drive with the apps?": "এপসমূহ থকা ড্ৰাইভটো পাহৰিব নেকি?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "কেৱল যদি সেই ড্ৰাইভটো চিৰদিনৰ বাবে নাইকিয়া হৈছে। তাত থকা এপসমূহ পুনৰ ইনষ্টল কৰিব লাগিব, তেতিয়া সেইবোৰ চিষ্টেম ডিস্কলৈ যাব।",
-  "Forget it": "পাহৰি যাওক"
+  "Forget it": "পাহৰি যাওক",
+  "The system disk is getting full": "চিষ্টেম ডিস্ক ভৰি আহিছে",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "চিষ্টেম ডিস্কত মাত্ৰ {free} বাকী আছে। এপবোৰ {drive}লৈ যাব পাৰে, তাত বেছি ঠাই আছে: Sloth Centerএ আপোনাৰ হৈ এই কাম কৰি দিয়ে।",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "চিষ্টেম ডিস্কত মাত্ৰ {free} বাকী আছে। আপডেট আৰু নতুন এপৰ বাবে ঠাই লাগে: কিহে ঠাই লৈছে আৰু কি আঁতৰাব পাৰি, Sloth Centerএ দেখুৱায়।"
 }

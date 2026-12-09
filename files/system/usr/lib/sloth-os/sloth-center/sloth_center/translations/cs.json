@@ -1406,5 +1406,8 @@
   "Move back": "Vrátit",
   "Forget the drive with the apps?": "Zapomenout jednotku s aplikacemi?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Jen pokud je ta jednotka nadobro pryč. Aplikace, které na ní byly, bude nutné znovu nainstalovat; pak půjdou na systémový disk.",
-  "Forget it": "Zapomenout"
+  "Forget it": "Zapomenout",
+  "The system disk is getting full": "Systémový disk se zaplňuje",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Na systémovém disku zbývá jen {free}. Aplikace se mohou přesunout na {drive}, kde je víc místa: Sloth Center to udělá za vás.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Na systémovém disku zbývá jen {free}. Aktualizace a nové aplikace potřebují místo: Sloth Center ukáže, co místo zabírá a co může pryč."
 }

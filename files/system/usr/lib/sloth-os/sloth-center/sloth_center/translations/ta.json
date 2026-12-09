@@ -1406,5 +1406,8 @@
   "Move back": "திரும்ப நகர்த்து",
   "Forget the drive with the apps?": "பயன்பாடுகள் உள்ள இயக்ககத்தை மறக்கவா?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "அந்த இயக்ககம் நிரந்தரமாகப் போய்விட்டால் மட்டும். அதில் இருந்த பயன்பாடுகளை மீண்டும் நிறுவ வேண்டும், பிறகு அவை கணினி வட்டுக்குச் செல்லும்.",
-  "Forget it": "மறந்துவிடு"
+  "Forget it": "மறந்துவிடு",
+  "The system disk is getting full": "கணினி வட்டு நிரம்பி வருகிறது",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "கணினி வட்டில் {free} மட்டுமே மீதம் உள்ளது. அதிக இடம் உள்ள {drive} க்கு செயலிகளை நகர்த்தலாம்: Sloth Center உங்களுக்காக அதைச் செய்யும்.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "கணினி வட்டில் {free} மட்டுமே மீதம் உள்ளது. புதுப்பிப்புகளுக்கும் புதிய செயலிகளுக்கும் இடம் தேவை: எது இடத்தைப் பிடிக்கிறது, எதை நீக்கலாம் என்பதை Sloth Center காட்டும்."
 }

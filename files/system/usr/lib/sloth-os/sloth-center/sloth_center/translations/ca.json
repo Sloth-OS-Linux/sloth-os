@@ -1406,5 +1406,8 @@
   "Move back": "Torna-les",
   "Forget the drive with the apps?": "Vols oblidar la unitat amb les aplicacions?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Només si aquesta unitat ja no hi és per sempre. Caldrà tornar a instal·lar les aplicacions que hi havia; llavors aniran al disc del sistema.",
-  "Forget it": "Oblida-la"
+  "Forget it": "Oblida-la",
+  "The system disk is getting full": "El disc del sistema s'està omplint",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Només queden {free} al disc del sistema. Les aplicacions poden passar a {drive}, que té més espai: el Sloth Center ho fa per tu.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Només queden {free} al disc del sistema. Les actualitzacions i les aplicacions noves necessiten espai: el Sloth Center mostra què ocupa l'espai i què es pot treure."
 }

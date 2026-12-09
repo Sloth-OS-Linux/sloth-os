@@ -1406,5 +1406,8 @@
   "Move back": "להחזיר",
   "Forget the drive with the apps?": "לשכוח את הכונן עם היישומים?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "רק אם הכונן הזה נעלם לתמיד. את היישומים שהיו עליו צריך להתקין מחדש, ואז הם יגיעו לכונן המערכת.",
-  "Forget it": "לשכוח"
+  "Forget it": "לשכוח",
+  "The system disk is getting full": "הדיסק של המערכת מתמלא",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "נשארו רק {free} בדיסק של המערכת. היישומים יכולים לעבור אל {drive}, שיש בו יותר מקום: Sloth Center עושה זאת בשבילך.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "נשארו רק {free} בדיסק של המערכת. עדכונים ויישומים חדשים צריכים מקום: Sloth Center מראה מה תופס את המקום ומה אפשר להסיר."
 }

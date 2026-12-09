@@ -1406,5 +1406,8 @@
   "Move back": "Adu înapoi",
   "Forget the drive with the apps?": "Uiți unitatea cu aplicațiile?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Doar dacă unitatea a dispărut definitiv. Aplicațiile care erau pe ea trebuie reinstalate, iar atunci vor merge pe discul de sistem.",
-  "Forget it": "Uit-o"
+  "Forget it": "Uit-o",
+  "The system disk is getting full": "Discul de sistem se umple",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Pe discul de sistem au mai rămas doar {free}. Aplicațiile se pot muta pe {drive}, unde e mai mult loc: Sloth Center face asta pentru tine.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Pe discul de sistem au mai rămas doar {free}. Actualizările și aplicațiile noi au nevoie de loc: Sloth Center arată ce ocupă spațiul și ce poate pleca."
 }

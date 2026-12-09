@@ -1406,5 +1406,8 @@
   "Move back": "Palauta",
   "Forget the drive with the apps?": "Unohdetaanko asema, jolla sovellukset ovat?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Vain jos asema on poissa lopullisesti. Sillä olleet sovellukset täytyy asentaa uudelleen, ja silloin ne menevät järjestelmälevylle.",
-  "Forget it": "Unohda"
+  "Forget it": "Unohda",
+  "The system disk is getting full": "Järjestelmälevy on täyttymässä",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Järjestelmälevyllä on jäljellä vain {free}. Sovellukset voivat siirtyä levylle {drive}, jossa on enemmän tilaa: Sloth Center hoitaa sen puolestasi.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Järjestelmälevyllä on jäljellä vain {free}. Päivitykset ja uudet sovellukset tarvitsevat tilaa: Sloth Center näyttää, mikä vie tilaa ja mitä voi poistaa."
 }

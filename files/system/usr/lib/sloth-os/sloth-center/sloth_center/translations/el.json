@@ -1406,5 +1406,8 @@
   "Move back": "Επιστροφή",
   "Forget the drive with the apps?": "Λήθη του δίσκου με τις εφαρμογές;",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Μόνο αν αυτός ο δίσκος χάθηκε οριστικά. Οι εφαρμογές που ήταν σε αυτόν πρέπει να εγκατασταθούν ξανά, και τότε πηγαίνουν στον δίσκο συστήματος.",
-  "Forget it": "Λήθη"
+  "Forget it": "Λήθη",
+  "The system disk is getting full": "Ο δίσκος συστήματος γεμίζει",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Στον δίσκο συστήματος έχουν μείνει μόνο {free}. Οι εφαρμογές μπορούν να μεταφερθούν στο {drive}, που έχει περισσότερο χώρο: το Sloth Center το κάνει για εσάς.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Στον δίσκο συστήματος έχουν μείνει μόνο {free}. Οι ενημερώσεις και οι νέες εφαρμογές χρειάζονται χώρο: το Sloth Center δείχνει τι πιάνει χώρο και τι μπορεί να φύγει."
 }

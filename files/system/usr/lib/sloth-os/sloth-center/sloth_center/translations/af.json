@@ -1406,5 +1406,8 @@
   "Move back": "Skuif terug",
   "Forget the drive with the apps?": "Vergeet die skyf met die toeps?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Net as daardie skyf vir altyd weg is. Die toeps wat daarop was, moet weer geïnstalleer word; dan gaan hulle na die stelselskyf.",
-  "Forget it": "Vergeet dit"
+  "Forget it": "Vergeet dit",
+  "The system disk is getting full": "Die stelselskyf word vol",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Daar is net {free} oor op die stelselskyf. Die toepassings kan na {drive} skuif, waar daar meer plek is: Sloth Center doen dit vir jou.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Daar is net {free} oor op die stelselskyf. Bywerkings en nuwe toepassings het plek nodig: Sloth Center wys wat die plek opneem en wat kan weg."
 }

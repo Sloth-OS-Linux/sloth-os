@@ -1406,5 +1406,8 @@
   "Move back": "ਵਾਪਸ ਲਿਆਓ",
   "Forget the drive with the apps?": "ਕੀ ਐਪਾਂ ਵਾਲੀ ਡਰਾਈਵ ਭੁੱਲਣੀ ਹੈ?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "ਸਿਰਫ਼ ਜੇ ਉਹ ਡਰਾਈਵ ਹਮੇਸ਼ਾ ਲਈ ਚਲੀ ਗਈ ਹੈ। ਉਸ 'ਤੇ ਮੌਜੂਦ ਐਪਾਂ ਨੂੰ ਦੁਬਾਰਾ ਇੰਸਟਾਲ ਕਰਨਾ ਪਵੇਗਾ, ਫਿਰ ਉਹ ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਜਾਣਗੀਆਂ।",
-  "Forget it": "ਭੁੱਲ ਜਾਓ"
+  "Forget it": "ਭੁੱਲ ਜਾਓ",
+  "The system disk is getting full": "ਸਿਸਟਮ ਡਿਸਕ ਭਰ ਰਹੀ ਹੈ",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਸਿਰਫ਼ {free} ਬਚੀ ਹੈ। ਐਪਾਂ {drive} 'ਤੇ ਜਾ ਸਕਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਵੱਧ ਥਾਂ ਹੈ: Sloth Center ਤੁਹਾਡੇ ਲਈ ਇਹ ਕਰ ਦਿੰਦਾ ਹੈ।",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਸਿਰਫ਼ {free} ਬਚੀ ਹੈ। ਅੱਪਡੇਟਾਂ ਅਤੇ ਨਵੀਆਂ ਐਪਾਂ ਨੂੰ ਥਾਂ ਚਾਹੀਦੀ ਹੈ: Sloth Center ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਥਾਂ ਕੌਣ ਲੈ ਰਿਹਾ ਹੈ ਅਤੇ ਕੀ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।"
 }

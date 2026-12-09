@@ -1406,5 +1406,8 @@
   "Move back": "Повернути",
   "Forget the drive with the apps?": "Забути диск із застосунками?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Лише якщо цей диск зник назавжди. Застосунки, що були на ньому, доведеться встановити знову, і тоді вони будуть на системному диску.",
-  "Forget it": "Забути"
+  "Forget it": "Забути",
+  "The system disk is getting full": "Системний диск заповнюється",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "На системному диску залишилося лише {free}. Застосунки можна перенести на {drive}, там більше місця: Sloth Center зробить це за вас.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "На системному диску залишилося лише {free}. Оновленням і новим застосункам потрібне місце: Sloth Center покаже, що займає місце і що можна прибрати."
 }

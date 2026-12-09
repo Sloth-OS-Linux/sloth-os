@@ -1406,5 +1406,8 @@
   "Move back": "移回",
   "Forget the drive with the apps?": "要忘记存放应用的驱动器吗？",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "仅当该驱动器已永久不在时才这样做。其上的应用需要重新安装，之后它们会安装到系统磁盘上。",
-  "Forget it": "忘记"
+  "Forget it": "忘记",
+  "The system disk is getting full": "系统盘空间快满了",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "系统盘只剩 {free}。应用可以移到空间更大的 {drive}：Sloth Center 会替你完成。",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "系统盘只剩 {free}。更新和新应用都需要空间：Sloth Center 会显示哪些东西占用空间、哪些可以删除。"
 }

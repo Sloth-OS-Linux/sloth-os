@@ -1406,5 +1406,8 @@
   "Move back": "Err-iten",
   "Forget the drive with the apps?": "Ad tettuḍ taḍebsit yesεan isnasen?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Kan ma yella taḍebsit-nni teruḥ i lebda. Isnasen yellan fell-as ilaq ad ttwasbeddan tikkelt nniḍen; syin ad ruḥen ɣer uḍebsi n unagraw.",
-  "Forget it": "Ttu-tt"
+  "Forget it": "Ttu-tt",
+  "The system disk is getting full": "Aḍebsi n unagraw ad yeččur",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Ɣef uḍebsi n unagraw yeqqim-d kan {free}. Isnasen zemren ad ɛeddin ɣer {drive}, anida i yella wugar n tallunt: Sloth Center ad t-yexdem i kečč.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Ɣef uḍebsi n unagraw yeqqim-d kan {free}. Ileqqman d yisnasen imaynuten ḥwaǧen tallunt: Sloth Center ad k-d-yesken acu i yeṭṭfen tallunt d wayen yezmren ad yettwakkes."
 }

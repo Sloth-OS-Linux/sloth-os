@@ -1406,5 +1406,8 @@
   "Move back": "ফিরিয়ে নিন",
   "Forget the drive with the apps?": "অ্যাপ থাকা ড্রাইভটি ভুলে যাবেন?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "শুধু যদি সেই ড্রাইভটি চিরতরে চলে গিয়ে থাকে। তাতে থাকা অ্যাপগুলো আবার ইনস্টল করতে হবে, তখন সেগুলো সিস্টেম ডিস্কে যাবে।",
-  "Forget it": "ভুলে যান"
+  "Forget it": "ভুলে যান",
+  "The system disk is getting full": "সিস্টেম ডিস্ক ভরে আসছে",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "সিস্টেম ডিস্কে মাত্র {free} বাকি আছে। অ্যাপগুলো {drive}-এ যেতে পারে, সেখানে বেশি জায়গা আছে: Sloth Center আপনার হয়ে এটা করে দেয়।",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "সিস্টেম ডিস্কে মাত্র {free} বাকি আছে। আপডেট আর নতুন অ্যাপের জায়গা দরকার: কী জায়গা নিচ্ছে আর কী সরানো যায়, Sloth Center তা দেখায়।"
 }

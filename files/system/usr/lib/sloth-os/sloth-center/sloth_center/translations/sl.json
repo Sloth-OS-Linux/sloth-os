@@ -1406,5 +1406,8 @@
   "Move back": "Vrni",
   "Forget the drive with the apps?": "Pozabim pogon z aplikacijami?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Samo če tega pogona ni več za vedno. Aplikacije, ki so bile na njem, je treba znova namestiti; takrat gredo na sistemski disk.",
-  "Forget it": "Pozabi"
+  "Forget it": "Pozabi",
+  "The system disk is getting full": "Sistemski disk se polni",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Na sistemskem disku je ostalo le še {free}. Aplikacije se lahko preselijo na {drive}, kjer je več prostora: Sloth Center to naredi namesto vas.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Na sistemskem disku je ostalo le še {free}. Posodobitve in nove aplikacije potrebujejo prostor: Sloth Center pokaže, kaj ga zaseda in kaj lahko gre."
 }

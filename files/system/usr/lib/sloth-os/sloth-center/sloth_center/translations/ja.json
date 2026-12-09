@@ -1406,5 +1406,8 @@
   "Move back": "戻す",
   "Forget the drive with the apps?": "アプリのあるドライブを登録解除しますか？",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "そのドライブが完全になくなった場合だけにしてください。そこにあったアプリは再インストールが必要で、その後はシステムディスクに入ります。",
-  "Forget it": "登録解除"
+  "Forget it": "登録解除",
+  "The system disk is getting full": "システムディスクの空きが少なくなっています",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "システムディスクの空きは残り {free} です。アプリは空きの多い {drive} に移せます。Sloth Center が代わりに行います。",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "システムディスクの空きは残り {free} です。アップデートや新しいアプリには空きが必要です。Sloth Center で、何が容量を使っているか、何を削除できるかを確認できます。"
 }

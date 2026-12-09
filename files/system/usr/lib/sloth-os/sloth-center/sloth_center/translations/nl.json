@@ -1406,5 +1406,8 @@
   "Move back": "Terugzetten",
   "Forget the drive with the apps?": "De schijf met de apps vergeten?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Alleen als die schijf voorgoed weg is. De apps die erop stonden moeten opnieuw worden geïnstalleerd; dan komen ze op de systeemschijf.",
-  "Forget it": "Vergeten"
+  "Forget it": "Vergeten",
+  "The system disk is getting full": "De systeemschijf raakt vol",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Er is nog maar {free} vrij op de systeemschijf. De apps kunnen naar {drive}, daar is meer ruimte: Sloth Center regelt het voor je.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Er is nog maar {free} vrij op de systeemschijf. Updates en nieuwe apps hebben ruimte nodig: Sloth Center laat zien wat de ruimte inneemt en wat weg kan."
 }

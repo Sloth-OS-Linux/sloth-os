@@ -1406,5 +1406,8 @@
   "Move back": "Przenieś z powrotem",
   "Forget the drive with the apps?": "Zapomnieć dysk z aplikacjami?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Tylko jeśli ten dysk zniknął na dobre. Aplikacje, które na nim były, trzeba zainstalować ponownie; wtedy trafią na dysk systemowy.",
-  "Forget it": "Zapomnij"
+  "Forget it": "Zapomnij",
+  "The system disk is getting full": "Dysk systemowy się zapełnia",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Na dysku systemowym zostało tylko {free}. Aplikacje mogą przenieść się na {drive}, gdzie jest więcej miejsca: Sloth Center zrobi to za ciebie.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Na dysku systemowym zostało tylko {free}. Aktualizacje i nowe aplikacje potrzebują miejsca: Sloth Center pokaże, co je zajmuje i co można usunąć."
 }

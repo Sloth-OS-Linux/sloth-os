@@ -1406,5 +1406,8 @@
   "Move back": "Kembalikan",
   "Forget the drive with the apps?": "Lupakan drive berisi aplikasi?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Hanya jika drive itu hilang selamanya. Aplikasi yang ada di sana harus dipasang ulang, lalu akan berada di disk sistem.",
-  "Forget it": "Lupakan"
+  "Forget it": "Lupakan",
+  "The system disk is getting full": "Disk sistem hampir penuh",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Hanya tersisa {free} di disk sistem. Aplikasi bisa dipindah ke {drive}, yang ruangnya lebih lega: Sloth Center melakukannya untuk Anda.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Hanya tersisa {free} di disk sistem. Pembaruan dan aplikasi baru butuh ruang: Sloth Center menunjukkan apa yang memakan ruang dan apa yang bisa dihapus."
 }

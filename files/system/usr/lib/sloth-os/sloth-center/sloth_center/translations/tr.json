@@ -1406,5 +1406,8 @@
   "Move back": "Geri taşı",
   "Forget the drive with the apps?": "Uygulamaların bulunduğu sürücü unutulsun mu?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Yalnızca o sürücü kalıcı olarak gittiyse. Üzerindeki uygulamaların yeniden kurulması gerekir; o zaman sistem diskine giderler.",
-  "Forget it": "Unut"
+  "Forget it": "Unut",
+  "The system disk is getting full": "Sistem diski doluyor",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sistem diskinde yalnızca {free} kaldı. Uygulamalar daha fazla yer olan {drive} sürücüsüne taşınabilir: Sloth Center bunu sizin için yapar.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistem diskinde yalnızca {free} kaldı. Güncellemeler ve yeni uygulamalar yer ister: Sloth Center yeri neyin kapladığını ve neyin silinebileceğini gösterir."
 }

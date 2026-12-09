@@ -1406,5 +1406,8 @@
   "Move back": "Torne puarte",
   "Forget the drive with the apps?": "Dismenteâ il dispositîf cun lis aplicazions?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Dome se chel dispositîf al è lât par simpri. Lis aplicazions che a jerin li a van tornadis a instalâ; alore a laran sul disc dal sisteme.",
-  "Forget it": "Dismentee"
+  "Forget it": "Dismentee",
+  "The system disk is getting full": "Il disc dal sisteme si sta jemplant",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sul disc dal sisteme a restin dome {free}. Lis aplicazions a puedin lâ su {drive}, che al à plui puest: Sloth Center lu fâs par te.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sul disc dal sisteme a restin dome {free}. I inzornaments e lis gnovis aplicazions a àn bisugne di puest: Sloth Center al mostre ce che al ocupe il puest e ce che si pues gjavâ."
 }

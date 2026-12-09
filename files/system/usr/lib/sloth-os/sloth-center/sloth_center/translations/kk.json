@@ -1406,5 +1406,8 @@
   "Move back": "Қайтару",
   "Forget the drive with the apps?": "Қолданбалар бар дискті ұмыту керек пе?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Тек бұл диск біржола жоғалса ғана. Ондағы қолданбаларды қайта орнату керек болады, сонда олар жүйелік дискке барады.",
-  "Forget it": "Ұмыту"
+  "Forget it": "Ұмыту",
+  "The system disk is getting full": "Жүйелік диск толып келеді",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Жүйелік дискіде тек {free} қалды. Қолданбаларды {drive} дискіне көшіруге болады, онда орын көбірек: Sloth Center мұны сіз үшін жасайды.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Жүйелік дискіде тек {free} қалды. Жаңартулар мен жаңа қолданбаларға орын керек: Sloth Center орынды не алып жатқанын және нені алып тастауға болатынын көрсетеді."
 }

@@ -1406,5 +1406,8 @@
   "Move back": "Grąžinti",
   "Forget the drive with the apps?": "Pamiršti diską su programomis?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Tik jei to disko nebeliko visam laikui. Jame buvusias programas reikės įdiegti iš naujo, ir tada jos bus sistemos diske.",
-  "Forget it": "Pamiršti"
+  "Forget it": "Pamiršti",
+  "The system disk is getting full": "Sistemos diskas pildosi",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sistemos diske liko tik {free}. Programos gali persikelti į {drive}, kur daugiau vietos: Sloth Center tai padarys už jus.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistemos diske liko tik {free}. Atnaujinimams ir naujoms programoms reikia vietos: Sloth Center parodo, kas užima vietą ir ką galima pašalinti."
 }

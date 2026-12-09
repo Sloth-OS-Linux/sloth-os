@@ -1406,5 +1406,8 @@
   "Move back": "დაბრუნება",
   "Forget the drive with the apps?": "დავივიწყოთ აპების დისკი?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "მხოლოდ თუ ეს დისკი სამუდამოდ გაქრა. მასზე არსებული აპები ხელახლა უნდა დაყენდეს და მაშინ სისტემურ დისკზე წავა.",
-  "Forget it": "დავიწყება"
+  "Forget it": "დავიწყება",
+  "The system disk is getting full": "სისტემური დისკი ივსება",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "სისტემურ დისკზე მხოლოდ {free} დარჩა. აპები შეიძლება გადავიდეს {drive}-ზე, სადაც მეტი ადგილია: Sloth Center ამას თქვენ ნაცვლად გააკეთებს.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "სისტემურ დისკზე მხოლოდ {free} დარჩა. განახლებებს და ახალ აპებს ადგილი სჭირდება: Sloth Center გაჩვენებთ, რა იკავებს ადგილს და რისი წაშლა შეიძლება."
 }

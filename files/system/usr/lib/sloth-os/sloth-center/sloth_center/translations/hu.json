@@ -1406,5 +1406,8 @@
   "Move back": "Visszahelyezés",
   "Forget the drive with the apps?": "Elfelejted az appokat tartalmazó meghajtót?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Csak ha az a meghajtó végleg eltűnt. A rajta lévő appokat újra kell telepíteni, és akkor a rendszerlemezre kerülnek.",
-  "Forget it": "Elfelejtés"
+  "Forget it": "Elfelejtés",
+  "The system disk is getting full": "Kezd betelni a rendszerlemez",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Már csak {free} szabad a rendszerlemezen. Az appok átkerülhetnek ide: {drive}, ott több a hely. A Sloth Center elintézi.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Már csak {free} szabad a rendszerlemezen. A frissítéseknek és az új appoknak hely kell: a Sloth Center megmutatja, mi foglalja a helyet, és mi törölhető."
 }

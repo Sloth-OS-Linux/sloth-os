@@ -1406,5 +1406,8 @@
   "Move back": "Reportar",
   "Forget the drive with the apps?": "Oblidar le unitate con le applicationes?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Solmente si iste unitate es perdite pro sempre. Le applicationes que esseva sur illo debe esser reinstallate; alora illos va al disco del systema.",
-  "Forget it": "Oblidar lo"
+  "Forget it": "Oblidar lo",
+  "The system disk is getting full": "Le disco del systema se plena",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Il resta solmente {free} sur le disco del systema. Le applicationes pote passar a {drive}, que ha plus spatio: Sloth Center lo face pro te.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Il resta solmente {free} sur le disco del systema. Le actualisationes e le nove applicationes require spatio: Sloth Center monstra lo que occupa le spatio e lo que pote partir."
 }

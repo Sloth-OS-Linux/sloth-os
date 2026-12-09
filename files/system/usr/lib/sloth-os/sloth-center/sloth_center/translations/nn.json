@@ -1406,5 +1406,8 @@
   "Move back": "Flytt tilbake",
   "Forget the drive with the apps?": "Gløyma stasjonen med appane?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Berre viss stasjonen er borte for godt. Appane som låg på han må installerast på nytt, og då hamnar dei på systemdisken.",
-  "Forget it": "Gløym han"
+  "Forget it": "Gløym han",
+  "The system disk is getting full": "Systemdisken byrjar å bli full",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Det er berre {free} att på systemdisken. Appane kan flytte til {drive}, der det er meir plass: Sloth Center gjer det for deg.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Det er berre {free} att på systemdisken. Oppdateringar og nye appar treng plass: Sloth Center viser kva som tek plass og kva som kan fjernast."
 }

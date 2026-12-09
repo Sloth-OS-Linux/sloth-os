@@ -1406,5 +1406,8 @@
   "Move back": "Devolver",
   "Forget the drive with the apps?": "¿Olvidar la unidad con las aplicaciones?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Solo si esa unidad ya no está para siempre. Habrá que volver a instalar las aplicaciones que había en ella; entonces irán al disco del sistema.",
-  "Forget it": "Olvidarla"
+  "Forget it": "Olvidarla",
+  "The system disk is getting full": "El disco del sistema se está llenando",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Solo quedan {free} en el disco del sistema. Las aplicaciones pueden pasar a {drive}, que tiene más espacio: Sloth Center lo hace por ti.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Solo quedan {free} en el disco del sistema. Las actualizaciones y las aplicaciones nuevas necesitan espacio: Sloth Center muestra qué lo ocupa y qué se puede quitar."
 }

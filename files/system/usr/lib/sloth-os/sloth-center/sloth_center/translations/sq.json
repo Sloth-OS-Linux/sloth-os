@@ -1406,5 +1406,8 @@
   "Move back": "Ktheji",
   "Forget the drive with the apps?": "Të harrohet disku me aplikacionet?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "Vetëm nëse ai disk është zhdukur përgjithmonë. Aplikacionet që ishin në të duhen instaluar sërish, dhe atëherë shkojnë në diskun e sistemit.",
-  "Forget it": "Harroje"
+  "Forget it": "Harroje",
+  "The system disk is getting full": "Disku i sistemit po mbushet",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Në diskun e sistemit kanë mbetur vetëm {free}. Aplikacionet mund të kalojnë te {drive}, ku ka më shumë vend: Sloth Center e bën për ju.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Në diskun e sistemit kanë mbetur vetëm {free}. Përditësimet dhe aplikacionet e reja kanë nevojë për vend: Sloth Center tregon çfarë e zë vendin dhe çfarë mund të hiqet."
 }

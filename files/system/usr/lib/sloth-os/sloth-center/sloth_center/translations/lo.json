@@ -1406,5 +1406,8 @@
   "Move back": "ຍ້າຍກັບ",
   "Forget the drive with the apps?": "ລືມໄດຣຟ໌ທີ່ມີແອັບບໍ?",
   "Only if that drive is gone for good. The apps that were on it have to be installed again, then they go to the system disk.": "ສະເພາະຖ້າໄດຣຟ໌ນັ້ນຫາຍໄປຕະຫຼອດ. ແອັບທີ່ຢູ່ໃນນັ້ນຕ້ອງຕິດຕັ້ງໃໝ່, ແລ້ວພວກມັນຈະໄປທີ່ດິສກ໌ລະບົບ.",
-  "Forget it": "ລືມມັນ"
+  "Forget it": "ລືມມັນ",
+  "The system disk is getting full": "ດິສກ໌ລະບົບກຳລັງຈະເຕັມ",
+  "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "ດິສກ໌ລະບົບເຫຼືອພຽງ {free}. ແອັບສາມາດຍ້າຍໄປ {drive} ທີ່ມີບ່ອນຫຼາຍກວ່າ: Sloth Center ເຮັດໃຫ້ທ່ານ.",
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "ດິສກ໌ລະບົບເຫຼືອພຽງ {free}. ການອັບເດດ ແລະ ແອັບໃໝ່ຕ້ອງການບ່ອນ: Sloth Center ສະແດງວ່າອັນໃດໃຊ້ບ່ອນ ແລະ ອັນໃດລຶບໄດ້."
 }
