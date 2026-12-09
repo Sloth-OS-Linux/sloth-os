@@ -45,6 +45,12 @@ Kirigami.ScrollablePage {
         sharing.refresh()
     }
 
+    // Back on the page (e.g. from the low space notification, with Sloth Center already open): fresh numbers.
+    onVisibleChanged: if (visible) {
+        disks.refresh()
+        appStorage.refresh()
+    }
+
     // Dolphin can add or remove a Samba usershare while this page is open.
     // The system service republishes the share list; refresh it periodically.
     Timer {

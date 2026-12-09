@@ -57,8 +57,9 @@ Sloth Center → Disks → "Where apps are stored":
 - [ ] The CI image of the last commit in the VM, then the test branch can go to main with the user's OK
 
 ### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
-- [ ] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
-      gets worse, or after a week), with the other drive named if the apps could go there; the button opens Disks
+- [x] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
+      gets worse, or after a week), with the other drive named if the apps could go there; the button opens Disks.
+      Tested in the VM (disk filled with fallocate; the drive cards refresh when the page comes back)
 - [x] A games drive for Steam: the Steam Flatpak can't see other drives, so it can't add a library there. Sloth
       Center -> Games -> "Drives for games": pick a drive, it gets a SteamLibrary folder (root, mounted for good),
       Steam lists it and gets access (flatpak override --filesystem), in a click. Tested in the VM (fake Steam
