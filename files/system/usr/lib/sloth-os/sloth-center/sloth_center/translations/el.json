@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Προετοιμασία του δίσκου…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Αυτός ο δίσκος δεν μπορεί να προετοιμαστεί: έχει το σύστημα, τα Windows ή κάτι άλλο που πρέπει να μείνει.",
   "There are files on it now. Copy what you need somewhere else first.": "Έχει αρχεία τώρα. Αντιγράψτε πρώτα αλλού ό,τι χρειάζεστε.",
-  "After erasing, the apps could go here:": "Μετά τη διαγραφή, οι εφαρμογές θα μπορούσαν να πάνε εδώ:"
+  "After erasing, the apps could go here:": "Μετά τη διαγραφή, οι εφαρμογές θα μπορούσαν να πάνε εδώ:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Λείπει ένα μέρος που χρειάζονται: {names}. Το Sloth OS μπορεί να τις επισκευάσει (κατεβάζει ό,τι χρειάζονται).",
+  "Some apps can't start": "Κάποιες εφαρμογές δεν ξεκινούν",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Οι εφαρμογές είναι στο {drive}, οπότε δεν μπορούν να ξεκινήσουν τώρα. Συνδέστε τον και επανεκκινήστε τον υπολογιστή.",
+  "The drive with the apps isn't connected": "Ο δίσκος με τις εφαρμογές δεν είναι συνδεδεμένος"
 }

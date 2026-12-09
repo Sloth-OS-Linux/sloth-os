@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Se pregătește discul…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Discul nu poate fi pregătit: conține sistemul, Windows sau altceva ce trebuie să rămână.",
   "There are files on it now. Copy what you need somewhere else first.": "Are fișiere acum. Copiază mai întâi în altă parte ce îți trebuie.",
-  "After erasing, the apps could go here:": "După ștergere, aplicațiile ar putea merge aici:"
+  "After erasing, the apps could go here:": "După ștergere, aplicațiile ar putea merge aici:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Le lipsește o parte de care au nevoie: {names}. Sloth OS le poate repara (descarcă ce le trebuie).",
+  "Some apps can't start": "Unele aplicații nu pornesc",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplicațiile sunt pe {drive}, așa că acum nu pot porni. Conectează-l și repornește calculatorul.",
+  "The drive with the apps isn't connected": "Discul cu aplicațiile nu este conectat"
 }

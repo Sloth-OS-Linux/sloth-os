@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "ਡਰਾਈਵ ਤਿਆਰ ਹੋ ਰਹੀ ਹੈ…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "ਇਹ ਡਰਾਈਵ ਤਿਆਰ ਨਹੀਂ ਹੋ ਸਕਦੀ: ਇਸ ਉੱਤੇ ਸਿਸਟਮ, Windows ਜਾਂ ਕੁਝ ਹੋਰ ਹੈ ਜੋ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।",
   "There are files on it now. Copy what you need somewhere else first.": "ਹੁਣ ਇਸ ਉੱਤੇ ਫ਼ਾਈਲਾਂ ਹਨ। ਪਹਿਲਾਂ ਜੋ ਚਾਹੀਦਾ ਹੈ ਉਹ ਕਿਤੇ ਹੋਰ ਕਾਪੀ ਕਰੋ।",
-  "After erasing, the apps could go here:": "ਮਿਟਾਉਣ ਤੋਂ ਬਾਅਦ, ਐਪਾਂ ਇੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ:"
+  "After erasing, the apps could go here:": "ਮਿਟਾਉਣ ਤੋਂ ਬਾਅਦ, ਐਪਾਂ ਇੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "ਇਹਨਾਂ ਨੂੰ ਲੋੜੀਂਦਾ ਇੱਕ ਹਿੱਸਾ ਗੁੰਮ ਹੈ: {names}। Sloth OS ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਕਰ ਸਕਦਾ ਹੈ (ਲੋੜੀਂਦੀ ਚੀਜ਼ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ)।",
+  "Some apps can't start": "ਕੁਝ ਐਪਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀਆਂ",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "ਐਪਾਂ {drive} ਉੱਤੇ ਹਨ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਇਸਨੂੰ ਜੋੜੋ ਅਤੇ ਕੰਪਿਊਟਰ ਮੁੜ ਚਾਲੂ ਕਰੋ।",
+  "The drive with the apps isn't connected": "ਐਪਾਂ ਵਾਲੀ ਡਰਾਈਵ ਜੁੜੀ ਨਹੀਂ ਹੈ"
 }

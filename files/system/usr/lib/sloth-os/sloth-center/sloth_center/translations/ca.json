@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "S'està preparant el disc…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Aquest disc no es pot preparar: conté el sistema, Windows o una altra cosa que s'ha de quedar.",
   "There are files on it now. Copy what you need somewhere else first.": "Ara té fitxers. Copia primer en un altre lloc el que necessitis.",
-  "After erasing, the apps could go here:": "Després d'esborrar-lo, les aplicacions podrien anar aquí:"
+  "After erasing, the apps could go here:": "Després d'esborrar-lo, les aplicacions podrien anar aquí:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Els falta una part que necessiten: {names}. Sloth OS les pot reparar (baixa el que necessiten).",
+  "Some apps can't start": "Algunes aplicacions no s'inicien",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Les aplicacions són a {drive}, així que ara no es poden iniciar. Connecta'l i reinicia l'ordinador.",
+  "The drive with the apps isn't connected": "El disc amb les aplicacions no està connectat"
 }

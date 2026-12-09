@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "ກຳລັງກຽມໄດຣຟ໌…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "ກຽມໄດຣຟ໌ນີ້ບໍ່ໄດ້: ມັນມີລະບົບ, Windows ຫຼື ສິ່ງອື່ນທີ່ຕ້ອງເກັບໄວ້.",
   "There are files on it now. Copy what you need somewhere else first.": "ຕອນນີ້ມີໄຟລ໌ຢູ່. ສຳເນົາສິ່ງທີ່ຕ້ອງການໄປບ່ອນອື່ນກ່ອນ.",
-  "After erasing, the apps could go here:": "ຫຼັງຈາກລຶບ, ແອັບສາມາດມາຢູ່ນີ້ໄດ້:"
+  "After erasing, the apps could go here:": "ຫຼັງຈາກລຶບ, ແອັບສາມາດມາຢູ່ນີ້ໄດ້:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "ຂາດສ່ວນທີ່ຈຳເປັນ: {names}. Sloth OS ສາມາດສ້ອມແປງໄດ້ (ມັນຈະດາວໂຫຼດສິ່ງທີ່ຈຳເປັນ).",
+  "Some apps can't start": "ບາງແອັບເປີດບໍ່ໄດ້",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "ແອັບຢູ່ໃນ {drive}, ສະນັ້ນຕອນນີ້ເປີດບໍ່ໄດ້. ເຊື່ອມຕໍ່ມັນ ແລ້ວເປີດຄອມພິວເຕີຄືນໃໝ່.",
+  "The drive with the apps isn't connected": "ໄດຣຟ໌ທີ່ມີແອັບບໍ່ໄດ້ເຊື່ອມຕໍ່"
 }

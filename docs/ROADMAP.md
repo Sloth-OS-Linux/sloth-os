@@ -83,10 +83,13 @@ Sloth Center → Disks → "Where apps are stored":
       the NAME column, so the first version saw no partitions; nothing was harmed, sfdisk refused the busy disk)
 
 ### More follow-ups (the user, 2026-12-09: "write them all down, then one by one, tested"; test branch, in this order)
-- [ ] Notification for broken apps: at sign-in and after app updates, an app that can't start (its runtime is
-      missing) gives a notification with "Repair" (the Apps page's check, quiet hours respected)
-- [ ] Notification when the drive with the apps is missing: at sign-in, instead of only the red card in Disks;
-      the button opens Disks
+- [x] Notification for broken apps: at sign-in and after app updates, an app that can't start (its runtime is
+      missing) gives a notification with "Repair" (the Apps page's check, quiet hours respected). sloth_center/apps_notify.py
+      (sloth-apps-notify.service at sign-in, .path on Flatpak's .changed files); "Repair" repairs right there.
+      Tested in the VM: runtime removed -> notification -> Repair -> "Repaired", the app starts
+- [x] Notification when the drive with the apps is missing: at sign-in, instead of only the red card in Disks;
+      the button opens Disks. Once per start, the same apps_notify.py. Tested in
+      the VM (started without the drive: the notification at sign-in, the button opens Disks, not twice)
 - [ ] "Free up space" in Disks: unused runtimes (flatpak uninstall --unused), old system versions (rpm-ostree
       cleanup), caches that are safe to delete, the .before-sloth-os folders left by a takeover; the size of each
       shown first, then one click. The low space notification offers it before moving the apps

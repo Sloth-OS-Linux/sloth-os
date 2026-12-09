@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Падрыхтоўка дыска…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Гэты дыск нельга падрыхтаваць: на ім сістэма, Windows або нешта іншае, што павінна застацца.",
   "There are files on it now. Copy what you need somewhere else first.": "Цяпер на ім ёсць файлы. Спачатку скапіруйце патрэбнае ў іншае месца.",
-  "After erasing, the apps could go here:": "Пасля сцірання праграмы можна перанесці сюды:"
+  "After erasing, the apps could go here:": "Пасля сцірання праграмы можна перанесці сюды:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Не хапае патрэбнай ім часткі: {names}. Sloth OS можа іх выправіць (спампуе тое, што ім трэба).",
+  "Some apps can't start": "Некаторыя праграмы не запускаюцца",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Праграмы на {drive}, таму зараз не запускаюцца. Падключыце яго і перазапусціце камп'ютар.",
+  "The drive with the apps isn't connected": "Дыск з праграмамі не падключаны"
 }

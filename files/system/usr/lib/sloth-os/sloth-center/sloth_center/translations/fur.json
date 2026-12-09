@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Daûr a prontâ il disc…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Chest disc nol pues jessi prontât: al ten il sisteme, Windows o alc altri che al à di restâ.",
   "There are files on it now. Copy what you need somewhere else first.": "Cumò a son files parsore. Prime copie in altri puest ce che ti covente.",
-  "After erasing, the apps could go here:": "Dopo vê scancelât, lis aplicazions a podaressin lâ chi:"
+  "After erasing, the apps could go here:": "Dopo vê scancelât, lis aplicazions a podaressin lâ chi:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Ur mancje une part che ur covente: {names}. Sloth OS al pues justâlis (al discjame ce che ur covente).",
+  "Some apps can't start": "Cualchi aplicazion no partìs",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Lis aplicazions a son su {drive}, duncje cumò no puedin partî. Coleilu e torne invie il computer.",
+  "The drive with the apps isn't connected": "Il disc cu lis aplicazions nol è colegât"
 }

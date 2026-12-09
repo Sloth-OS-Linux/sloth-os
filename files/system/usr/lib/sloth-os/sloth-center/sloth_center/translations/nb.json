@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Klargjør disken …",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Den disken kan ikke klargjøres: systemet, Windows eller noe annet som må bli, ligger på den.",
   "There are files on it now. Copy what you need somewhere else first.": "Det er filer på den nå. Kopier først det du trenger et annet sted.",
-  "After erasing, the apps could go here:": "Etter sletting kan appene havne her:"
+  "After erasing, the apps could go here:": "Etter sletting kan appene havne her:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "En del de trenger mangler: {names}. Sloth OS kan reparere dem (det laster ned det de trenger).",
+  "Some apps can't start": "Noen apper starter ikke",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Appene ligger på {drive}, så de kan ikke starte nå. Koble den til og start datamaskinen på nytt.",
+  "The drive with the apps isn't connected": "Disken med appene er ikke tilkoblet"
 }

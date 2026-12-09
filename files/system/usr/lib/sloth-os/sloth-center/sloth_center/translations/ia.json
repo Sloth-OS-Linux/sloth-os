@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Preparation del disco…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Iste disco non pote esser preparate: illo contine le systema, Windows o altere cosa que debe remaner.",
   "There are files on it now. Copy what you need somewhere else first.": "Il ha files sur illo ora. Copia primo alterubi lo que tu necessita.",
-  "After erasing, the apps could go here:": "Post le deletion, le applicationes poterea ir hic:"
+  "After erasing, the apps could go here:": "Post le deletion, le applicationes poterea ir hic:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Un parte que illos necessita manca: {names}. Sloth OS pote reparar los (illo discarga lo que illos necessita).",
+  "Some apps can't start": "Alcun applicationes non initia",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Le applicationes es sur {drive}, dunque illos non pote initiar ora. Connecte lo e reinitia le computator.",
+  "The drive with the apps isn't connected": "Le disco con le applicationes non es connectite"
 }

@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Aheyyi n uḍebsi…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Aḍebsi-a ur yezmir ara ad yettwaheyya: deg-s anagraw, Windows neɣ kra nniḍen ilaqen ad yeqqim.",
   "There are files on it now. Copy what you need somewhere else first.": "Llan yifuyla fell-as tura. Nɣel di tazwara anda-nniḍen ayen ak-ilaqen.",
-  "After erasing, the apps could go here:": "Seld tukksa, isnasen zemren ad ruḥen da:"
+  "After erasing, the apps could go here:": "Seld tukksa, isnasen zemren ad ruḥen da:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Ixuṣ-iten yiwen n uḥric i ten-yesran: {names}. Sloth OS yezmer ad ten-yesseggem (ad d-yessader ayen i sen-ilaqen).",
+  "Some apps can't start": "Kra n yisnasen ur bdin ara",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Isnasen llan ɣef {drive}, ihi ur zmiren ara ad bdun tura. Qqen-it, syin ales asenker n uselkim.",
+  "The drive with the apps isn't connected": "Aḍebsi n yisnasen ur yeqqin ara"
 }

@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "جارٍ تجهيز القرص…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "لا يمكن تجهيز هذا القرص: عليه النظام أو ويندوز أو شيء آخر يجب أن يبقى.",
   "There are files on it now. Copy what you need somewhere else first.": "عليه ملفات الآن. انسخ أولًا ما تحتاجه إلى مكان آخر.",
-  "After erasing, the apps could go here:": "بعد المسح، يمكن نقل التطبيقات إلى هنا:"
+  "After erasing, the apps could go here:": "بعد المسح، يمكن نقل التطبيقات إلى هنا:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "جزء تحتاجه مفقود: {names}. يستطيع Sloth OS إصلاحها (يُنزّل ما تحتاجه).",
+  "Some apps can't start": "بعض التطبيقات لا تعمل",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "التطبيقات على {drive}، لذا لا يمكنها العمل الآن. صِله وأعد تشغيل الحاسوب.",
+  "The drive with the apps isn't connected": "القرص الذي عليه التطبيقات غير متصل"
 }

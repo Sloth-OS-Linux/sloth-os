@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Förbereder enheten…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Den enheten kan inte förberedas: systemet, Windows eller något annat som ska vara kvar finns på den.",
   "There are files on it now. Copy what you need somewhere else first.": "Det finns filer på den nu. Kopiera först det du behöver någon annanstans.",
-  "After erasing, the apps could go here:": "Efter radering kan apparna hamna här:"
+  "After erasing, the apps could go here:": "Efter radering kan apparna hamna här:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "En del de behöver saknas: {names}. Sloth OS kan reparera dem (det laddar ner det de behöver).",
+  "Some apps can't start": "Vissa appar startar inte",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Apparna finns på {drive}, så de kan inte starta nu. Anslut den och starta om datorn.",
+  "The drive with the apps isn't connected": "Enheten med apparna är inte ansluten"
 }

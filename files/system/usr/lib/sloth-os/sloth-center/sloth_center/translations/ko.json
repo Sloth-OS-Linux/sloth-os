@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "드라이브를 준비하는 중…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "이 드라이브는 준비할 수 없습니다: 시스템, Windows 또는 남아 있어야 하는 다른 것이 있습니다.",
   "There are files on it now. Copy what you need somewhere else first.": "지금 파일이 들어 있습니다. 필요한 것을 먼저 다른 곳에 복사하세요.",
-  "After erasing, the apps could go here:": "지우고 나면 앱을 여기로 옮길 수 있습니다:"
+  "After erasing, the apps could go here:": "지우고 나면 앱을 여기로 옮길 수 있습니다:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "필요한 부분이 없습니다: {names}. Sloth OS가 복구할 수 있습니다(필요한 것을 내려받습니다).",
+  "Some apps can't start": "일부 앱이 시작되지 않습니다",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "앱이 {drive}에 있어서 지금은 시작할 수 없습니다. 연결한 뒤 컴퓨터를 다시 시작하세요.",
+  "The drive with the apps isn't connected": "앱이 있는 드라이브가 연결되어 있지 않습니다"
 }

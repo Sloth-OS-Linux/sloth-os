@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Sürücü hazırlanıyor…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Bu sürücü hazırlanamaz: üzerinde sistem, Windows ya da kalması gereken başka bir şey var.",
   "There are files on it now. Copy what you need somewhere else first.": "Şu anda üzerinde dosyalar var. Önce gerekenleri başka bir yere kopyalayın.",
-  "After erasing, the apps could go here:": "Silindikten sonra uygulamalar buraya gidebilir:"
+  "After erasing, the apps could go here:": "Silindikten sonra uygulamalar buraya gidebilir:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "İhtiyaç duydukları bir parça eksik: {names}. Sloth OS onları onarabilir (gerekenleri indirir).",
+  "Some apps can't start": "Bazı uygulamalar açılmıyor",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Uygulamalar {drive} üzerinde, bu yüzden şu an açılamıyorlar. Sürücüyü bağlayıp bilgisayarı yeniden başlatın.",
+  "The drive with the apps isn't connected": "Uygulamaların olduğu sürücü bağlı değil"
 }

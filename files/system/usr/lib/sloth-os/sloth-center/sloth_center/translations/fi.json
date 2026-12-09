@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Levyä valmistellaan…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tätä levyä ei voi valmistella: siinä on järjestelmä, Windows tai jotain muuta, minkä täytyy säilyä.",
   "There are files on it now. Copy what you need somewhere else first.": "Siinä on nyt tiedostoja. Kopioi ensin tarvitsemasi muualle.",
-  "After erasing, the apps could go here:": "Tyhjennyksen jälkeen sovellukset voisivat mennä tänne:"
+  "After erasing, the apps could go here:": "Tyhjennyksen jälkeen sovellukset voisivat mennä tänne:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Niiltä puuttuu tarvittava osa: {names}. Sloth OS voi korjata ne (se lataa tarvittavat osat).",
+  "Some apps can't start": "Jotkin sovellukset eivät käynnisty",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Sovellukset ovat levyllä {drive}, joten ne eivät käynnisty nyt. Liitä se ja käynnistä tietokone uudelleen.",
+  "The drive with the apps isn't connected": "Sovellusten levyä ei ole liitetty"
 }

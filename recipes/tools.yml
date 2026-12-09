@@ -74,6 +74,9 @@ modules:
         # the system disk getting full: a notification at sign-in and hourly (Sloth Center → Disks)
         - sloth-space-notify.service
         - sloth-space-notify.timer
+        # an app that can't start (a runtime is missing) or the drive with the apps missing: a notification
+        - sloth-apps-notify.service
+        - sloth-apps-notify.path
         # a notification when a system update was prepared in the background (it installs at the next restart)
         - sloth-update-notify.path
         - sloth-update-notify.service

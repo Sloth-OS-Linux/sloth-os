@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Berei die skyf voor…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Daardie skyf kan nie voorberei word nie: die stelsel, Windows of iets anders wat moet bly, is daarop.",
   "There are files on it now. Copy what you need somewhere else first.": "Daar is nou lêers op. Kopieer eers wat jy nodig het na 'n ander plek.",
-  "After erasing, the apps could go here:": "Ná uitvee kan die toepassings hierheen gaan:"
+  "After erasing, the apps could go here:": "Ná uitvee kan die toepassings hierheen gaan:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "'n Deel wat hulle nodig het, ontbreek: {names}. Sloth OS kan hulle herstel (dit laai af wat hulle nodig het).",
+  "Some apps can't start": "Sommige toepassings begin nie",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Die toepassings is op {drive}, so hulle kan nou nie begin nie. Koppel dit en herbegin die rekenaar.",
+  "The drive with the apps isn't connected": "Die skyf met die toepassings is nie gekoppel nie"
 }

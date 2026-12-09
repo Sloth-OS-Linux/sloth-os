@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Ruošiamas diskas…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Šio disko negalima paruošti: jame yra sistema, Windows ar kas nors kita, kas turi likti.",
   "There are files on it now. Copy what you need somewhere else first.": "Jame dabar yra failų. Pirmiausia nukopijuokite, ko reikia, kitur.",
-  "After erasing, the apps could go here:": "Ištrynus programos galėtų keliauti čia:"
+  "After erasing, the apps could go here:": "Ištrynus programos galėtų keliauti čia:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Trūksta joms reikalingos dalies: {names}. Sloth OS gali jas sutaisyti (atsisiunčia, ko joms reikia).",
+  "Some apps can't start": "Kai kurios programos nepasileidžia",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Programos yra diske {drive}, todėl dabar negali pasileisti. Prijunkite jį ir paleiskite kompiuterį iš naujo.",
+  "The drive with the apps isn't connected": "Diskas su programomis neprijungtas"
 }

@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Дискіні дайындау…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Бұл дискіні дайындау мүмкін емес: онда жүйе, Windows немесе сақталуы керек басқа нәрсе бар.",
   "There are files on it now. Copy what you need somewhere else first.": "Қазір онда файлдар бар. Алдымен керегін басқа жерге көшіріңіз.",
-  "After erasing, the apps could go here:": "Өшіргеннен кейін қолданбалар осында бара алады:"
+  "After erasing, the apps could go here:": "Өшіргеннен кейін қолданбалар осында бара алады:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Оларға қажет бөлік жоқ: {names}. Sloth OS оларды жөндей алады (қажеттісін жүктейді).",
+  "Some apps can't start": "Кейбір қолданбалар іске қосылмайды",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Қолданбалар {drive} дискісінде, сондықтан қазір іске қосылмайды. Оны жалғап, компьютерді қайта іске қосыңыз.",
+  "The drive with the apps isn't connected": "Қолданбалар дискісі жалғанбаған"
 }

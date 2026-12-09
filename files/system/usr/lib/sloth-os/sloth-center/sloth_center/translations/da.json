@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Gør drevet klar…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Det drev kan ikke gøres klar: systemet, Windows eller noget andet, der skal blive, er på det.",
   "There are files on it now. Copy what you need somewhere else first.": "Der er filer på det nu. Kopiér først det, du har brug for, et andet sted hen.",
-  "After erasing, the apps could go here:": "Efter sletning kunne apps komme herhen:"
+  "After erasing, the apps could go here:": "Efter sletning kunne apps komme herhen:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "En del, de har brug for, mangler: {names}. Sloth OS kan reparere dem (det henter det, de har brug for).",
+  "Some apps can't start": "Nogle apps starter ikke",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Apps ligger på {drive}, så de kan ikke starte nu. Tilslut det, og genstart computeren.",
+  "The drive with the apps isn't connected": "Drevet med apps er ikke tilsluttet"
 }

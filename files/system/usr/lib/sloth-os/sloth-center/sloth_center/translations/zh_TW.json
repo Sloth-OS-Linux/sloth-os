@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "正在準備磁碟…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "這顆磁碟無法準備：上面有系統、Windows 或其他必須保留的內容。",
   "There are files on it now. Copy what you need somewhere else first.": "上面現在有檔案。請先把需要的內容複製到別處。",
-  "After erasing, the apps could go here:": "清除後，應用程式可以放到這裡："
+  "After erasing, the apps could go here:": "清除後，應用程式可以放到這裡：",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "缺少它們需要的元件：{names}。Sloth OS 可以修復它們（會下載需要的內容）。",
+  "Some apps can't start": "有些應用程式無法啟動",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "應用程式在 {drive} 上，所以現在無法啟動。請連接它並重新啟動電腦。",
+  "The drive with the apps isn't connected": "存放應用程式的磁碟未連接"
 }

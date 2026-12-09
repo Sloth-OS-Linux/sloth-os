@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Připravuje se disk…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Tento disk nelze připravit: je na něm systém, Windows nebo něco jiného, co musí zůstat.",
   "There are files on it now. Copy what you need somewhere else first.": "Jsou na něm teď soubory. Nejdřív zkopírujte jinam, co potřebujete.",
-  "After erasing, the apps could go here:": "Po vymazání by sem mohly jít aplikace:"
+  "After erasing, the apps could go here:": "Po vymazání by sem mohly jít aplikace:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Chybí část, kterou potřebují: {names}. Sloth OS je umí opravit (stáhne, co potřebují).",
+  "Some apps can't start": "Některé aplikace se nespustí",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikace jsou na {drive}, takže se teď nespustí. Připojte ho a restartujte počítač.",
+  "The drive with the apps isn't connected": "Disk s aplikacemi není připojen"
 }

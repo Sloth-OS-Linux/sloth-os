@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Schijf wordt voorbereid…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Deze schijf kan niet worden voorbereid: er staat het systeem, Windows of iets anders op dat moet blijven.",
   "There are files on it now. Copy what you need somewhere else first.": "Er staan nu bestanden op. Kopieer eerst wat je nodig hebt naar een andere plek.",
-  "After erasing, the apps could go here:": "Na het wissen kunnen de apps hierheen:"
+  "After erasing, the apps could go here:": "Na het wissen kunnen de apps hierheen:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Er ontbreekt een onderdeel dat ze nodig hebben: {names}. Sloth OS kan ze repareren (het downloadt wat ze nodig hebben).",
+  "Some apps can't start": "Sommige apps starten niet",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "De apps staan op {drive}, dus ze kunnen nu niet starten. Sluit het aan en start de computer opnieuw.",
+  "The drive with the apps isn't connected": "De schijf met de apps is niet aangesloten"
 }

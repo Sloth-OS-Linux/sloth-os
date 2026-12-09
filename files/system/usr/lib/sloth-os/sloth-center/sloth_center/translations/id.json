@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Menyiapkan drive…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Drive itu tidak bisa disiapkan: berisi sistem, Windows, atau hal lain yang harus tetap ada.",
   "There are files on it now. Copy what you need somewhere else first.": "Sekarang ada berkas di dalamnya. Salin dulu yang Anda butuhkan ke tempat lain.",
-  "After erasing, the apps could go here:": "Setelah dihapus, aplikasi bisa dipindah ke sini:"
+  "After erasing, the apps could go here:": "Setelah dihapus, aplikasi bisa dipindah ke sini:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Bagian yang dibutuhkan hilang: {names}. Sloth OS bisa memperbaikinya (mengunduh yang dibutuhkan).",
+  "Some apps can't start": "Beberapa aplikasi tidak bisa berjalan",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikasi ada di {drive}, jadi sekarang tidak bisa berjalan. Sambungkan drive itu lalu mulai ulang komputer.",
+  "The drive with the apps isn't connected": "Drive berisi aplikasi tidak tersambung"
 }

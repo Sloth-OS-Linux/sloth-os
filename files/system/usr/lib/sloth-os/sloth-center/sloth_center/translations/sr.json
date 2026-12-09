@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Припрема диска…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Овај диск није могуће припремити: на њему је систем, Windows или нешто друго што мора остати.",
   "There are files on it now. Copy what you need somewhere else first.": "На њему су сада датотеке. Прво копирајте негде друго оно што вам треба.",
-  "After erasing, the apps could go here:": "После брисања, апликације би могле овде:"
+  "After erasing, the apps could go here:": "После брисања, апликације би могле овде:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Недостаје део који им треба: {names}. Sloth OS може да их поправи (преузима оно што им треба).",
+  "Some apps can't start": "Неке апликације се не покрећу",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Апликације су на {drive}, па се сада не могу покренути. Прикључите га и поново покрените рачунар.",
+  "The drive with the apps isn't connected": "Диск са апликацијама није прикључен"
 }

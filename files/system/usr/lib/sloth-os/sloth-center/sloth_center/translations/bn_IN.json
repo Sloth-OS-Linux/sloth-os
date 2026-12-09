@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "ড্রাইভ প্রস্তুত করা হচ্ছে…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "এই ড্রাইভটি প্রস্তুত করা যায় না: এতে সিস্টেম, Windows বা অন্য কিছু আছে যা থাকতে হবে।",
   "There are files on it now. Copy what you need somewhere else first.": "এখন এতে ফাইল আছে। যা দরকার আগে অন্য কোথাও কপি করুন।",
-  "After erasing, the apps could go here:": "মোছার পরে অ্যাপগুলো এখানে যেতে পারে:"
+  "After erasing, the apps could go here:": "মোছার পরে অ্যাপগুলো এখানে যেতে পারে:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "এদের দরকারি একটি অংশ নেই: {names}। Sloth OS এগুলো মেরামত করতে পারে (যা দরকার তা ডাউনলোড করে)।",
+  "Some apps can't start": "কিছু অ্যাপ চালু হচ্ছে না",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "অ্যাপগুলো {drive}-এ আছে, তাই এখন চালু হতে পারছে না। এটি সংযুক্ত করে কম্পিউটার আবার চালু করুন।",
+  "The drive with the apps isn't connected": "অ্যাপগুলোর ড্রাইভ সংযুক্ত নেই"
 }

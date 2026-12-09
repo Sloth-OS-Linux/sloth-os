@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "A meghajtó előkészítése…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Ezt a meghajtót nem lehet előkészíteni: a rendszer, a Windows vagy más, megtartandó dolog van rajta.",
   "There are files on it now. Copy what you need somewhere else first.": "Most fájlok vannak rajta. Előbb másold máshová, ami kell.",
-  "After erasing, the apps could go here:": "Törlés után ide kerülhetnének az appok:"
+  "After erasing, the apps could go here:": "Törlés után ide kerülhetnének az appok:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "Hiányzik egy részük, ami kell nekik: {names}. A Sloth OS meg tudja javítani őket (letölti, ami kell nekik).",
+  "Some apps can't start": "Néhány app nem indul el",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Az appok a(z) {drive} meghajtón vannak, ezért most nem indulnak el. Csatlakoztasd, és indítsd újra a gépet.",
+  "The drive with the apps isn't connected": "Nincs csatlakoztatva az appok meghajtója"
 }

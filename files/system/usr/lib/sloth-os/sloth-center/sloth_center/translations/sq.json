@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "Po përgatitet disku…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "Ky disk nuk mund të përgatitet: ka sistemin, Windows ose diçka tjetër që duhet të mbetet.",
   "There are files on it now. Copy what you need somewhere else first.": "Ka skedarë tani. Kopjoni më parë diku tjetër atë që ju duhet.",
-  "After erasing, the apps could go here:": "Pas fshirjes, aplikacionet mund të shkonin këtu:"
+  "After erasing, the apps could go here:": "Pas fshirjes, aplikacionet mund të shkonin këtu:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "U mungon një pjesë që u duhet: {names}. Sloth OS mund t'i riparojë (shkarkon atë që u duhet).",
+  "Some apps can't start": "Disa aplikacione nuk nisen",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "Aplikacionet janë në {drive}, ndaj tani nuk nisen dot. Lidheni dhe rinisni kompjuterin.",
+  "The drive with the apps isn't connected": "Disku me aplikacionet nuk është i lidhur"
 }

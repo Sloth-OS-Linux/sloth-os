@@ -1,0 +1,13 @@
+[Unit]
+Description=Sloth OS: watching the apps for changes (an app that can't start afterwards gets a notification)
+# not for the sign-in screen's own user (plasmalogin) or other system users: only people's accounts
+ConditionUser=!@system
+
+[Path]
+# Flatpak touches these after every install, update or removal (for everyone, and just for this account)
+PathChanged=/var/lib/flatpak/.changed
+PathChanged=%h/.local/share/flatpak/.changed
+Unit=sloth-apps-notify.service
+
+[Install]
+WantedBy=default.target

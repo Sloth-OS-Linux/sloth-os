@@ -1434,5 +1434,9 @@
   "Preparing the drive…": "מכין את הכונן…",
   "That drive can't be prepared: it holds the system, Windows, or something else that has to stay.": "אי אפשר להכין את הכונן הזה: יש עליו את המערכת, Windows או משהו אחר שחייב להישאר.",
   "There are files on it now. Copy what you need somewhere else first.": "יש עליו קבצים עכשיו. קודם יש להעתיק למקום אחר את מה שצריך.",
-  "After erasing, the apps could go here:": "אחרי המחיקה, האפליקציות יוכלו לעבור לכאן:"
+  "After erasing, the apps could go here:": "אחרי המחיקה, האפליקציות יוכלו לעבור לכאן:",
+  "A part they need is missing: {names}. Sloth OS can repair them (it downloads what they need).": "חסר חלק שהן צריכות: {names}. Sloth OS יכול לתקן אותן (הוא מוריד את מה שהן צריכות).",
+  "Some apps can't start": "חלק מהאפליקציות לא נפתחות",
+  "The apps are on {drive}, so they can't start now. Connect it and restart the computer.": "האפליקציות נמצאות ב-{drive}, ולכן הן לא יכולות להיפתח עכשיו. יש לחבר אותו ולהפעיל מחדש את המחשב.",
+  "The drive with the apps isn't connected": "הכונן עם האפליקציות לא מחובר"
 }
