@@ -82,6 +82,19 @@ Sloth Center → Disks → "Where apps are stored":
       erased and the apps moved there, the app starts. (Found while testing: lsblk --json makes no tree without
       the NAME column, so the first version saw no partitions; nothing was harmed, sfdisk refused the busy disk)
 
+### More follow-ups (the user, 2026-12-09: "write them all down, then one by one, tested"; test branch, in this order)
+- [ ] Notification for broken apps: at sign-in and after app updates, an app that can't start (its runtime is
+      missing) gives a notification with "Repair" (the Apps page's check, quiet hours respected)
+- [ ] Notification when the drive with the apps is missing: at sign-in, instead of only the red card in Disks;
+      the button opens Disks
+- [ ] "Free up space" in Disks: unused runtimes (flatpak uninstall --unused), old system versions (rpm-ostree
+      cleanup), caches that are safe to delete, the .before-sloth-os folders left by a takeover; the size of each
+      shown first, then one click. The low space notification offers it before moving the apps
+- [ ] Move all games to a games drive: "Move them all" next to the drive in Games, one progress bar
+      (steam_library.move_game one after the other; Steam closed)
+- [ ] A warning when a drive starts failing: SMART turns bad (or gets worse) -> a notification to back up the
+      files, said more strongly for the drive with the apps or the system; never twice for the same state
+
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):
