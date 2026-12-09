@@ -368,6 +368,7 @@ def unmount(part):
     run(["systemctl", "disable", "--now", unit], check=False)
     (UNIT_DIR / unit).unlink(missing_ok=True)
     run(["systemctl", "daemon-reload"], check=False)
+    run(["systemctl", "reset-failed", unit], check=False)   # a unit that failed (drive missing) is not listed then
     if is_mounted(part["where"]):
         run(["umount", part["where"]], check=False)
     if is_mounted(part["where"]):

@@ -44,19 +44,16 @@ Sloth Center → Disks → "Where apps are stored":
         `Before=`/`PartOf=user@<uid>.service`, the folder under them root-owned 0555 instead of chattr +i), and
         `sloth-app-storage-prune.path` (watches /etc/passwd) runs `app-storage prune`: a deleted account's units and
         copy go. Prune tested (it cleaned up the account deleted before); the rest below is not tested yet
-- [ ] **NEXT (start here):** VM test of the session-bound account mounts (code done 2026-12-09, untested):
-      1. Pack: `tar czf out/vm2/upd-as.tgz -C files/system --exclude=__pycache__ usr/libexec/sloth-os
-         usr/lib/sloth-os/sloth-center usr/lib/sloth-os/common usr/lib/systemd/system`; in the VM (served from the
-         container: `http://10.0.2.2:8000/`): `rpm-ostree usroverlay`, `tar xzf … -C / --no-same-owner`, `restorecon`,
-         `systemctl daemon-reload`, `systemctl enable --now sloth-app-storage-prune.path`. Test user: test (set its password with chpasswd in the VM). Run app-storage through
-         Sloth Center or `systemd-run`, NOT from the serial debug shell: that shell is initrc_t, rsync then runs as
-         rsync_t and SELinux denies the unlabeled drive (that is why the last move failed, not a code bug)
-      2. Move back, move again: the account units must say `WantedBy=user@<uid>.service`, the folder under them
-         root:root 0555; a signed-out account's folders unmounted after the move (settle)
-      3. Sign out and in: the folders mount before the session; with the drive missing sign-in waits max 20 s
-      4. Delete a signed-out account in KDE's Users page: no error, home gone, prune removes its units and copy
-      5. Factory reset "keep" (user@<uid>.service.wants links kept), then the CI image of this commit
-      Then tick this, and the test branch can go to main with the user's OK
+- [x] VM test of the session-bound account mounts (2026-12-09 evening): move back and again (units
+      `WantedBy=user@<uid>.service`, signed-out accounts' folders unmounted, root:root 0555 under them), sign-in mounts
+      them before user@ starts, sign-out unmounts them, deleting a signed-out account through AccountsService (as
+      KDE's Users page) works with no error and the .path unit's prune removes its units and copy, prune also cleans
+      up an account deleted while it did not watch, factory-reset "keep" keeps the user@<uid>.service.wants links,
+      drive missing at sign-in: the session starts after 20 s, Sloth Center says "missing", nothing can be written
+      into the folder. home-snapshots' fix checked (the old one failed on the apps' caches on the ext4 drive).
+      Added: `systemctl reset-failed` for removed units (not listed as failed). Test hint: run app-storage as a
+      service (a oneshot unit in /run), not from the VM's serial debug shell (initrc_t: SELinux denies rsync there)
+- [ ] The CI image of the last commit in the VM, then the test branch can go to main with the user's OK
 
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
