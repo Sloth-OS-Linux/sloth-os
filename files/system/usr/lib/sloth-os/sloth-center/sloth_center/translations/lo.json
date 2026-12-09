@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "ໄດຣຟ໌ໜຶ່ງມີສັນຍານການສຶກຫຼໍ່",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS ຢູ່ໃນໄດຣຟ໌ນີ້: ຖ້າມັນເສຍ, ຄອມພິວເຕີຈະເປີດບໍ່ຂຶ້ນ.",
   "Your apps are on this drive: if it fails, they can't start.": "ແອັບຂອງທ່ານຢູ່ໃນໄດຣຟ໌ນີ້: ຖ້າມັນເສຍ, ແອັບຈະເປີດບໍ່ໄດ້.",
-  "Show the drives": "ສະແດງໄດຣຟ໌"
+  "Show the drives": "ສະແດງໄດຣຟ໌",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris ແລະ Bottles ສາມາດໃຊ້ທຸກໄດຣຟ໌ໃນຄອມພິວເຕີນີ້ ແລະ ໄດຣຟ໌ USB ໄດ້, ສະນັ້ນເກມຂອງທ່ານຢູ່ໄດຣຟ໌ໃດກໍໄດ້. ແອັບອື່ນເຂົ້າເຖິງໄດຣຟ໌ຂອງທ່ານໄດ້ຜ່ານໜ້າຕ່າງເປີດ ແລະ ບັນທຶກເທົ່ານັ້ນ: ແບບນີ້ໄຟລ໌ຂອງທ່ານປອດໄພຈາກພວກມັນ."
 }

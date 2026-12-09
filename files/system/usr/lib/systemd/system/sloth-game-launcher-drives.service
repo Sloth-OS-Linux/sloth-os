@@ -1,0 +1,11 @@
+[Unit]
+Description=Sloth OS: the game launchers (Steam, Heroic, Lutris, Bottles) see every drive
+# old-nvidia-apps may write the same override files; we merge into what it wrote
+After=sloth-old-nvidia-apps.service local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/sloth-os/game-launcher-drives
+
+[Install]
+WantedBy=multi-user.target

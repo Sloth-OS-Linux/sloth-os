@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Um disco mostra sinais de desgaste",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "O Sloth OS está neste disco: se ele falhar, o computador não vai iniciar.",
   "Your apps are on this drive: if it fails, they can't start.": "Seus aplicativos estão neste disco: se ele falhar, eles não vão abrir.",
-  "Show the drives": "Mostrar os discos"
+  "Show the drives": "Mostrar os discos",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "O Steam, o Heroic, o Lutris e o Bottles podem usar todos os discos deste computador e também os USB, então seus jogos podem estar em qualquer um. Os outros aplicativos só chegam aos seus discos pelas janelas Abrir e Salvar: assim seus arquivos ficam protegidos deles."
 }

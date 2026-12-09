@@ -1,0 +1,138 @@
+#!/usr/bin/python3 -I
+"""The game launchers see every drive: the internal ones (/var/mnt/...) and the USB ones (/run/media).
+
+A Flatpak app sees only its own folders, so a Steam library on another drive, or games Heroic, Lutris or Bottles
+should find there, were invisible to them, and the user had to know about Flatpak permissions. These launchers run
+unknown Windows games anyway and see everything in their own folders, so the drives add little to what they can
+reach; the system and the user's home folder stay closed to them. Other apps keep reaching the drives only through
+the Open and Save windows (the file chooser portal). Sloth Center -> Games says this to the user.
+
+One thing on a drive stays closed: the apps' own data, when the apps were moved to that drive (app-storage's
+sloth-os-apps folder, or a folder bound to /var/lib/flatpak or ~/.var/app by hand). It holds every app's private
+data, e.g. the browser's profile. On such a drive the launchers get every other top-level folder instead.
+
+It runs at every start (sloth-game-launcher-drives.service, after sloth-old-nvidia-apps.service, which may write the
+same files) and after app-storage changed where the apps are. The paths are merged into the system-wide override of
+each launcher, installed or not; what it added before and is not wanted any more is taken out (STATE), everything
+else in the file stays. A path the user closed by hand ("!/run/media", e.g. in Flatseal) stays closed.
+"""
+import json
+import os
+import re
+import subprocess
+from pathlib import Path
+
+from gi.repository import GLib
+
+OVERRIDES = Path(os.environ.get("SLOTH_FLATPAK_OVERRIDES", "/var/lib/flatpak/overrides"))
+STATE = Path(os.environ.get("SLOTH_LAUNCHER_DRIVES_STATE", "/var/lib/sloth-os/game-launcher-drives.json"))
+APP_STORAGE = Path("/etc/sloth-os/app-storage.json")
+MARK = "# Sloth OS: the game launchers see every drive (/usr/libexec/sloth-os/game-launcher-drives)"
+LAUNCHERS = tuple(os.environ.get("SLOTH_GAME_LAUNCHERS", "").split()) or (
+    "com.valvesoftware.Steam", "com.heroicgameslauncher.hgl", "net.lutris.Lutris", "com.usebottles.bottles",
+)
+DRIVES = "/var/mnt"
+REMOVABLE = "/run/media"
+APP_DATA = re.compile(r"^(/var/lib/flatpak|(/var)?/home/[^/]+/\.var/app)$")
+SKIP = {"lost+found", "sloth-os-apps"}
+
+
+def _mounts():
+    """[(target, source, fsroot)] from findmnt."""
+    try:
+        out = subprocess.run(["findmnt", "-rn", "-o", "TARGET,SOURCE,FSROOT"], capture_output=True, text=True,
+                             timeout=20).stdout
+    except (OSError, subprocess.SubprocessError):
+        return []
+    rows = []
+    for line in out.splitlines():
+        parts = [re.sub(r"\\x([0-9a-fA-F]{2})", lambda m: chr(int(m.group(1), 16)), p) for p in line.split(" ")]
+        if len(parts) == 3:
+            rows.append((parts[0], parts[1].split("[", 1)[0], parts[2]))
+    return rows
+
+
+def wanted_paths():
+    """/run/media, and every drive under /var/mnt; on a drive with the apps' data, its other top-level folders."""
+    rows = _mounts()
+    data = [(src, root) for target, src, root in rows if APP_DATA.match(target)]
+    try:
+        apps_root = json.loads(APP_STORAGE.read_text()).get("root") or ""
+    except (OSError, ValueError):
+        apps_root = ""
+    paths = [REMOVABLE]
+    for target, src, root in rows:
+        if not target.startswith(DRIVES + "/"):
+            continue
+        # where the apps' data is on this drive, as a path under the drive's own mount point
+        hidden = [str(Path(target) / os.path.relpath(r, root)) for s, r in data
+                  if s == src and (r == root or r.startswith(root.rstrip("/") + "/"))]
+        if apps_root and (apps_root == target or apps_root.startswith(target + "/")):
+            hidden.append(apps_root)
+        if not hidden:
+            paths.append(target)
+            continue
+        if any(os.path.normpath(h) == target for h in hidden):
+            continue                           # the whole drive is the apps' data
+        tops = {Path(h).relative_to(target).parts[0] for h in hidden if h.startswith(target + "/")}
+        try:
+            entries = sorted(e for e in os.listdir(target) if e not in tops and e not in SKIP)
+        except OSError:
+            continue
+        paths += [os.path.join(target, e) for e in entries if os.path.isdir(os.path.join(target, e))]
+    return list(dict.fromkeys(paths))
+
+
+def merge(path, wanted, before):
+    """Our paths into one override file. -> True if it changed."""
+    kf = GLib.KeyFile()
+    try:
+        kf.load_from_file(str(path), GLib.KeyFileFlags.KEEP_COMMENTS)
+        new = False
+    except GLib.Error:
+        if path.exists():
+            return False                       # unreadable: someone else's, left alone
+        new = True
+    try:
+        current = [p for p in kf.get_string("Context", "filesystems").split(";") if p]
+    except GLib.Error:
+        current = []
+    stale = set(before) - set(wanted)
+    kept = [p for p in current if p not in stale]
+    names = {p.lstrip("!").split(":", 1)[0].rstrip("/") for p in kept}
+    result = kept + [p for p in wanted if p not in names]
+    if result == current:
+        return False
+    if result:
+        kf.set_string("Context", "filesystems", ";".join(result) + ";")
+    else:
+        try:
+            kf.remove_key("Context", "filesystems")
+        except GLib.Error:
+            pass
+    text = kf.to_data()[0]
+    if new:
+        text = MARK + "\n" + text
+    OVERRIDES.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".sloth-tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+    return True
+
+
+def main():
+    wanted = wanted_paths()
+    try:
+        before = json.loads(STATE.read_text())
+        before = before if isinstance(before, list) else []
+    except (OSError, ValueError):
+        before = []
+    changed = sum(merge(OVERRIDES / app, wanted, before) for app in LAUNCHERS)
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(wanted) + "\n")
+    print(f"game launchers see: {' '.join(wanted)}; overrides changed: {changed}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Disko montras signojn de eluziĝo",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS estas sur ĉi tiu disko: se ĝi paneos, la komputilo ne startos.",
   "Your apps are on this drive: if it fails, they can't start.": "Viaj aplikaĵoj estas sur ĉi tiu disko: se ĝi paneos, ili ne startos.",
-  "Show the drives": "Montri la diskojn"
+  "Show the drives": "Montri la diskojn",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris kaj Bottles povas uzi ĉiujn diskojn de ĉi tiu komputilo kaj ankaŭ USB-diskojn, do viaj ludoj povas esti sur iu ajn. Aliaj aplikaĵoj atingas viajn diskojn nur per la fenestroj Malfermi kaj Konservi: tiel viaj dosieroj estas sekuraj kontraŭ ili."
 }

@@ -964,6 +964,9 @@ def main(argv):
         print(f"app-storage {op}: {e!r}", file=sys.stderr)
         out(ok=False, error="failed", detail=str(e)[-400:])
         return 1
+    # the game launchers see every drive except the apps' data (game-launcher-drives): where that is may have changed
+    subprocess.run(["systemctl", "--no-block", "start", "sloth-game-launcher-drives.service"],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     out(**result)
     return 0
 

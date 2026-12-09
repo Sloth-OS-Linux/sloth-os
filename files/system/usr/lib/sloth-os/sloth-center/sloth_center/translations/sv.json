@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "En enhet visar tecken på slitage",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS finns på den här enheten: om den går sönder startar inte datorn.",
   "Your apps are on this drive: if it fails, they can't start.": "Dina appar finns på den här enheten: om den går sönder startar de inte.",
-  "Show the drives": "Visa enheterna"
+  "Show the drives": "Visa enheterna",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris och Bottles kan använda alla enheter i datorn och även USB-enheter, så dina spel kan ligga på vilken som helst. Andra appar når dina enheter bara via fönstren Öppna och Spara: så är dina filer skyddade från dem."
 }

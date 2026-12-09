@@ -268,6 +268,13 @@ Kirigami.ScrollablePage {
                     wrapMode: Text.Wrap
                     text: L.t("Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.")
                 }
+                // game-launcher-drives: these launchers see every drive, other apps only through Open/Save windows
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    opacity: 0.7
+                    text: L.t("Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.")
+                }
                 QQC2.Label {
                     visible: games.gameDrives.length === 0
                     Layout.fillWidth: true

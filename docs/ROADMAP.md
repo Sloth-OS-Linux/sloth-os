@@ -108,6 +108,14 @@ Sloth Center → Disks → "Where apps are stored":
       sentence, "Back up now" opened File backup, "Show the drives" opened Disks, the same states again stayed
       quiet, worn -> failing spoke again, a drive fine again was forgotten; the real service ran clean (all ok)
 
+- [x] The game launchers see every drive (the user, 2026-12-10: "no Flatpak sandbox misery, if it's safe"): Steam,
+      Heroic, Lutris and Bottles get /run/media and every drive under /var/mnt in a system-wide override
+      (libexec/sloth-os/game-launcher-drives, at every start and after app-storage changes). The apps' own data on
+      a drive (sloth-os-apps, or a folder bound by hand) stays closed: it holds every app's private data. Other apps
+      only through the Open/Save windows; Games -> "Drives for games" says so. VM-tested: USB and drive visible,
+      sloth-os-apps hidden, after moving the apps back the whole drive opened and the old entry went away; on the
+      user's machine (manual binds) the flatpak folder is left out
+
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):

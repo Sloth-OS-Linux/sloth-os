@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "ドライブに劣化の兆候があります",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "このドライブには Sloth OS があります。故障するとコンピューターが起動しなくなります。",
   "Your apps are on this drive: if it fails, they can't start.": "このドライブにはアプリがあります。故障するとアプリが起動しなくなります。",
-  "Show the drives": "ドライブを表示"
+  "Show the drives": "ドライブを表示",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris、Bottles は、このコンピューターのすべてのドライブと USB ドライブを使えるので、ゲームはどのドライブに置いてもかまいません。ほかのアプリは「開く」と「保存」のウィンドウを通してしかドライブにアクセスできないため、ファイルは守られています。"
 }

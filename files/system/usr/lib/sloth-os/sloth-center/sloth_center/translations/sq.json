@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Një disk tregon shenja konsumimi",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS është në këtë disk: nëse prishet, kompjuteri nuk do të niset.",
   "Your apps are on this drive: if it fails, they can't start.": "Aplikacionet tuaja janë në këtë disk: nëse prishet, nuk do të hapen.",
-  "Show the drives": "Shfaq disqet"
+  "Show the drives": "Shfaq disqet",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris dhe Bottles mund të përdorin çdo disk në këtë kompjuter dhe disqet USB, kështu që lojërat tuaja mund të jenë në cilindo prej tyre. Aplikacionet e tjera i arrijnë disqet tuaja vetëm përmes dritareve Hap dhe Ruaj: kështu skedarët tuaj janë të sigurt prej tyre."
 }

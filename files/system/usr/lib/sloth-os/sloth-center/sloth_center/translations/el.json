@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Ένας δίσκος δείχνει σημάδια φθοράς",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Το Sloth OS είναι σε αυτόν τον δίσκο: αν χαλάσει, ο υπολογιστής δεν θα ξεκινά.",
   "Your apps are on this drive: if it fails, they can't start.": "Οι εφαρμογές σας είναι σε αυτόν τον δίσκο: αν χαλάσει, δεν θα ανοίγουν.",
-  "Show the drives": "Εμφάνιση των δίσκων"
+  "Show the drives": "Εμφάνιση των δίσκων",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Τα Steam, Heroic, Lutris και Bottles μπορούν να χρησιμοποιούν κάθε δίσκο του υπολογιστή και τους δίσκους USB, οπότε τα παιχνίδια σας μπορούν να είναι σε οποιονδήποτε. Οι άλλες εφαρμογές φτάνουν στους δίσκους σας μόνο μέσα από τα παράθυρα Άνοιγμα και Αποθήκευση: έτσι τα αρχεία σας είναι ασφαλή από αυτές."
 }

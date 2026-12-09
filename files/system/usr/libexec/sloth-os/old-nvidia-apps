@@ -30,6 +30,8 @@ APPS = (
     "com.heroicgameslauncher.hgl", "io.itch.itch",
 )
 CONTENT = MARK + "\n[Environment]\nLIBGL_ALWAYS_SOFTWARE=1\n"
+# only the drive access of the game launchers (game-launcher-drives, which runs after us and adds it back)
+DRIVES_MARK = "# Sloth OS: the game launchers see every drive"
 
 
 def old_nvidia_on_nouveau():
@@ -58,7 +60,7 @@ def main():
         except OSError:
             continue
         ours = current is not None and current.startswith(MARK)
-        if wanted and current is None:
+        if wanted and (current is None or current.startswith(DRIVES_MARK)):
             OVERRIDES.mkdir(parents=True, exist_ok=True)
             path.write_text(CONTENT, encoding="utf-8")
             changed += 1

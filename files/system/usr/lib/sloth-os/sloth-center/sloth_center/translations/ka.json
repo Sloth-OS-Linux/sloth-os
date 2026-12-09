@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "დისკს ცვეთის ნიშნები აქვს",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "ამ დისკზეა Sloth OS: თუ გაფუჭდა, კომპიუტერი არ ჩაირთვება.",
   "Your apps are on this drive: if it fails, they can't start.": "ამ დისკზეა თქვენი აპები: თუ გაფუჭდა, ისინი არ გაეშვება.",
-  "Show the drives": "დისკების ჩვენება"
+  "Show the drives": "დისკების ჩვენება",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam-ს, Heroic-ს, Lutris-სა და Bottles-ს შეუძლიათ ამ კომპიუტერის ყველა დისკის და USB დისკების გამოყენება, ასე რომ თამაშები ნებისმიერზე შეიძლება იყოს. სხვა აპები თქვენს დისკებს მხოლოდ გახსნისა და შენახვის ფანჯრებით წვდებიან: ასე თქვენი ფაილები მათგან დაცულია."
 }

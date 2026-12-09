@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "一个驱动器出现磨损迹象",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS 在这个驱动器上：如果它损坏，电脑将无法启动。",
   "Your apps are on this drive: if it fails, they can't start.": "你的应用在这个驱动器上：如果它损坏，应用将无法启动。",
-  "Show the drives": "显示驱动器"
+  "Show the drives": "显示驱动器",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris 和 Bottles 可以使用这台电脑上的所有驱动器以及 USB 驱动器，所以你的游戏可以放在任何一个上。其他应用只能通过“打开”和“保存”窗口访问你的驱动器：这样你的文件就不会受到它们的影响。"
 }

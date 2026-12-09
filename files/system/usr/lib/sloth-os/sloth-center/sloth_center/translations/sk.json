@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Disk vykazuje známky opotrebenia",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Na tomto disku je Sloth OS: ak zlyhá, počítač sa nespustí.",
   "Your apps are on this drive: if it fails, they can't start.": "Na tomto disku sú vaše aplikácie: ak zlyhá, nespustia sa.",
-  "Show the drives": "Zobraziť disky"
+  "Show the drives": "Zobraziť disky",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris a Bottles môžu používať všetky disky v tomto počítači aj disky USB, takže hry môžu byť na ktoromkoľvek z nich. Ostatné aplikácie sa k diskom dostanú len cez okná Otvoriť a Uložiť: vaše súbory sú tak pred nimi v bezpečí."
 }

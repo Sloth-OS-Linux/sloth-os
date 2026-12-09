@@ -1449,5 +1449,6 @@
   "A drive is showing signs of wear": "Диск показывает признаки износа",
   "Sloth OS is on this drive: if it fails, the computer won't start.": "На этом диске Sloth OS: если он выйдет из строя, компьютер не запустится.",
   "Your apps are on this drive: if it fails, they can't start.": "На этом диске ваши приложения: если он выйдет из строя, они не запустятся.",
-  "Show the drives": "Показать диски"
+  "Show the drives": "Показать диски",
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris и Bottles могут использовать все диски этого компьютера и USB-накопители, так что игры могут быть на любом из них. Остальные приложения получают доступ к дискам только через окна «Открыть» и «Сохранить»: так ваши файлы защищены от них."
 }
