@@ -56,6 +56,18 @@ Sloth Center → Disks → "Where apps are stored":
       service (a oneshot unit in /run), not from the VM's serial debug shell (initrc_t: SELinux denies rsync there)
 - [ ] The CI image of the last commit in the VM, then the test branch can go to main with the user's OK
 
+### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
+- [ ] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
+      gets worse, or after a week), with the other drive named if the apps could go there; the button opens Disks
+- [ ] A games drive for Steam: the Steam Flatpak can't see other drives, so it can't add a library there. Sloth
+      Center -> Games (or Disks): pick a drive, Steam gets access to it (flatpak override --filesystem), in a click
+- [ ] Taking over a move done by hand (the user's machine: /etc/fstab binds, "manual" mode): "Take it over" turns
+      it into app-storage's own setup (units, state), so move back, a missing drive and deleted accounts work there
+- [ ] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth
+      Center with "Repair" (installs what is missing / flatpak repair)
+- [ ] Preparing an empty drive for the apps: when only an NTFS/exFAT or empty drive is there, offer to prepare it
+      (Linux file system, everything on it erased, a clear warning, the drive named), then the move offers it
+
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):
