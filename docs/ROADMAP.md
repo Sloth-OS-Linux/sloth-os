@@ -50,7 +50,8 @@ Sloth Center → Disks → "Where apps are stored":
       KDE's Users page) works with no error and the .path unit's prune removes its units and copy, prune also cleans
       up an account deleted while it did not watch, factory-reset "keep" keeps the user@<uid>.service.wants links,
       drive missing at sign-in: the session starts after 20 s, Sloth Center says "missing", nothing can be written
-      into the folder. home-snapshots' fix checked (the old one failed on the apps' caches on the ext4 drive).
+      into the folder; "Forget that drive" from that card (units and state gone, nothing listed as failed, the
+      folders the account's own and writable again). home-snapshots' fix checked (the old one failed on the apps' caches on the ext4 drive).
       Added: `systemctl reset-failed` for removed units (not listed as failed). Test hint: run app-storage as a
       service (a oneshot unit in /run), not from the VM's serial debug shell (initrc_t: SELinux denies rsync there)
 - [ ] The CI image of the last commit in the VM, then the test branch can go to main with the user's OK
