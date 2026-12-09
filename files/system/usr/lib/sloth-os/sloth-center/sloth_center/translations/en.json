@@ -251,5 +251,12 @@
   "Parental controls: “Ask for more time” now asks a parent, and the website filter covers every program.": "Parental controls: “Ask for more time” now asks a parent, and the website filter covers every program.",
   "The system disk is getting full": "The system disk is getting full",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.",
+  "Drives for games": "Drives for games",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.",
+  "Use it for games": "Use it for games",
+  "Steam uses it": "Steam uses it",
+  "Close Steam first: it would undo the change while running.": "Close Steam first: it would undo the change while running.",
+  "Couldn't prepare the drive.": "Couldn't prepare the drive.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Done. When you install a game, Steam offers {drive} too, and games can move there."
 }

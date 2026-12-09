@@ -1409,5 +1409,12 @@
   "Forget it": "Elfelejtés",
   "The system disk is getting full": "Kezd betelni a rendszerlemez",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Már csak {free} szabad a rendszerlemezen. Az appok átkerülhetnek ide: {drive}, ott több a hely. A Sloth Center elintézi.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Már csak {free} szabad a rendszerlemezen. A frissítéseknek és az új appoknak hely kell: a Sloth Center megmutatja, mi foglalja a helyet, és mi törölhető."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Már csak {free} szabad a rendszerlemezen. A frissítéseknek és az új appoknak hely kell: a Sloth Center megmutatja, mi foglalja a helyet, és mi törölhető.",
+  "Drives for games": "Meghajtók a játékoknak",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "A Steam a rendszerlemezre teszi a játékokat. A gép egy másik meghajtója is tárolhatja őket: utána a Steam felajánlja, amikor játékot telepítesz, és a játékok át is költözhetnek oda.",
+  "Use it for games": "Legyen a játékoké",
+  "Steam uses it": "A Steam használja",
+  "Close Steam first: it would undo the change while running.": "Előbb zárd be a Steamet: futás közben visszacsinálná a változtatást.",
+  "Couldn't prepare the drive.": "Nem sikerült előkészíteni a meghajtót.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Kész. Ha játékot telepítesz, a Steam ezt is felajánlja: {drive}, és a játékok át is költözhetnek oda."
 }

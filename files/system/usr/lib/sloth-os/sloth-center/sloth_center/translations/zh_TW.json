@@ -1409,5 +1409,12 @@
   "Forget it": "忘記",
   "The system disk is getting full": "系統磁碟空間快滿了",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "系統磁碟只剩 {free}。應用程式可以移到空間更大的 {drive}：Sloth Center 會幫你完成。",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "系統磁碟只剩 {free}。更新和新的應用程式都需要空間：Sloth Center 會顯示哪些東西佔用空間、哪些可以刪除。"
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "系統磁碟只剩 {free}。更新和新的應用程式都需要空間：Sloth Center 會顯示哪些東西佔用空間、哪些可以刪除。",
+  "Drives for games": "用於遊戲的磁碟",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam 會把遊戲放在系統磁碟上。這台電腦的另一顆磁碟也可以存放遊戲：設定後，安裝遊戲時 Steam 會提供它，遊戲也可以移過去。",
+  "Use it for games": "用於遊戲",
+  "Steam uses it": "Steam 正在使用",
+  "Close Steam first: it would undo the change while running.": "請先關閉 Steam：它在執行時會復原這項變更。",
+  "Couldn't prepare the drive.": "無法準備這顆磁碟。",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "完成。安裝遊戲時，Steam 也會提供 {drive}，遊戲也可以移過去。"
 }

@@ -1409,5 +1409,12 @@
   "Forget it": "Pamiršti",
   "The system disk is getting full": "Sistemos diskas pildosi",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sistemos diske liko tik {free}. Programos gali persikelti į {drive}, kur daugiau vietos: Sloth Center tai padarys už jus.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistemos diske liko tik {free}. Atnaujinimams ir naujoms programoms reikia vietos: Sloth Center parodo, kas užima vietą ir ką galima pašalinti."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistemos diske liko tik {free}. Atnaujinimams ir naujoms programoms reikia vietos: Sloth Center parodo, kas užima vietą ir ką galima pašalinti.",
+  "Drives for games": "Diskai žaidimams",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam deda žaidimus į sistemos diską. Juos gali laikyti ir kitas šio kompiuterio diskas: tada Steam jį pasiūlys diegiant žaidimą, o žaidimai galės ten persikelti.",
+  "Use it for games": "Naudoti žaidimams",
+  "Steam uses it": "Steam jį naudoja",
+  "Close Steam first: it would undo the change while running.": "Pirmiausia uždarykite Steam: veikdamas jis atšauktų pakeitimą.",
+  "Couldn't prepare the drive.": "Nepavyko paruošti disko.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Atlikta. Diegiant žaidimą Steam pasiūlys ir {drive}, o žaidimai galės ten persikelti."
 }

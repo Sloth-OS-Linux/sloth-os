@@ -1409,5 +1409,12 @@
   "Forget it": "Ұмыту",
   "The system disk is getting full": "Жүйелік диск толып келеді",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Жүйелік дискіде тек {free} қалды. Қолданбаларды {drive} дискіне көшіруге болады, онда орын көбірек: Sloth Center мұны сіз үшін жасайды.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Жүйелік дискіде тек {free} қалды. Жаңартулар мен жаңа қолданбаларға орын керек: Sloth Center орынды не алып жатқанын және нені алып тастауға болатынын көрсетеді."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Жүйелік дискіде тек {free} қалды. Жаңартулар мен жаңа қолданбаларға орын керек: Sloth Center орынды не алып жатқанын және нені алып тастауға болатынын көрсетеді.",
+  "Drives for games": "Ойындарға арналған дискілер",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam ойындарды жүйелік дискіге қояды. Бұл компьютердің басқа дискісі де оларды сақтай алады: сонда Steam ойын орнатқанда оны ұсынады, ал ойындарды сонда көшіруге болады.",
+  "Use it for games": "Ойындар үшін пайдалану",
+  "Steam uses it": "Steam оны пайдаланады",
+  "Close Steam first: it would undo the change while running.": "Алдымен Steam-ді жабыңыз: ол жұмыс істеп тұрғанда өзгерісті кері қайтарады.",
+  "Couldn't prepare the drive.": "Дискіні дайындау мүмкін болмады.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Дайын. Ойын орнатқанда Steam {drive} дискісін де ұсынады, ал ойындарды сонда көшіруге болады."
 }

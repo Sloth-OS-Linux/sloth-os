@@ -1409,5 +1409,12 @@
   "Forget it": "Dimentica",
   "The system disk is getting full": "Il disco di sistema si sta riempiendo",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sul disco di sistema restano solo {free}. Le app possono passare su {drive}, che ha più spazio: Sloth Center lo fa per te.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sul disco di sistema restano solo {free}. Aggiornamenti e nuove app hanno bisogno di spazio: Sloth Center mostra cosa occupa lo spazio e cosa si può togliere."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sul disco di sistema restano solo {free}. Aggiornamenti e nuove app hanno bisogno di spazio: Sloth Center mostra cosa occupa lo spazio e cosa si può togliere.",
+  "Drives for games": "Dischi per i giochi",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam mette i giochi sul disco di sistema. Anche un altro disco di questo computer può contenerli: poi Steam lo propone quando installi un gioco, e i giochi possono spostarsi lì.",
+  "Use it for games": "Usalo per i giochi",
+  "Steam uses it": "Steam lo usa",
+  "Close Steam first: it would undo the change while running.": "Chiudi prima Steam: mentre è aperto annullerebbe la modifica.",
+  "Couldn't prepare the drive.": "Impossibile preparare il disco.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Fatto. Quando installi un gioco, Steam propone anche {drive}, e i giochi possono spostarsi lì."
 }

@@ -1409,5 +1409,12 @@
   "Forget it": "Vergeet dit",
   "The system disk is getting full": "Die stelselskyf word vol",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Daar is net {free} oor op die stelselskyf. Die toepassings kan na {drive} skuif, waar daar meer plek is: Sloth Center doen dit vir jou.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Daar is net {free} oor op die stelselskyf. Bywerkings en nuwe toepassings het plek nodig: Sloth Center wys wat die plek opneem en wat kan weg."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Daar is net {free} oor op die stelselskyf. Bywerkings en nuwe toepassings het plek nodig: Sloth Center wys wat die plek opneem en wat kan weg.",
+  "Drives for games": "Skywe vir speletjies",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam sit speletjies op die stelselskyf. 'n Ander skyf in hierdie rekenaar kan hulle ook hou: dan bied Steam dit aan wanneer jy 'n speletjie installeer, en speletjies kan soontoe skuif.",
+  "Use it for games": "Gebruik vir speletjies",
+  "Steam uses it": "Steam gebruik dit",
+  "Close Steam first: it would undo the change while running.": "Maak Steam eers toe: terwyl dit loop, sal dit die verandering ongedaan maak.",
+  "Couldn't prepare the drive.": "Kon nie die skyf voorberei nie.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Klaar. Wanneer jy 'n speletjie installeer, bied Steam ook {drive} aan, en speletjies kan soontoe skuif."
 }

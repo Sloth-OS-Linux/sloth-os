@@ -248,6 +248,71 @@ Kirigami.ScrollablePage {
             }
         }
 
+        // --- Drives for games: another drive as a Steam library (games.py addGameDrive; app-storage games-drive) ---
+        Kirigami.AbstractCard {
+            Layout.fillWidth: true
+            visible: games.steamInstalled
+            Component.onCompleted: games.refreshDrives()
+            contentItem: ColumnLayout {
+                spacing: Kirigami.Units.smallSpacing
+                RowLayout {
+                    Kirigami.Icon {
+                        source: "drive-harddisk"
+                        implicitWidth: Kirigami.Units.iconSizes.medium
+                        implicitHeight: Kirigami.Units.iconSizes.medium
+                    }
+                    Kirigami.Heading { level: 3; Layout.fillWidth: true; text: L.t("Drives for games") }
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    text: L.t("Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.")
+                }
+                QQC2.Label {
+                    visible: games.gameDrives.length === 0
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    opacity: 0.7
+                    text: L.t("There's no other suitable drive in this computer: it has to be an internal drive with a Linux file system (e.g. Btrfs or ext4).")
+                }
+                Repeater {
+                    model: games.gameDrives
+                    delegate: RowLayout {
+                        required property var modelData
+                        Layout.fillWidth: true
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            elide: Text.ElideRight
+                            text: modelData.name + " · " + modelData.free
+                        }
+                        Kirigami.Icon {
+                            visible: modelData.added
+                            source: "checkmark"
+                            implicitWidth: Kirigami.Units.iconSizes.small
+                            implicitHeight: Kirigami.Units.iconSizes.small
+                        }
+                        QQC2.Label {
+                            visible: modelData.added
+                            text: L.t("Steam uses it")
+                        }
+                        QQC2.BusyIndicator {
+                            visible: games.addingDrive === modelData.path
+                            running: visible
+                            implicitWidth: Kirigami.Units.iconSizes.medium
+                            implicitHeight: Kirigami.Units.iconSizes.medium
+                        }
+                        QQC2.Button {
+                            visible: !modelData.added && games.addingDrive !== modelData.path
+                            enabled: !games.steamRunning && games.addingDrive === ""
+                            icon.name: "list-add"
+                            text: L.t("Use it for games")
+                            onClicked: games.addGameDrive(modelData.path)
+                        }
+                    }
+                }
+            }
+        }
+
         // --- "Will it run?": how well a game runs, from other players' reports (sloth_common.game_check) ---
         Kirigami.AbstractCard {
             Layout.fillWidth: true

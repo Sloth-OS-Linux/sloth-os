@@ -1409,5 +1409,12 @@
   "Forget it": "Unut",
   "The system disk is getting full": "Sistem diski doluyor",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Sistem diskinde yalnızca {free} kaldı. Uygulamalar daha fazla yer olan {drive} sürücüsüne taşınabilir: Sloth Center bunu sizin için yapar.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistem diskinde yalnızca {free} kaldı. Güncellemeler ve yeni uygulamalar yer ister: Sloth Center yeri neyin kapladığını ve neyin silinebileceğini gösterir."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Sistem diskinde yalnızca {free} kaldı. Güncellemeler ve yeni uygulamalar yer ister: Sloth Center yeri neyin kapladığını ve neyin silinebileceğini gösterir.",
+  "Drives for games": "Oyunlar için sürücüler",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam oyunları sistem diskine kurar. Bu bilgisayardaki başka bir sürücü de onları tutabilir: o zaman Steam bir oyun kurarken onu da önerir ve oyunlar oraya taşınabilir.",
+  "Use it for games": "Oyunlar için kullan",
+  "Steam uses it": "Steam kullanıyor",
+  "Close Steam first: it would undo the change while running.": "Önce Steam'i kapatın: açıkken değişikliği geri alır.",
+  "Couldn't prepare the drive.": "Sürücü hazırlanamadı.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Tamam. Bir oyun kurarken Steam {drive} sürücüsünü de önerir ve oyunlar oraya taşınabilir."
 }

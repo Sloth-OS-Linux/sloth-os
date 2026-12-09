@@ -1409,5 +1409,12 @@
   "Forget it": "დავიწყება",
   "The system disk is getting full": "სისტემური დისკი ივსება",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "სისტემურ დისკზე მხოლოდ {free} დარჩა. აპები შეიძლება გადავიდეს {drive}-ზე, სადაც მეტი ადგილია: Sloth Center ამას თქვენ ნაცვლად გააკეთებს.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "სისტემურ დისკზე მხოლოდ {free} დარჩა. განახლებებს და ახალ აპებს ადგილი სჭირდება: Sloth Center გაჩვენებთ, რა იკავებს ადგილს და რისი წაშლა შეიძლება."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "სისტემურ დისკზე მხოლოდ {free} დარჩა. განახლებებს და ახალ აპებს ადგილი სჭირდება: Sloth Center გაჩვენებთ, რა იკავებს ადგილს და რისი წაშლა შეიძლება.",
+  "Drives for games": "დისკები თამაშებისთვის",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam თამაშებს სისტემურ დისკზე აყენებს. ამ კომპიუტერის სხვა დისკსაც შეუძლია მათი შენახვა: მაშინ Steam მას თამაშის დაყენებისას შემოგთავაზებთ, და თამაშები იქ გადავა.",
+  "Use it for games": "თამაშებისთვის გამოყენება",
+  "Steam uses it": "Steam მას იყენებს",
+  "Close Steam first: it would undo the change while running.": "ჯერ დახურეთ Steam: გაშვებული ცვლილებას გააუქმებდა.",
+  "Couldn't prepare the drive.": "დისკის მომზადება ვერ მოხერხდა.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "მზადაა. თამაშის დაყენებისას Steam {drive}-საც შემოგთავაზებთ, და თამაშები იქ გადავა."
 }

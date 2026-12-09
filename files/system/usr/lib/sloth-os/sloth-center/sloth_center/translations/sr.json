@@ -1409,5 +1409,12 @@
   "Forget it": "Заборави",
   "The system disk is getting full": "Системски диск се пуни",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "На системском диску остало је само {free}. Апликације могу да пређу на {drive}, где има више места: Sloth Center то ради уместо вас.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "На системском диску остало је само {free}. Ажурирањима и новим апликацијама треба места: Sloth Center показује шта заузима простор и шта може да се уклони."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "На системском диску остало је само {free}. Ажурирањима и новим апликацијама треба места: Sloth Center показује шта заузима простор и шта може да се уклони.",
+  "Drives for games": "Дискови за игре",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam ставља игре на системски диск. И други диск у овом рачунару може да их чува: Steam ће га тада понудити при инсталирању игре, а игре могу да пређу тамо.",
+  "Use it for games": "Користи за игре",
+  "Steam uses it": "Steam га користи",
+  "Close Steam first: it would undo the change while running.": "Прво затворите Steam: док ради, поништио би промену.",
+  "Couldn't prepare the drive.": "Диск није могуће припремити.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Готово. Када инсталирате игру, Steam нуди и {drive}, а игре могу да пређу тамо."
 }

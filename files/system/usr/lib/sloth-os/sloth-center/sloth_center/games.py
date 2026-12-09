@@ -6,7 +6,9 @@ it overwrites it on exit. For Windows programs (sloth-exe) it goes into the prog
 .exe handler applies it when starting. No password is needed: everything is in the user's own folder.
 Moving a Steam game is sloth_common.apps.steam_library (in the background: copying a big game takes a while).
 """
+import json
 import logging
+import os
 import re
 import subprocess
 import threading
@@ -194,6 +196,8 @@ class GamesController(QObject):
     _indexed = Signal(bool)  # from the background thread: the "Will it run?" list was downloaded
     _covered = Signal(str, str)  # from the background thread: a game id, its downloaded cover
     _fixed = Signal(str, str)    # from the background thread: a game id, "" / an error / "info:<text>"
+    _drives_ready = Signal(object)   # from the background thread: the drives for games
+    _drive_added = Signal(str, str)  # from the background thread: the drive's name, "" / an error text
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -211,6 +215,9 @@ class GamesController(QObject):
         self._fetching = set()   # the covers being downloaded (once per game and run)
         self._fixing = ""        # the game whose fix is being written (Steam closing first)
         self._fixed.connect(self._on_fixed)
+        self._drives, self._adding_drive = [], ""
+        self._drives_ready.connect(self._on_drives)
+        self._drive_added.connect(self._on_drive_added)
         self._load_index()
         if game_check.needs_download():
             threading.Thread(target=lambda: self._indexed.emit(game_check.download()), daemon=True).start()
@@ -430,6 +437,88 @@ class GamesController(QObject):
                 result = "copy_failed"
             self._moved.emit(game_id, result, place_label(target, root))
         threading.Thread(target=work, daemon=True).start()
+
+    # --- Drives for games: another drive becomes a Steam library (new games can be installed there) ----------
+
+    gameDrives = Property("QVariantList", lambda self: list(self._drives), notify=changed)
+    addingDrive = Property(str, lambda self: self._adding_drive, notify=changed)
+
+    @Slot()
+    def refreshDrives(self):
+        """The internal drives with a Linux file system (not the system disk), each marked if Steam has a library on
+        it already: [{"path", "name", "free", "added"}]."""
+        def work():
+            from . import app_storage
+            root = steam_root()
+            libraries = steam.library_folders(root)[1:] if root else []
+            found = []
+            for t in app_storage.targets():
+                try:
+                    dev = os.stat(t["path"]).st_dev
+                    added = any(os.path.isdir(lib) and os.stat(lib).st_dev == dev for lib in libraries)
+                except OSError:
+                    added = False
+                found.append({"path": t["path"], "name": t["name"], "free": t["free"], "added": added})
+            self._drives_ready.emit(found)
+        threading.Thread(target=work, daemon=True).start()
+
+    def _on_drives(self, found):
+        self._drives = found
+        self.changed.emit()
+
+    @Slot(str)
+    def addGameDrive(self, mount_point):
+        """Makes the drive a Steam library: mounted at every start and a SteamLibrary folder on it (administrator
+        approval, sloth-helper app-storage games-drive), listed in Steam, and the Flatpak Steam may use it."""
+        self._error, self._info = "", ""
+        root = steam_root()
+        drive = next((d for d in self._drives if d["path"] == mount_point), None)
+        if self._adding_drive or not root or drive is None:
+            return
+        if steam_running():
+            self._error = tr("Close Steam first: it would undo the change while running.")
+            self.changed.emit()
+            return
+        self._adding_drive = mount_point
+        self.changed.emit()
+
+        def work():
+            code, result = None, {}
+            try:
+                r = subprocess.run(["pkexec", "/usr/libexec/sloth-os/sloth-helper", "app-storage", "games-drive",
+                                    mount_point], capture_output=True, text=True, timeout=300)
+                code = r.returncode
+                lines = [ln for ln in r.stdout.splitlines() if ln.startswith("{")]
+                result = json.loads(lines[-1]) if lines else {}
+            except (OSError, subprocess.SubprocessError, ValueError) as e:
+                log.warning("games-drive: %s", e)
+            if not result.get("ok"):
+                log.warning("games-drive %s: %s (exit %s)", mount_point, result, code)
+                # 126/127: the password dialog was cancelled or refused
+                self._drive_added.emit(drive["name"], tr("That didn't work. This needs administrator approval.")
+                                       if code in (126, 127) else tr("Couldn't prepare the drive."))
+                return
+            try:
+                steam_library.ensure_library(root, result["path"])
+            except OSError as e:
+                log.warning("steam library %s: %s", result["path"], e)
+                self._drive_added.emit(drive["name"], tr("Couldn't prepare the drive."))
+                return
+            if not steam_library.grant_access(result["path"], steam.is_flatpak(root)):
+                self._drive_added.emit(drive["name"], tr("Couldn't prepare the drive."))
+                return
+            self._drive_added.emit(drive["name"], "")
+        threading.Thread(target=work, daemon=True).start()
+
+    def _on_drive_added(self, name, error):
+        self._adding_drive = ""
+        if error:
+            self._error = error
+        else:
+            self._info = tr("Done. When you install a game, Steam offers {drive} too, and games can move there.",
+                            drive=name)
+        self.refreshDrives()
+        self.refresh()
 
     # --- What's wrong with the game? (sloth_common.steam_doctor; the game-mode service notices) --------------
 

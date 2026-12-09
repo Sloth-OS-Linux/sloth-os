@@ -13,6 +13,8 @@ apps go there too. "back" brings everything home again.
                                    (the apps that were on it have to be installed again)
   app-storage reset                "Remove everything" (factory-reset): like forget, and the copies on the other
                                    drive are deleted too
+  app-storage games-drive <mount point> <uid>   a drive for Steam games (Sloth Center -> Games): mounted at every
+                                   start (/etc/fstab, as for the apps), a SteamLibrary folder on it owned by the account
   app-storage prune                accounts deleted since: their mounts, units and copies go (a .path unit runs it
                                    when /etc/passwd changes)
 move, back and forget print JSON line by line: {"stage": …, "percent": …}, at the end {"ok": …, "error": …}.
@@ -652,6 +654,24 @@ def forget(delete_copies=False):
     return {"ok": True}
 
 
+def games_drive(target, uid):
+    """A drive for an account's Steam games: the same drive checks as for the apps, mounted at every start, and a
+    SteamLibrary folder the account owns (Sloth Center then makes it a Steam library and gives Steam access)."""
+    pw = pwd.getpwuid(uid)
+    if not 1000 <= pw.pw_uid < 60000:
+        raise Failure("failed", "not a person's account")
+    stage("checking", 0)
+    point = make_permanent(check_target(target))
+    lib = Path(point) / "SteamLibrary"
+    if not lib.is_dir():
+        lib.mkdir(mode=0o755)
+        os.chown(lib, pw.pw_uid, pw.pw_gid)
+        run(["restorecon", str(lib)], check=False)
+    elif os.stat(lib).st_uid != pw.pw_uid and not os.access(lib, os.W_OK):
+        raise Failure("failed", f"{lib} belongs to someone else")
+    return {"ok": True, "path": str(lib)}
+
+
 def account_exists(name):
     try:
         pwd.getpwnam(name)
@@ -718,6 +738,8 @@ def main(argv):
             result = forget(delete_copies=True)
         elif op == "prune" and not args:
             result = prune()
+        elif op == "games-drive" and len(args) == 2 and args[0].startswith("/") and args[1].isdigit():
+            result = games_drive(args[0], int(args[1]))
         else:
             out(ok=False, error="unknown operation")
             return 2

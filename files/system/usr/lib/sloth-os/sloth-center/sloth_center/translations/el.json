@@ -1409,5 +1409,12 @@
   "Forget it": "Λήθη",
   "The system disk is getting full": "Ο δίσκος συστήματος γεμίζει",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Στον δίσκο συστήματος έχουν μείνει μόνο {free}. Οι εφαρμογές μπορούν να μεταφερθούν στο {drive}, που έχει περισσότερο χώρο: το Sloth Center το κάνει για εσάς.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Στον δίσκο συστήματος έχουν μείνει μόνο {free}. Οι ενημερώσεις και οι νέες εφαρμογές χρειάζονται χώρο: το Sloth Center δείχνει τι πιάνει χώρο και τι μπορεί να φύγει."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Στον δίσκο συστήματος έχουν μείνει μόνο {free}. Οι ενημερώσεις και οι νέες εφαρμογές χρειάζονται χώρο: το Sloth Center δείχνει τι πιάνει χώρο και τι μπορεί να φύγει.",
+  "Drives for games": "Δίσκοι για παιχνίδια",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Το Steam βάζει τα παιχνίδια στον δίσκο συστήματος. Και άλλος δίσκος του υπολογιστή μπορεί να τα κρατά: τότε το Steam τον προτείνει όταν εγκαθιστάτε παιχνίδι, και τα παιχνίδια μπορούν να μεταφερθούν εκεί.",
+  "Use it for games": "Χρήση για παιχνίδια",
+  "Steam uses it": "Το Steam τον χρησιμοποιεί",
+  "Close Steam first: it would undo the change while running.": "Κλείστε πρώτα το Steam: όσο τρέχει θα αναιρούσε την αλλαγή.",
+  "Couldn't prepare the drive.": "Δεν ήταν δυνατή η προετοιμασία του δίσκου.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Έτοιμο. Όταν εγκαθιστάτε παιχνίδι, το Steam προτείνει και το {drive}, και τα παιχνίδια μπορούν να μεταφερθούν εκεί."
 }

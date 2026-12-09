@@ -1409,5 +1409,12 @@
   "Forget it": "登録解除",
   "The system disk is getting full": "システムディスクの空きが少なくなっています",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "システムディスクの空きは残り {free} です。アプリは空きの多い {drive} に移せます。Sloth Center が代わりに行います。",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "システムディスクの空きは残り {free} です。アップデートや新しいアプリには空きが必要です。Sloth Center で、何が容量を使っているか、何を削除できるかを確認できます。"
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "システムディスクの空きは残り {free} です。アップデートや新しいアプリには空きが必要です。Sloth Center で、何が容量を使っているか、何を削除できるかを確認できます。",
+  "Drives for games": "ゲーム用のドライブ",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam はゲームをシステムディスクに入れます。このコンピューターの別のドライブにも入れられます。設定すると、ゲームのインストール時に Steam がそのドライブを選べるようにし、ゲームを移すこともできます。",
+  "Use it for games": "ゲームに使う",
+  "Steam uses it": "Steam が使用中",
+  "Close Steam first: it would undo the change while running.": "先に Steam を閉じてください。実行中だと変更を元に戻してしまいます。",
+  "Couldn't prepare the drive.": "ドライブを準備できませんでした。",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "完了しました。ゲームをインストールするとき、Steam は {drive} も選べるようになり、ゲームを移すこともできます。"
 }

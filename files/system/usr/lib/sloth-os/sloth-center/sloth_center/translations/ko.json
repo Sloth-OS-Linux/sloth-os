@@ -1409,5 +1409,12 @@
   "Forget it": "잊기",
   "The system disk is getting full": "시스템 디스크가 가득 차고 있습니다",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "시스템 디스크에 {free}만 남았습니다. 앱을 공간이 더 많은 {drive}(으)로 옮길 수 있습니다. Sloth Center가 대신 해 드립니다.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "시스템 디스크에 {free}만 남았습니다. 업데이트와 새 앱에는 공간이 필요합니다. Sloth Center에서 무엇이 공간을 차지하는지, 무엇을 지울 수 있는지 보여 줍니다."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "시스템 디스크에 {free}만 남았습니다. 업데이트와 새 앱에는 공간이 필요합니다. Sloth Center에서 무엇이 공간을 차지하는지, 무엇을 지울 수 있는지 보여 줍니다.",
+  "Drives for games": "게임용 드라이브",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam은 게임을 시스템 디스크에 둡니다. 이 컴퓨터의 다른 드라이브에도 둘 수 있습니다. 그러면 게임을 설치할 때 Steam이 그 드라이브를 제안하고, 게임을 그곳으로 옮길 수도 있습니다.",
+  "Use it for games": "게임에 사용",
+  "Steam uses it": "Steam이 사용 중",
+  "Close Steam first: it would undo the change while running.": "먼저 Steam을 닫으세요. 실행 중이면 변경을 되돌립니다.",
+  "Couldn't prepare the drive.": "드라이브를 준비하지 못했습니다.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "완료했습니다. 게임을 설치할 때 Steam이 {drive}도 제안하고, 게임을 그곳으로 옮길 수도 있습니다."
 }

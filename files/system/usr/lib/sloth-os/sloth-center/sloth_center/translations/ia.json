@@ -1409,5 +1409,12 @@
   "Forget it": "Oblidar lo",
   "The system disk is getting full": "Le disco del systema se plena",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Il resta solmente {free} sur le disco del systema. Le applicationes pote passar a {drive}, que ha plus spatio: Sloth Center lo face pro te.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Il resta solmente {free} sur le disco del systema. Le actualisationes e le nove applicationes require spatio: Sloth Center monstra lo que occupa le spatio e lo que pote partir."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Il resta solmente {free} sur le disco del systema. Le actualisationes e le nove applicationes require spatio: Sloth Center monstra lo que occupa le spatio e lo que pote partir.",
+  "Drives for games": "Discos pro jocos",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam pone le jocos sur le disco del systema. Un altere disco de iste computator pote tener los tamben: alora Steam lo offere quando tu installa un joco, e le jocos pote mover se illac.",
+  "Use it for games": "Usar lo pro jocos",
+  "Steam uses it": "Steam lo usa",
+  "Close Steam first: it would undo the change while running.": "Claude Steam primo: durante que illo functiona, illo disfacerea le cambiamento.",
+  "Couldn't prepare the drive.": "Impossibile preparar le disco.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Facite. Quando tu installa un joco, Steam offere etiam {drive}, e le jocos pote mover se illac."
 }

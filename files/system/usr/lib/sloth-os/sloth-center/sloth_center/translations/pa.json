@@ -1409,5 +1409,12 @@
   "Forget it": "ਭੁੱਲ ਜਾਓ",
   "The system disk is getting full": "ਸਿਸਟਮ ਡਿਸਕ ਭਰ ਰਹੀ ਹੈ",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਸਿਰਫ਼ {free} ਬਚੀ ਹੈ। ਐਪਾਂ {drive} 'ਤੇ ਜਾ ਸਕਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਵੱਧ ਥਾਂ ਹੈ: Sloth Center ਤੁਹਾਡੇ ਲਈ ਇਹ ਕਰ ਦਿੰਦਾ ਹੈ।",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਸਿਰਫ਼ {free} ਬਚੀ ਹੈ। ਅੱਪਡੇਟਾਂ ਅਤੇ ਨਵੀਆਂ ਐਪਾਂ ਨੂੰ ਥਾਂ ਚਾਹੀਦੀ ਹੈ: Sloth Center ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਥਾਂ ਕੌਣ ਲੈ ਰਿਹਾ ਹੈ ਅਤੇ ਕੀ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਸਿਰਫ਼ {free} ਬਚੀ ਹੈ। ਅੱਪਡੇਟਾਂ ਅਤੇ ਨਵੀਆਂ ਐਪਾਂ ਨੂੰ ਥਾਂ ਚਾਹੀਦੀ ਹੈ: Sloth Center ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਥਾਂ ਕੌਣ ਲੈ ਰਿਹਾ ਹੈ ਅਤੇ ਕੀ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।",
+  "Drives for games": "ਗੇਮਾਂ ਲਈ ਡਰਾਈਵਾਂ",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam ਗੇਮਾਂ ਨੂੰ ਸਿਸਟਮ ਡਿਸਕ 'ਤੇ ਰੱਖਦਾ ਹੈ। ਇਸ ਕੰਪਿਊਟਰ ਦੀ ਕੋਈ ਹੋਰ ਡਰਾਈਵ ਵੀ ਉਹਨਾਂ ਨੂੰ ਰੱਖ ਸਕਦੀ ਹੈ: ਫਿਰ ਗੇਮ ਇੰਸਟਾਲ ਕਰਨ ਵੇਲੇ Steam ਇਸਨੂੰ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਅਤੇ ਗੇਮਾਂ ਉੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ।",
+  "Use it for games": "ਗੇਮਾਂ ਲਈ ਵਰਤੋ",
+  "Steam uses it": "Steam ਇਸਨੂੰ ਵਰਤਦਾ ਹੈ",
+  "Close Steam first: it would undo the change while running.": "ਪਹਿਲਾਂ Steam ਬੰਦ ਕਰੋ: ਚੱਲਦੇ ਹੋਏ ਇਹ ਬਦਲਾਅ ਨੂੰ ਵਾਪਸ ਕਰ ਦੇਵੇਗਾ।",
+  "Couldn't prepare the drive.": "ਡਰਾਈਵ ਤਿਆਰ ਨਹੀਂ ਹੋ ਸਕੀ।",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "ਹੋ ਗਿਆ। ਗੇਮ ਇੰਸਟਾਲ ਕਰਨ ਵੇਲੇ Steam {drive} ਵੀ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਅਤੇ ਗੇਮਾਂ ਉੱਥੇ ਜਾ ਸਕਦੀਆਂ ਹਨ।"
 }

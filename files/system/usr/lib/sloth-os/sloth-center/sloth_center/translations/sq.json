@@ -1409,5 +1409,12 @@
   "Forget it": "Harroje",
   "The system disk is getting full": "Disku i sistemit po mbushet",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Në diskun e sistemit kanë mbetur vetëm {free}. Aplikacionet mund të kalojnë te {drive}, ku ka më shumë vend: Sloth Center e bën për ju.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Në diskun e sistemit kanë mbetur vetëm {free}. Përditësimet dhe aplikacionet e reja kanë nevojë për vend: Sloth Center tregon çfarë e zë vendin dhe çfarë mund të hiqet."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Në diskun e sistemit kanë mbetur vetëm {free}. Përditësimet dhe aplikacionet e reja kanë nevojë për vend: Sloth Center tregon çfarë e zë vendin dhe çfarë mund të hiqet.",
+  "Drives for games": "Disqe për lojërat",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam i vendos lojërat në diskun e sistemit. Edhe një disk tjetër i këtij kompjuteri mund t'i mbajë: atëherë Steam e ofron kur instaloni një lojë, dhe lojërat mund të kalojnë atje.",
+  "Use it for games": "Përdore për lojëra",
+  "Steam uses it": "Steam e përdor",
+  "Close Steam first: it would undo the change while running.": "Mbyllni fillimisht Steam: ndërsa punon, do ta zhbënte ndryshimin.",
+  "Couldn't prepare the drive.": "Disku nuk u përgatit dot.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "U krye. Kur instaloni një lojë, Steam ofron edhe {drive}, dhe lojërat mund të kalojnë atje."
 }

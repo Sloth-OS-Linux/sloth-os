@@ -1409,5 +1409,12 @@
   "Forget it": "Забыць",
   "The system disk is getting full": "Сістэмны дыск запаўняецца",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "На сістэмным дыску засталося толькі {free}. Праграмы можна перанесці на {drive}, там больш месца: Sloth Center зробіць гэта за вас.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "На сістэмным дыску засталося толькі {free}. Абнаўленням і новым праграмам патрэбна месца: Sloth Center пакажа, што займае месца і што можна прыбраць."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "На сістэмным дыску засталося толькі {free}. Абнаўленням і новым праграмам патрэбна месца: Sloth Center пакажа, што займае месца і што можна прыбраць.",
+  "Drives for games": "Дыскі для гульняў",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam ставіць гульні на сістэмны дыск. Іх можа захоўваць і іншы дыск гэтага камп'ютара: тады Steam прапануе яго пры ўсталяванні гульні, а гульні можна будзе перанесці туды.",
+  "Use it for games": "Выкарыстоўваць для гульняў",
+  "Steam uses it": "Steam выкарыстоўвае яго",
+  "Close Steam first: it would undo the change while running.": "Спачатку зачыніце Steam: пакуль ён працуе, ён адменіць змяненне.",
+  "Couldn't prepare the drive.": "Не ўдалося падрыхтаваць дыск.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Гатова. Пры ўсталяванні гульні Steam прапануе і {drive}, а гульні можна перанесці туды."
 }

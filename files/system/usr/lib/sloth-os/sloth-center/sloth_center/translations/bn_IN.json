@@ -1409,5 +1409,12 @@
   "Forget it": "ভুলে যান",
   "The system disk is getting full": "সিস্টেম ডিস্ক ভরে আসছে",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "সিস্টেম ডিস্কে মাত্র {free} বাকি আছে। অ্যাপগুলো {drive}-এ যেতে পারে, সেখানে বেশি জায়গা আছে: Sloth Center আপনার হয়ে এটা করে দেয়।",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "সিস্টেম ডিস্কে মাত্র {free} বাকি আছে। আপডেট আর নতুন অ্যাপের জায়গা দরকার: কী জায়গা নিচ্ছে আর কী সরানো যায়, Sloth Center তা দেখায়।"
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "সিস্টেম ডিস্কে মাত্র {free} বাকি আছে। আপডেট আর নতুন অ্যাপের জায়গা দরকার: কী জায়গা নিচ্ছে আর কী সরানো যায়, Sloth Center তা দেখায়।",
+  "Drives for games": "গেমের জন্য ড্রাইভ",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam গেমগুলো সিস্টেম ডিস্কে রাখে। এই কম্পিউটারের অন্য একটি ড্রাইভও সেগুলো রাখতে পারে: তখন গেম ইনস্টল করার সময় Steam সেটি দেখায়, আর গেমগুলো সেখানে সরানো যায়।",
+  "Use it for games": "গেমের জন্য ব্যবহার করুন",
+  "Steam uses it": "Steam এটি ব্যবহার করছে",
+  "Close Steam first: it would undo the change while running.": "আগে Steam বন্ধ করুন: চালু থাকলে এটি পরিবর্তনটি বাতিল করে দেবে।",
+  "Couldn't prepare the drive.": "ড্রাইভটি প্রস্তুত করা গেল না।",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "হয়ে গেছে। গেম ইনস্টল করার সময় Steam {drive}-ও দেখাবে, আর গেমগুলো সেখানে সরানো যায়।"
 }

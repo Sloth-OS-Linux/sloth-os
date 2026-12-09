@@ -1409,5 +1409,12 @@
   "Forget it": "மறந்துவிடு",
   "The system disk is getting full": "கணினி வட்டு நிரம்பி வருகிறது",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "கணினி வட்டில் {free} மட்டுமே மீதம் உள்ளது. அதிக இடம் உள்ள {drive} க்கு செயலிகளை நகர்த்தலாம்: Sloth Center உங்களுக்காக அதைச் செய்யும்.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "கணினி வட்டில் {free} மட்டுமே மீதம் உள்ளது. புதுப்பிப்புகளுக்கும் புதிய செயலிகளுக்கும் இடம் தேவை: எது இடத்தைப் பிடிக்கிறது, எதை நீக்கலாம் என்பதை Sloth Center காட்டும்."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "கணினி வட்டில் {free} மட்டுமே மீதம் உள்ளது. புதுப்பிப்புகளுக்கும் புதிய செயலிகளுக்கும் இடம் தேவை: எது இடத்தைப் பிடிக்கிறது, எதை நீக்கலாம் என்பதை Sloth Center காட்டும்.",
+  "Drives for games": "விளையாட்டுகளுக்கான இயக்கிகள்",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam விளையாட்டுகளை கணினி வட்டில் வைக்கிறது. இந்தக் கணினியின் வேறொரு இயக்கியும் அவற்றை வைத்திருக்கலாம்: பின்னர் விளையாட்டை நிறுவும்போது Steam அதை வழங்கும், விளையாட்டுகளையும் அங்கு நகர்த்தலாம்.",
+  "Use it for games": "விளையாட்டுகளுக்குப் பயன்படுத்து",
+  "Steam uses it": "Steam இதைப் பயன்படுத்துகிறது",
+  "Close Steam first: it would undo the change while running.": "முதலில் Steam-ஐ மூடுங்கள்: இயங்கும்போது அது மாற்றத்தைத் திரும்பப் பெறும்.",
+  "Couldn't prepare the drive.": "இயக்கியைத் தயார் செய்ய முடியவில்லை.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "முடிந்தது. விளையாட்டை நிறுவும்போது Steam {drive}-ஐயும் வழங்கும், விளையாட்டுகளையும் அங்கு நகர்த்தலாம்."
 }

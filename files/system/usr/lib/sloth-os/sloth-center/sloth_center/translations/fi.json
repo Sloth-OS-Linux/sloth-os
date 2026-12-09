@@ -1409,5 +1409,12 @@
   "Forget it": "Unohda",
   "The system disk is getting full": "Järjestelmälevy on täyttymässä",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "Järjestelmälevyllä on jäljellä vain {free}. Sovellukset voivat siirtyä levylle {drive}, jossa on enemmän tilaa: Sloth Center hoitaa sen puolestasi.",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Järjestelmälevyllä on jäljellä vain {free}. Päivitykset ja uudet sovellukset tarvitsevat tilaa: Sloth Center näyttää, mikä vie tilaa ja mitä voi poistaa."
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "Järjestelmälevyllä on jäljellä vain {free}. Päivitykset ja uudet sovellukset tarvitsevat tilaa: Sloth Center näyttää, mikä vie tilaa ja mitä voi poistaa.",
+  "Drives for games": "Levyt peleille",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steam asentaa pelit järjestelmälevylle. Myös tietokoneen toinen levy voi säilyttää niitä: silloin Steam tarjoaa sitä peliä asennettaessa, ja pelit voivat siirtyä sinne.",
+  "Use it for games": "Käytä peleille",
+  "Steam uses it": "Steam käyttää sitä",
+  "Close Steam first: it would undo the change while running.": "Sulje Steam ensin: käynnissä ollessaan se kumoaisi muutoksen.",
+  "Couldn't prepare the drive.": "Levyä ei voitu valmistella.",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "Valmis. Kun asennat pelin, Steam tarjoaa myös levyä {drive}, ja pelit voivat siirtyä sinne."
 }

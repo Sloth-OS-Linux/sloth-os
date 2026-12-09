@@ -84,6 +84,8 @@ Operations:
   app-storage move <mount point>|back|forget     the apps (Flatpak) on another internal drive, or back on the system
                                                  disk; forget: that drive is gone for good (/usr/libexec/sloth-os/
                                                  app-storage; JSON lines on the output)
+  app-storage games-drive <mount point>          a drive for the caller's Steam games: mounted at every start, a
+                                                 SteamLibrary folder on it owned by the caller
 
 The parental controls (child-*) and the guest account (guest-*) are available only as sloth-helper-family
 (org.slothos.helper.family, Sloth Center's "users" topic); child-* only on ordinary accounts other than the caller's:
@@ -1150,6 +1152,14 @@ def main(argv):
         # copying the apps takes minutes and prints its progress line by line, so it produces the output directly
         sys.stdout.flush()
         os.execv(APP_STORAGE, [APP_STORAGE, *args])
+    elif op == "app-storage" and not VERSIONS_ONLY and len(args) == 2 and args[0] == "games-drive" \
+            and MOUNT_POINT_RE.match(args[1]) and ".." not in args[1].split("/"):
+        caller = _caller()
+        if caller is None:
+            print(json.dumps({"ok": False, "error": "pkexec only"}))
+            return 1
+        sys.stdout.flush()
+        os.execv(APP_STORAGE, [APP_STORAGE, "games-drive", args[1], str(caller.pw_uid)])
     elif op == "factory-reset-cancel" and not args and not VERSIONS_ONLY:
         r = subprocess.run([FACTORY_RESET, "cancel"], capture_output=True, text=True, timeout=600)
         try:

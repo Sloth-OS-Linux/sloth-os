@@ -59,8 +59,10 @@ Sloth Center → Disks → "Where apps are stored":
 ### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
 - [ ] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
       gets worse, or after a week), with the other drive named if the apps could go there; the button opens Disks
-- [ ] A games drive for Steam: the Steam Flatpak can't see other drives, so it can't add a library there. Sloth
-      Center -> Games (or Disks): pick a drive, Steam gets access to it (flatpak override --filesystem), in a click
+- [x] A games drive for Steam: the Steam Flatpak can't see other drives, so it can't add a library there. Sloth
+      Center -> Games -> "Drives for games": pick a drive, it gets a SteamLibrary folder (root, mounted for good),
+      Steam lists it and gets access (flatpak override --filesystem), in a click. Tested in the VM (fake Steam
+      folder: folder, libraryfolders.vdf, override, "Steam uses it"; the root account is refused)
 - [ ] Taking over a move done by hand (the user's machine: /etc/fstab binds, "manual" mode): "Take it over" turns
       it into app-storage's own setup (units, state), so move back, a missing drive and deleted accounts work there
 - [ ] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth

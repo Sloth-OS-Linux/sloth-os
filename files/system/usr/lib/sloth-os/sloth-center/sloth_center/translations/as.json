@@ -1409,5 +1409,12 @@
   "Forget it": "পাহৰি যাওক",
   "The system disk is getting full": "চিষ্টেম ডিস্ক ভৰি আহিছে",
   "Only {free} is left on the system disk. The apps can move to {drive}, which has more room: Sloth Center does it for you.": "চিষ্টেম ডিস্কত মাত্ৰ {free} বাকী আছে। এপবোৰ {drive}লৈ যাব পাৰে, তাত বেছি ঠাই আছে: Sloth Centerএ আপোনাৰ হৈ এই কাম কৰি দিয়ে।",
-  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "চিষ্টেম ডিস্কত মাত্ৰ {free} বাকী আছে। আপডেট আৰু নতুন এপৰ বাবে ঠাই লাগে: কিহে ঠাই লৈছে আৰু কি আঁতৰাব পাৰি, Sloth Centerএ দেখুৱায়।"
+  "Only {free} is left on the system disk. Updates and new apps need room: Sloth Center shows what takes the space and what can go.": "চিষ্টেম ডিস্কত মাত্ৰ {free} বাকী আছে। আপডেট আৰু নতুন এপৰ বাবে ঠাই লাগে: কিহে ঠাই লৈছে আৰু কি আঁতৰাব পাৰি, Sloth Centerএ দেখুৱায়।",
+  "Drives for games": "খেলৰ বাবে ড্ৰাইভ",
+  "Steam puts games on the system disk. Another drive in this computer can hold them too: then Steam offers it when you install a game, and games can move there.": "Steamএ খেলবোৰ চিষ্টেম ডিস্কত ৰাখে। এই কম্পিউটাৰৰ আন এটা ড্ৰাইভেও সেইবোৰ ৰাখিব পাৰে: তেতিয়া খেল ইনষ্টল কৰোঁতে Steamএ সেইটো দেখুৱায়, আৰু খেলবোৰ তালৈ নিব পাৰি।",
+  "Use it for games": "খেলৰ বাবে ব্যৱহাৰ কৰক",
+  "Steam uses it": "Steamএ ইয়াক ব্যৱহাৰ কৰিছে",
+  "Close Steam first: it would undo the change while running.": "প্ৰথমে Steam বন্ধ কৰক: চলি থাকিলে ই সলনিটো ঘূৰাই দিব।",
+  "Couldn't prepare the drive.": "ড্ৰাইভটো প্ৰস্তুত কৰিব পৰা নগ'ল।",
+  "Done. When you install a game, Steam offers {drive} too, and games can move there.": "হৈ গ'ল। খেল ইনষ্টল কৰোঁতে Steamএ {drive}-ও দেখুৱাব, আৰু খেলবোৰ তালৈ নিব পাৰি।"
 }
