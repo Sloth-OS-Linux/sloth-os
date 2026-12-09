@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Έτοιμο. Το Sloth Center φροντίζει τώρα τις εφαρμογές στο {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Το Sloth Center δεν μπόρεσε να το αναλάβει, οπότε όλα έμειναν όπως ήταν.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Στο {drive}, μεταφερμένες εκεί με το χέρι παλαιότερα. Το Sloth Center μπορεί να το αναλάβει: τότε μπορεί να φέρει πίσω τις εφαρμογές, σας λέει όταν λείπει ο δίσκος και καθαρίζει μετά από διαγραμμένους λογαριασμούς. Οι εφαρμογές μένουν εκεί που είναι.",
-  "Take it over": "Ανάληψη"
+  "Take it over": "Ανάληψη",
+  "These apps can't start, because a part they need is missing: {names}": "Αυτές οι εφαρμογές δεν ξεκινούν, γιατί λείπει ένα μέρος που χρειάζονται: {names}",
+  "Repairing the apps… This downloads what they need.": "Επισκευή των εφαρμογών… Κατεβαίνει ό,τι χρειάζονται.",
+  "Repaired. The apps can start again.": "Επισκευάστηκαν. Οι εφαρμογές ξεκινούν ξανά.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Δεν ήταν δυνατή η επισκευή. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά.",
+  "Can't start: a part it needs is missing": "Δεν ξεκινά: λείπει ένα απαραίτητο μέρος"
 }

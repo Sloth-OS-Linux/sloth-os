@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Tamam. Artık {drive} üzerindeki uygulamalarla Sloth Center ilgileniyor.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center devralamadı, bu yüzden her şey olduğu gibi kaldı.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} üzerinde, daha önce elle taşınmış. Sloth Center bunu devralabilir: o zaman uygulamaları geri getirebilir, sürücü eksikse haber verir ve silinen hesaplardan kalanları temizler. Uygulamalar olduğu yerde kalır.",
-  "Take it over": "Devral"
+  "Take it over": "Devral",
+  "These apps can't start, because a part they need is missing: {names}": "Bu uygulamalar açılmıyor, çünkü ihtiyaç duydukları bir parça eksik: {names}",
+  "Repairing the apps… This downloads what they need.": "Uygulamalar onarılıyor… İhtiyaç duydukları şeyler indiriliyor.",
+  "Repaired. The apps can start again.": "Onarıldı. Uygulamalar yeniden açılıyor.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Onarılamadı. İnternet bağlantısını kontrol edip yeniden deneyin.",
+  "Can't start: a part it needs is missing": "Açılmıyor: gereken bir parça eksik"
 }

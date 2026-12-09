@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "C'est fait. Sloth Center s'occupe maintenant des applications sur {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center n'a pas pu le reprendre, donc tout est resté comme avant.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Sur {drive}, déplacées à la main auparavant. Sloth Center peut le reprendre : il pourra alors ramener les applications, vous prévenir si le disque manque et faire le ménage après les comptes supprimés. Les applications restent où elles sont.",
-  "Take it over": "Le reprendre"
+  "Take it over": "Le reprendre",
+  "These apps can't start, because a part they need is missing: {names}": "Ces applications ne démarrent pas, car il leur manque un élément nécessaire : {names}",
+  "Repairing the apps… This downloads what they need.": "Réparation des applications… Ce dont elles ont besoin est téléchargé.",
+  "Repaired. The apps can start again.": "Réparé. Les applications démarrent à nouveau.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Impossible de les réparer. Vérifiez la connexion à Internet, puis réessayez.",
+  "Can't start: a part it needs is missing": "Ne démarre pas : un élément nécessaire manque"
 }

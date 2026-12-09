@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Valmis. Sloth Center huolehtii nyt levyn {drive} sovelluksista.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center ei voinut ottaa sitä hoitaakseen, joten kaikki jäi ennalleen.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Levyllä {drive}, siirretty sinne aiemmin käsin. Sloth Center voi ottaa sen hoitaakseen: silloin se voi tuoda sovellukset takaisin, kertoo, jos levy puuttuu, ja siivoaa poistettujen tilien jäljet. Sovellukset pysyvät paikallaan.",
-  "Take it over": "Ota hoitoon"
+  "Take it over": "Ota hoitoon",
+  "These apps can't start, because a part they need is missing: {names}": "Nämä sovellukset eivät käynnisty, koska niiltä puuttuu tarvittava osa: {names}",
+  "Repairing the apps… This downloads what they need.": "Korjataan sovelluksia… Niiden tarvitsemat osat ladataan.",
+  "Repaired. The apps can start again.": "Korjattu. Sovellukset käynnistyvät taas.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Korjaus ei onnistunut. Tarkista internetyhteys ja yritä uudelleen.",
+  "Can't start: a part it needs is missing": "Ei käynnisty: tarvittava osa puuttuu"
 }

@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "ແລ້ວ. ຕອນນີ້ Sloth Center ດູແລແອັບຢູ່ {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center ບໍ່ສາມາດຮັບຊ່ວງໄດ້, ສະນັ້ນທຸກຢ່າງຍັງຄືເກົ່າ.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "ຢູ່ {drive}, ເຄີຍຍ້າຍໄປດ້ວຍມືກ່ອນໜ້ານີ້. Sloth Center ສາມາດຮັບຊ່ວງໄດ້: ແລ້ວມັນຈະຍ້າຍແອັບກັບຄືນໄດ້, ແຈ້ງເມື່ອໄດຣຟ໌ຫາຍໄປ, ແລະ ທຳຄວາມສະອາດຫຼັງຈາກລຶບບັນຊີ. ແອັບຍັງຢູ່ບ່ອນເດີມ.",
-  "Take it over": "ຮັບຊ່ວງ"
+  "Take it over": "ຮັບຊ່ວງ",
+  "These apps can't start, because a part they need is missing: {names}": "ແອັບເຫຼົ່ານີ້ເປີດບໍ່ໄດ້ ເພາະຂາດສ່ວນທີ່ຈຳເປັນ: {names}",
+  "Repairing the apps… This downloads what they need.": "ກຳລັງສ້ອມແປງແອັບ… ກຳລັງດາວໂຫຼດສິ່ງທີ່ຈຳເປັນ.",
+  "Repaired. The apps can start again.": "ສ້ອມແປງແລ້ວ. ແອັບເປີດໄດ້ອີກ.",
+  "Couldn't repair them. Check the internet connection, then try again.": "ສ້ອມແປງບໍ່ໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດ ແລ້ວລອງໃໝ່.",
+  "Can't start: a part it needs is missing": "ເປີດບໍ່ໄດ້: ຂາດສ່ວນທີ່ຈຳເປັນ"
 }

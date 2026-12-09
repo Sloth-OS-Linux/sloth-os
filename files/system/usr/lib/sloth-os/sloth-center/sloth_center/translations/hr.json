@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Gotovo. Sloth Center sada brine o aplikacijama na {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center to nije mogao preuzeti, pa je sve ostalo kako je bilo.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Na {drive}, ranije premješteno ručno. Sloth Center to može preuzeti: tada može vratiti aplikacije, javlja kad disk nedostaje i čisti iza izbrisanih računa. Aplikacije ostaju gdje jesu.",
-  "Take it over": "Preuzmi"
+  "Take it over": "Preuzmi",
+  "These apps can't start, because a part they need is missing: {names}": "Ove se aplikacije ne pokreću jer nedostaje dio koji im treba: {names}",
+  "Repairing the apps… This downloads what they need.": "Popravak aplikacija… Preuzima se ono što im treba.",
+  "Repaired. The apps can start again.": "Popravljeno. Aplikacije se opet pokreću.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Popravak nije uspio. Provjerite internetsku vezu pa pokušajte ponovno.",
+  "Can't start: a part it needs is missing": "Ne pokreće se: nedostaje potreban dio"
 }

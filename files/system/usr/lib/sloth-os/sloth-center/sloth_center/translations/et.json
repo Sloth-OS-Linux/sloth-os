@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Valmis. Ketta {drive} rakenduste eest hoolitseb nüüd Sloth Center.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center ei saanud seda üle võtta, nii et kõik jäi nagu oli.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Kettal {drive}, varem käsitsi sinna viidud. Sloth Center saab selle üle võtta: siis saab ta rakendused tagasi tuua, annab teada, kui ketas puudub, ja koristab kustutatud kontode järelt. Rakendused jäävad oma kohale.",
-  "Take it over": "Võta üle"
+  "Take it over": "Võta üle",
+  "These apps can't start, because a part they need is missing: {names}": "Need rakendused ei käivitu, sest neil puudub vajalik osa: {names}",
+  "Repairing the apps… This downloads what they need.": "Rakenduste parandamine… Laaditakse alla, mida neil vaja on.",
+  "Repaired. The apps can start again.": "Parandatud. Rakendused käivituvad jälle.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Parandamine ei õnnestunud. Kontrolli internetiühendust ja proovi uuesti.",
+  "Can't start: a part it needs is missing": "Ei käivitu: vajalik osa puudub"
 }

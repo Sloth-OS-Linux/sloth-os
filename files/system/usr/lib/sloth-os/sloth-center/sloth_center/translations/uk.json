@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Готово. Тепер Sloth Center дбає про застосунки на {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center не зміг перейняти це, тому все лишилося як було.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "На {drive}, перенесені туди вручну раніше. Sloth Center може перейняти це: тоді він зможе повернути застосунки, повідомить, якщо диска немає, і прибере після видалених облікових записів. Застосунки лишаються на місці.",
-  "Take it over": "Перейняти"
+  "Take it over": "Перейняти",
+  "These apps can't start, because a part they need is missing: {names}": "Ці застосунки не запускаються: бракує потрібної їм частини: {names}",
+  "Repairing the apps… This downloads what they need.": "Виправлення застосунків… Завантажується те, що їм потрібно.",
+  "Repaired. The apps can start again.": "Виправлено. Застосунки знову запускаються.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Не вдалося їх виправити. Перевірте з'єднання з інтернетом і спробуйте ще раз.",
+  "Can't start: a part it needs is missing": "Не запускається: бракує потрібної частини"
 }

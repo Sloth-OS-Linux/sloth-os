@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Klaar. Sloth Center zorgt nu voor de apps op {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center kon het niet overnemen, dus alles is gebleven zoals het was.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Op {drive}, daar eerder met de hand heen verplaatst. Sloth Center kan het overnemen: dan kan het de apps terugzetten, meldt het als de schijf ontbreekt en ruimt het op na verwijderde accounts. De apps blijven waar ze zijn.",
-  "Take it over": "Overnemen"
+  "Take it over": "Overnemen",
+  "These apps can't start, because a part they need is missing: {names}": "Deze apps starten niet, omdat een onderdeel ontbreekt dat ze nodig hebben: {names}",
+  "Repairing the apps… This downloads what they need.": "De apps worden gerepareerd… Wat ze nodig hebben wordt gedownload.",
+  "Repaired. The apps can start again.": "Gerepareerd. De apps starten weer.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Repareren is niet gelukt. Controleer de internetverbinding en probeer het opnieuw.",
+  "Can't start: a part it needs is missing": "Start niet: een nodig onderdeel ontbreekt"
 }

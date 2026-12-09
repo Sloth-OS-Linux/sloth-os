@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "בוצע. Sloth Center מטפל עכשיו באפליקציות שב-{drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center לא הצליח לקחת את זה לידיו, אז הכול נשאר כמו שהיה.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "ב-{drive}, הועברו לשם ידנית קודם. Sloth Center יכול לקחת את זה לידיו: אז הוא יוכל להחזיר את האפליקציות, יודיע כשהכונן חסר ויסדר אחרי חשבונות שנמחקו. האפליקציות נשארות במקומן.",
-  "Take it over": "לקחת לידיים"
+  "Take it over": "לקחת לידיים",
+  "These apps can't start, because a part they need is missing: {names}": "האפליקציות האלה לא נפתחות, כי חסר חלק שהן צריכות: {names}",
+  "Repairing the apps… This downloads what they need.": "מתקן את האפליקציות… מוריד את מה שהן צריכות.",
+  "Repaired. The apps can start again.": "תוקן. האפליקציות נפתחות שוב.",
+  "Couldn't repair them. Check the internet connection, then try again.": "לא ניתן היה לתקן אותן. יש לבדוק את החיבור לאינטרנט ולנסות שוב.",
+  "Can't start: a part it needs is missing": "לא נפתחת: חסר חלק נחוץ"
 }

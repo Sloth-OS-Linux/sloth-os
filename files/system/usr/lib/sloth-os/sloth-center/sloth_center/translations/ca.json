@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Fet. Ara Sloth Center s'encarrega de les aplicacions de {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center no ho ha pogut assumir, així que tot ha quedat com estava.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "A {drive}, on es van moure a mà abans. Sloth Center ho pot assumir: llavors podrà tornar les aplicacions, t'avisarà si falta el disc i netejarà després dels comptes suprimits. Les aplicacions es queden on són.",
-  "Take it over": "Assumeix-ho"
+  "Take it over": "Assumeix-ho",
+  "These apps can't start, because a part they need is missing: {names}": "Aquestes aplicacions no s'inicien perquè els falta una part que necessiten: {names}",
+  "Repairing the apps… This downloads what they need.": "S'estan reparant les aplicacions… Es baixa el que necessiten.",
+  "Repaired. The apps can start again.": "Reparat. Les aplicacions tornen a iniciar-se.",
+  "Couldn't repair them. Check the internet connection, then try again.": "No s'han pogut reparar. Comprova la connexió a internet i torna-ho a provar.",
+  "Can't start: a part it needs is missing": "No s'inicia: falta una part necessària"
 }

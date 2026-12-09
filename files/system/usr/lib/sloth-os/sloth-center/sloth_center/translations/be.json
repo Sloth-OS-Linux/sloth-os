@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Гатова. Цяпер Sloth Center клапоціцца пра праграмы на {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center не змог гэта пераняць, таму ўсё засталося як было.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "На {drive}, перанесены туды ўручную раней. Sloth Center можа гэта пераняць: тады ён зможа вярнуць праграмы, скажа, калі дыска няма, і прыбярэ пасля выдаленых уліковых запісаў. Праграмы застаюцца на месцы.",
-  "Take it over": "Пераняць"
+  "Take it over": "Пераняць",
+  "These apps can't start, because a part they need is missing: {names}": "Гэтыя праграмы не запускаюцца: не хапае патрэбнай ім часткі: {names}",
+  "Repairing the apps… This downloads what they need.": "Выпраўленне праграм… Спампоўваецца тое, што ім трэба.",
+  "Repaired. The apps can start again.": "Выпраўлена. Праграмы зноў запускаюцца.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Не ўдалося іх выправіць. Праверце злучэнне з інтэрнэтам і паспрабуйце зноў.",
+  "Can't start: a part it needs is missing": "Не запускаецца: не хапае патрэбнай часткі"
 }

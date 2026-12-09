@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "முடிந்தது. இனி {drive}-இல் உள்ள பயன்பாடுகளை Sloth Center கவனிக்கும்.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center-ஆல் பொறுப்பேற்க முடியவில்லை, எனவே எல்லாம் முன்பு போலவே உள்ளது.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}-இல், முன்பு கையால் நகர்த்தப்பட்டது. Sloth Center இதைப் பொறுப்பேற்கலாம்: அப்போது பயன்பாடுகளைத் திரும்பக் கொண்டுவர முடியும், இயக்கி இல்லாதபோது சொல்லும், நீக்கப்பட்ட கணக்குகளுக்குப் பின் சுத்தம் செய்யும். பயன்பாடுகள் இருக்கும் இடத்திலேயே இருக்கும்.",
-  "Take it over": "பொறுப்பேற்கவும்"
+  "Take it over": "பொறுப்பேற்கவும்",
+  "These apps can't start, because a part they need is missing: {names}": "இந்தப் பயன்பாடுகள் தொடங்கவில்லை, ஏனெனில் அவற்றுக்குத் தேவையான ஒரு பகுதி இல்லை: {names}",
+  "Repairing the apps… This downloads what they need.": "பயன்பாடுகளைச் சரிசெய்கிறது… அவற்றுக்குத் தேவையானது பதிவிறக்கப்படுகிறது.",
+  "Repaired. The apps can start again.": "சரிசெய்யப்பட்டது. பயன்பாடுகள் மீண்டும் தொடங்கும்.",
+  "Couldn't repair them. Check the internet connection, then try again.": "சரிசெய்ய முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
+  "Can't start: a part it needs is missing": "தொடங்காது: தேவையான பகுதி இல்லை"
 }

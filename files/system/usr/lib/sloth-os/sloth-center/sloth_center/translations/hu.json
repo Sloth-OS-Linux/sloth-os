@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Kész. Mostantól a Sloth Center gondoskodik a(z) {drive} meghajtón lévő appokról.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "A Sloth Center nem tudta átvenni, ezért minden maradt a régiben.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "A(z) {drive} meghajtón, korábban kézzel áthelyezve. A Sloth Center átveheti: akkor vissza tudja hozni az appokat, szól, ha hiányzik a meghajtó, és rendet rak a törölt fiókok után. Az appok ott maradnak, ahol vannak.",
-  "Take it over": "Átveszem"
+  "Take it over": "Átveszem",
+  "These apps can't start, because a part they need is missing: {names}": "Ezek az appok nem indulnak el, mert hiányzik egy részük, ami kell nekik: {names}",
+  "Repairing the apps… This downloads what they need.": "Az appok javítása… Ez letölti, ami kell nekik.",
+  "Repaired. The apps can start again.": "Megjavítva. Az appok újra elindulnak.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Nem sikerült megjavítani őket. Nézd meg az internetkapcsolatot, aztán próbáld újra.",
+  "Can't start: a part it needs is missing": "Nem indul: hiányzik egy része, ami kell neki"
 }

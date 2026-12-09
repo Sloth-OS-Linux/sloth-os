@@ -69,8 +69,9 @@ Sloth Center → Disks → "Where apps are stored":
       Nothing is copied or unmounted; /etc/fstab.before-sloth-os keeps the old file; a folder left non-empty under a
       mount is not locked, and "back" sets it aside as <name>.before-sloth-os. Tested in the VM: take over, reboot,
       sign-in mounts, move back
-- [ ] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth
-      Center with "Repair" (installs what is missing / flatpak repair)
+- [x] Repairing broken apps: an app whose runtime is missing (as KCalc after the update race) shows up in Sloth
+      Center -> Apps with "Repair" (installs the missing runtime from the app's remote, into its installation).
+      Tested in the VM (Extreme Tux Racer with its runtime removed: marked, repaired, starts)
 - [ ] Preparing an empty drive for the apps: when only an NTFS/exFAT or empty drive is there, offer to prepare it
       (Linux file system, everything on it erased, a clear warning, the drive named), then the move offers it
 

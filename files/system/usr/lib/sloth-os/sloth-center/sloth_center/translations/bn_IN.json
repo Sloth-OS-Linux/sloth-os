@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "হয়ে গেছে। এখন থেকে {drive}-এর অ্যাপগুলো Sloth Center দেখবে।",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center এটি নিজের হাতে নিতে পারেনি, তাই সব আগের মতোই আছে।",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}-এ, আগে হাতে করে সেখানে সরানো হয়েছিল। Sloth Center এটি নিজের হাতে নিতে পারে: তখন এটি অ্যাপগুলো ফিরিয়ে আনতে পারবে, ড্রাইভ না থাকলে জানাবে, আর মুছে ফেলা অ্যাকাউন্টের পরে পরিষ্কার করবে। অ্যাপগুলো যেখানে আছে সেখানেই থাকবে।",
-  "Take it over": "নিজের হাতে নিন"
+  "Take it over": "নিজের হাতে নিন",
+  "These apps can't start, because a part they need is missing: {names}": "এই অ্যাপগুলো চালু হয় না, কারণ এদের দরকারি একটি অংশ নেই: {names}",
+  "Repairing the apps… This downloads what they need.": "অ্যাপগুলো মেরামত করা হচ্ছে… এদের যা দরকার তা ডাউনলোড হচ্ছে।",
+  "Repaired. The apps can start again.": "মেরামত হয়েছে। অ্যাপগুলো আবার চালু হয়।",
+  "Couldn't repair them. Check the internet connection, then try again.": "মেরামত করা গেল না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+  "Can't start: a part it needs is missing": "চালু হয় না: দরকারি অংশ নেই"
 }

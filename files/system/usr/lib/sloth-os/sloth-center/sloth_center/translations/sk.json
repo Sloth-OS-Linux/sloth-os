@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Hotovo. O aplikácie na {drive} sa teraz stará Sloth Center.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center to nedokázal prevziať, takže všetko zostalo, ako bolo.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Na {drive}, predtým tam presunuté ručne. Sloth Center to môže prevziať: potom vie aplikácie vrátiť späť, upozorní, keď disk chýba, a upratuje po odstránených účtoch. Aplikácie zostanú, kde sú.",
-  "Take it over": "Prevziať"
+  "Take it over": "Prevziať",
+  "These apps can't start, because a part they need is missing: {names}": "Tieto aplikácie sa nespustia, pretože chýba časť, ktorú potrebujú: {names}",
+  "Repairing the apps… This downloads what they need.": "Opravujú sa aplikácie… Sťahuje sa, čo potrebujú.",
+  "Repaired. The apps can start again.": "Opravené. Aplikácie sa opäť spúšťajú.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Nepodarilo sa ich opraviť. Skontrolujte pripojenie na internet a skúste to znova.",
+  "Can't start: a part it needs is missing": "Nespustí sa: chýba potrebná časť"
 }

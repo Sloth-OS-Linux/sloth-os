@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Ferdig. Sloth Center tek seg no av appane på {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center klarte ikkje å ta over, så alt er som før.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "På {drive}, flytta dit for hand tidlegare. Sloth Center kan ta over: då kan han flytte appane tilbake, seier frå når disken manglar og ryddar opp etter sletta kontoar. Appane blir der dei er.",
-  "Take it over": "Ta over"
+  "Take it over": "Ta over",
+  "These apps can't start, because a part they need is missing: {names}": "Desse appane startar ikkje, fordi ein del dei treng manglar: {names}",
+  "Repairing the apps… This downloads what they need.": "Reparerer appane … Det dei treng blir lasta ned.",
+  "Repaired. The apps can start again.": "Reparert. Appane startar igjen.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Klarte ikkje å reparere dei. Sjekk internettsambandet og prøv igjen.",
+  "Can't start: a part it needs is missing": "Startar ikkje: ein naudsynt del manglar"
 }

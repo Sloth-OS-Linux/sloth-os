@@ -50,11 +50,38 @@ def installations():
     return out
 
 
+def _runtime_of(ref):
+    """The runtime an app needs ("org.kde.Platform/x86_64/6.9"), from its metadata; "" if unknown."""
+    try:
+        from gi.repository import GLib
+        kf = GLib.KeyFile()
+        kf.load_from_bytes(ref.load_metadata(None), GLib.KeyFileFlags.NONE)
+        return kf.get_string("Application", "runtime")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def list_apps():
-    """[{id, name, summary, version, size, scope}] by name; the same app in both places shows twice (with its scope)."""
+    """[{id, name, summary, version, size, scope, ref, origin, missing}] by name; the same app in both places shows
+    twice (with its scope). missing: the runtime the app needs and doesn't have (it can't start), or ""."""
+    Flatpak = _flatpak()
+    insts = installations()
+    runtimes = set()                # an app can use a runtime from either installation
+    for inst, _scope in insts:
+        try:
+            runtimes.update(r.format_ref().split("/", 1)[1]
+                            for r in inst.list_installed_refs_by_kind(Flatpak.RefKind.RUNTIME, None))
+        except Exception as e:  # noqa: BLE001
+            log.warning("listing the runtimes: %s", e)
+            return _list(insts, None)
+    return _list(insts, runtimes)
+
+
+def _list(insts, runtimes):
+    """list_apps(); runtimes None: not known, so no app is marked broken."""
     Flatpak = _flatpak()
     apps = []
-    for inst, scope in installations():
+    for inst, scope in insts:
         try:
             refs = inst.list_installed_refs_by_kind(Flatpak.RefKind.APP, None)
         except Exception as e:  # noqa: BLE001
@@ -70,7 +97,13 @@ def list_apps():
                 "size": int(ref.get_installed_size() or 0),
                 "scope": scope,
                 "ref": ref.format_ref(),
+                "origin": ref.get_origin() or "",
+                "missing": "",
             })
+            if runtimes is not None:
+                needs = _runtime_of(ref)
+                if needs and needs not in runtimes:
+                    apps[-1]["missing"] = needs
     return sorted(apps, key=lambda a: (a["name"].casefold(), a["scope"]))
 
 
@@ -101,23 +134,67 @@ def remove(ref, scope, delete_data):
     return True, ""
 
 
+def repair(apps):
+    """Installs the runtimes the given apps miss, into each app's installation, from its remote. -> ok."""
+    Flatpak = _flatpak()
+    by_scope = {}
+    for a in apps:
+        if a.get("missing"):
+            by_scope.setdefault(a["scope"], {})["runtime/" + a["missing"]] = a.get("origin") or "flathub"
+    ok = True
+    for inst, scope in installations():
+        todo = by_scope.get(scope)
+        if not todo:
+            continue
+        try:
+            txn = Flatpak.Transaction.new_for_installation(inst, None)
+            txn.set_no_interaction(True)
+            for ref, remote in todo.items():
+                txn.add_install(remote, ref, None)
+            txn.run(None)
+        except Exception as e:  # noqa: BLE001 - offline, cancelled at the password, or the runtime is gone
+            log.warning("repairing (%s): %s", scope, e)
+            ok = False
+    return ok
+
+
 class AppsController(QObject):
     """QML (context property "installedApps"): apps, loaded, busy (the ref being removed), error; refresh(),
     open(id), remove(ref, scope, deleteData), getMore()."""
     changed = Signal()
     _listed = Signal(list)
     _removed = Signal(str, bool, str)
+    _repaired = Signal(bool)
 
     def __init__(self, parent=None):
         super().__init__(parent)
         self._apps, self._loaded, self._busy, self._error = [], False, "", ""
+        self._repair_result = ""            # "ok" | "failed" | ""
         self._listed.connect(self._on_listed)
         self._removed.connect(self._on_removed)
+        self._repaired.connect(self._on_repaired)
 
     apps = Property("QVariantList", lambda self: self._apps, notify=changed)
     loaded = Property(bool, lambda self: self._loaded, notify=changed)
     busy = Property(str, lambda self: self._busy, notify=changed)
     error = Property(str, lambda self: self._error, notify=changed)
+    broken = Property("QVariantList", lambda self: [a for a in self._apps if a.get("missing")], notify=changed)
+    repairResult = Property(str, lambda self: self._repair_result, notify=changed)
+
+    @Slot()
+    def repair(self):
+        """The broken apps get what they miss (busy is "repair" meanwhile)."""
+        todo = [a for a in self._apps if a.get("missing")]
+        if self._busy or not todo:
+            return
+        self._busy, self._repair_result = "repair", ""
+        self.changed.emit()
+        threading.Thread(target=lambda: self._repaired.emit(repair(todo)), daemon=True).start()
+
+    def _on_repaired(self, ok):
+        self._busy, self._repair_result = "", "ok" if ok else "failed"
+        self.changed.emit()
+        self.refresh()
 
     @Slot()
     def refresh(self):

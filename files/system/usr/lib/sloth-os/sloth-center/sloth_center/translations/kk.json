@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Дайын. Енді {drive} дискісіндегі қолданбаларды Sloth Center басқарады.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center мұны өз қолына ала алмады, сондықтан бәрі бұрынғыдай қалды.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} дискісінде, бұрын қолмен көшірілген. Sloth Center мұны өз қолына ала алады: сонда ол қолданбаларды қайтара алады, диск жоқ болса хабарлайды және жойылған тіркелгілерден қалғанды тазалайды. Қолданбалар орнында қалады.",
-  "Take it over": "Өз қолыма алу"
+  "Take it over": "Өз қолыма алу",
+  "These apps can't start, because a part they need is missing: {names}": "Бұл қолданбалар іске қосылмайды, өйткені оларға қажет бөлік жоқ: {names}",
+  "Repairing the apps… This downloads what they need.": "Қолданбаларды жөндеу… Оларға қажеттісі жүктеледі.",
+  "Repaired. The apps can start again.": "Жөнделді. Қолданбалар қайта іске қосылады.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Оларды жөндеу мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз.",
+  "Can't start: a part it needs is missing": "Іске қосылмайды: қажет бөлік жоқ"
 }

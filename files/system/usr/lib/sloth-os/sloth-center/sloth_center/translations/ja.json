@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "完了しました。これからは Sloth Center が {drive} のアプリを管理します。",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center が引き継げなかったため、何も変わっていません。",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive} にあり、以前に手作業で移されました。Sloth Center が引き継ぐと、アプリを元に戻せるようになり、ドライブがないときに知らせ、削除したアカウントの後片付けもします。アプリは今の場所のままです。",
-  "Take it over": "引き継ぐ"
+  "Take it over": "引き継ぐ",
+  "These apps can't start, because a part they need is missing: {names}": "これらのアプリは、必要な部品がないため起動できません: {names}",
+  "Repairing the apps… This downloads what they need.": "アプリを修復しています… 必要なものをダウンロードします。",
+  "Repaired. The apps can start again.": "修復しました。アプリはまた起動できます。",
+  "Couldn't repair them. Check the internet connection, then try again.": "修復できませんでした。インターネット接続を確認して、もう一度お試しください。",
+  "Can't start: a part it needs is missing": "起動できません: 必要な部品がありません"
 }

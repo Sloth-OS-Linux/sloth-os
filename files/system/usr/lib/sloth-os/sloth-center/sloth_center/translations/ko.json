@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "완료했습니다. 이제 Sloth Center가 {drive}의 앱을 관리합니다.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center가 넘겨받지 못해 모든 것이 그대로입니다.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}에 있으며, 이전에 직접 옮겼습니다. Sloth Center가 넘겨받으면 앱을 다시 옮겨 올 수 있고, 드라이브가 없을 때 알려 주며, 삭제된 계정의 흔적도 정리합니다. 앱은 지금 위치에 그대로 있습니다.",
-  "Take it over": "넘겨받기"
+  "Take it over": "넘겨받기",
+  "These apps can't start, because a part they need is missing: {names}": "이 앱들은 필요한 부분이 없어 시작할 수 없습니다: {names}",
+  "Repairing the apps… This downloads what they need.": "앱을 복구하는 중… 필요한 것을 내려받습니다.",
+  "Repaired. The apps can start again.": "복구했습니다. 앱이 다시 시작됩니다.",
+  "Couldn't repair them. Check the internet connection, then try again.": "복구하지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.",
+  "Can't start: a part it needs is missing": "시작할 수 없음: 필요한 부분이 없음"
 }

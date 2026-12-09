@@ -55,6 +55,32 @@ Kirigami.ScrollablePage {
             }
         }
 
+        // Apps that can't start: a runtime they need is missing (e.g. removed while they were being installed)
+        Kirigami.InlineMessage {
+            Layout.fillWidth: true
+            visible: installedApps.broken.length > 0 && installedApps.busy !== "repair"
+            type: Kirigami.MessageType.Warning
+            text: L.tf("These apps can't start, because a part they need is missing: {names}", { names: installedApps.broken.map(a => a.name).join(", ") })
+            actions: Kirigami.Action {
+                text: L.t("Repair")
+                icon.name: "tools-wizard"
+                enabled: installedApps.busy === ""
+                onTriggered: installedApps.repair()
+            }
+        }
+        RowLayout {
+            Layout.fillWidth: true
+            visible: installedApps.busy === "repair"
+            QQC2.BusyIndicator { running: parent.visible }
+            QQC2.Label { Layout.fillWidth: true; wrapMode: Text.Wrap; text: L.t("Repairing the apps… This downloads what they need.") }
+        }
+        Kirigami.InlineMessage {
+            Layout.fillWidth: true
+            visible: installedApps.repairResult !== "" && installedApps.busy === ""
+            type: installedApps.repairResult === "ok" ? Kirigami.MessageType.Positive : Kirigami.MessageType.Warning
+            text: installedApps.repairResult === "ok" ? L.t("Repaired. The apps can start again.")
+                                                       : L.t("Couldn't repair them. Check the internet connection, then try again.")
+        }
         Kirigami.InlineMessage {
             Layout.fillWidth: true
             visible: installedApps.error !== ""
@@ -109,9 +135,11 @@ Kirigami.ScrollablePage {
                                 elide: Text.ElideRight
                                 opacity: 0.7
                                 font: Kirigami.Theme.smallFont
-                                text: [row.modelData.summary, row.modelData.version,
-                                       row.modelData.size > 0 ? Qt.locale().formattedDataSize(row.modelData.size, 1) : ""]
-                                      .filter(t => t !== "").join(" · ")
+                                color: row.modelData.missing ? Kirigami.Theme.negativeTextColor : Kirigami.Theme.textColor
+                                text: row.modelData.missing ? L.t("Can't start: a part it needs is missing")
+                                      : [row.modelData.summary, row.modelData.version,
+                                         row.modelData.size > 0 ? Qt.locale().formattedDataSize(row.modelData.size, 1) : ""]
+                                        .filter(t => t !== "").join(" · ")
                             }
                         }
                         QQC2.BusyIndicator {

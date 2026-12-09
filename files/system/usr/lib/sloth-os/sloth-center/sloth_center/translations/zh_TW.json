@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "完成。現在由 Sloth Center 管理 {drive} 上的應用程式。",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center 無法接管，所以一切維持原樣。",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "在 {drive} 上，之前是手動移過去的。Sloth Center 可以接管：之後它能把應用程式移回來，在磁碟不在時提醒你，並在刪除帳號後清理殘留。應用程式仍留在原處。",
-  "Take it over": "接管"
+  "Take it over": "接管",
+  "These apps can't start, because a part they need is missing: {names}": "這些應用程式無法啟動，因為缺少它們需要的元件：{names}",
+  "Repairing the apps… This downloads what they need.": "正在修復應用程式… 會下載它們需要的內容。",
+  "Repaired. The apps can start again.": "已修復。應用程式可以再次啟動。",
+  "Couldn't repair them. Check the internet connection, then try again.": "無法修復。請檢查網路連線，然後再試一次。",
+  "Can't start: a part it needs is missing": "無法啟動：缺少需要的元件"
 }

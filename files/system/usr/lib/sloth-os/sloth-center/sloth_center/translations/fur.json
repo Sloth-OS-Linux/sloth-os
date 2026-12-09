@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Fat. Cumò Sloth Center si cure des aplicazions su {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center nol è rivât a cjapâle sù, duncje dut al è restât come prime.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Su {drive}, spostadis li a man prime. Sloth Center al pues cjapâle sù: alore al pues tornâ a puartâ indaûr lis aplicazions, ti dîs cuant che il disc al mancje e al nete dopo dai account eliminâts. Lis aplicazions a restin dulà che a son.",
-  "Take it over": "Cjapile sù"
+  "Take it over": "Cjapile sù",
+  "These apps can't start, because a part they need is missing: {names}": "Chestis aplicazions no partissin, parcè che ur mancje une part che ur covente: {names}",
+  "Repairing the apps… This downloads what they need.": "Daûr a justâ lis aplicazions… Si discjame ce che ur covente.",
+  "Repaired. The apps can start again.": "Justât. Lis aplicazions a partissin di gnûf.",
+  "Couldn't repair them. Check the internet connection, then try again.": "No si è rivâts a justâlis. Controle la conession a internet e torne prove.",
+  "Can't start: a part it needs is missing": "Nol partìs: e mancje une part che i covente"
 }

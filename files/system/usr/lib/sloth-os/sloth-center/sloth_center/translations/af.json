@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "Klaar. Sloth Center sorg nou vir die toepassings op {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center kon dit nie oorneem nie, so alles het gebly soos dit was.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Op {drive}, vroeër met die hand soontoe geskuif. Sloth Center kan dit oorneem: dan kan dit die toepassings terugbring, sê vir jou wanneer die skyf ontbreek en ruim op ná geskrapte rekeninge. Die toepassings bly waar hulle is.",
-  "Take it over": "Neem dit oor"
+  "Take it over": "Neem dit oor",
+  "These apps can't start, because a part they need is missing: {names}": "Hierdie toepassings begin nie, want 'n deel wat hulle nodig het, ontbreek: {names}",
+  "Repairing the apps… This downloads what they need.": "Herstel die toepassings… Wat hulle nodig het, word afgelaai.",
+  "Repaired. The apps can start again.": "Herstel. Die toepassings begin weer.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Kon hulle nie herstel nie. Gaan die internetverbinding na en probeer weer.",
+  "Can't start: a part it needs is missing": "Begin nie: 'n nodige deel ontbreek"
 }

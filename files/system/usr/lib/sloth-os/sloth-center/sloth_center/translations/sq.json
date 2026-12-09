@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "U krye. Sloth Center tani kujdeset për aplikacionet në {drive}.",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Center nuk e mori dot përsipër, ndaj gjithçka mbeti siç ishte.",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "Në {drive}, zhvendosur atje me dorë më parë. Sloth Center mund ta marrë përsipër: atëherë mund t'i kthejë aplikacionet, ju thotë kur disku mungon dhe pastron pas llogarive të fshira. Aplikacionet mbeten ku janë.",
-  "Take it over": "Merre përsipër"
+  "Take it over": "Merre përsipër",
+  "These apps can't start, because a part they need is missing: {names}": "Këto aplikacione nuk nisen, sepse u mungon një pjesë që u duhet: {names}",
+  "Repairing the apps… This downloads what they need.": "Po riparohen aplikacionet… Po shkarkohet ajo që u duhet.",
+  "Repaired. The apps can start again.": "U riparua. Aplikacionet nisen sërish.",
+  "Couldn't repair them. Check the internet connection, then try again.": "Nuk u riparuan dot. Kontrolloni lidhjen me internetin dhe riprovoni.",
+  "Can't start: a part it needs is missing": "Nuk niset: mungon një pjesë e nevojshme"
 }

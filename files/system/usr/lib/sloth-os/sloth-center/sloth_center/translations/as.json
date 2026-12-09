@@ -1420,5 +1420,10 @@
   "Done. Sloth Center looks after the apps on {drive} now.": "হৈ গ'ল। এতিয়াৰ পৰা {drive}ৰ এপবোৰ Sloth Centerএ চোৱাচিতা কৰে।",
   "Sloth Center couldn't take it over, so everything stayed as it was.": "Sloth Centerএ ইয়াক নিজৰ হাতলৈ ল'ব নোৱাৰিলে, সেয়ে সকলো আগৰ দৰেই আছে।",
   "On {drive}, moved there by hand earlier. Sloth Center can take it over: then it can bring the apps back, tells you when the drive is missing, and cleans up after deleted accounts. The apps stay where they are.": "{drive}ত, আগতে হাতেৰে তালৈ নিয়া হৈছিল। Sloth Centerএ ইয়াক নিজৰ হাতলৈ ল'ব পাৰে: তেতিয়া ই এপবোৰ ঘূৰাই আনিব পাৰিব, ড্ৰাইভ নাথাকিলে জনাব, আৰু মচি পেলোৱা একাউণ্টৰ পিছত চাফা কৰিব। এপবোৰ য'ত আছে ত'তেই থাকিব।",
-  "Take it over": "নিজৰ হাতলৈ লওক"
+  "Take it over": "নিজৰ হাতলৈ লওক",
+  "These apps can't start, because a part they need is missing: {names}": "এই এপবোৰ আৰম্ভ নহয়, কাৰণ সিহঁতৰ প্ৰয়োজনীয় এটা অংশ নাই: {names}",
+  "Repairing the apps… This downloads what they need.": "এপবোৰ মেৰামতি কৰি আছে… সিহঁতক যি লাগে তাক ডাউনলোড কৰি আছে।",
+  "Repaired. The apps can start again.": "মেৰামতি হ'ল। এপবোৰ পুনৰ আৰম্ভ হয়।",
+  "Couldn't repair them. Check the internet connection, then try again.": "মেৰামতি কৰিব নোৱাৰিলে। ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।",
+  "Can't start: a part it needs is missing": "আৰম্ভ নহয়: প্ৰয়োজনীয় অংশ নাই"
 }
