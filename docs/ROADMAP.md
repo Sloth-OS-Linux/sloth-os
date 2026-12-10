@@ -54,7 +54,13 @@ Sloth Center → Disks → "Where apps are stored":
       folders the account's own and writable again). home-snapshots' fix checked (the old one failed on the apps' caches on the ext4 drive).
       Added: `systemctl reset-failed` for removed units (not listed as failed). Test hint: run app-storage as a
       service (a oneshot unit in /run), not from the VM's serial debug shell (initrc_t: SELinux denies rsync there)
-- [ ] The CI image of the last commit in the VM, then the test branch can go to main with the user's OK
+- [x] The CI image of the last commit (61bbc972) in the VM (Hyper-V, 2026-12-10): install, Welcome, apps moved to
+  an empty second drive (prepare), reboot, KCalc from the drive, move back and again, a start without the drive
+  (notification, red card, "Forget that drive" asked), the drive back. Fixed: no progress while copying (rsync 3.4's
+  "B"), the empty Sloth Center list after "Skip guide", GB 1000 vs 1024, fastfetch names and drives, the disk
+  notifications in the live installer, game-launcher-drives failing without the drive, 20 s on the logo at sign-in
+  without the drive (5 s now)
+- [ ] The CI image with these fixes, then the test branch can go to main with the user's OK
 
 ### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
 - [x] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
