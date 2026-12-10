@@ -1452,5 +1452,8 @@
   "Sloth OS is on this drive: if it fails, the computer won't start.": "이 드라이브에 Sloth OS가 있습니다. 고장 나면 컴퓨터가 시작되지 않습니다.",
   "Your apps are on this drive: if it fails, they can't start.": "이 드라이브에 앱이 있습니다. 고장 나면 앱이 실행되지 않습니다.",
   "Show the drives": "드라이브 보기",
-  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris, Bottles는 이 컴퓨터의 모든 드라이브와 USB 드라이브를 사용할 수 있어서 게임을 어느 드라이브에나 둘 수 있습니다. 다른 앱은 열기 및 저장 창을 통해서만 드라이브에 접근하므로 파일이 안전하게 보호됩니다."
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam, Heroic, Lutris, Bottles는 이 컴퓨터의 모든 드라이브와 USB 드라이브를 사용할 수 있어서 게임을 어느 드라이브에나 둘 수 있습니다. 다른 앱은 열기 및 저장 창을 통해서만 드라이브에 접근하므로 파일이 안전하게 보호됩니다.",
+  "Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page).": "앱을 다른 드라이브에 둘 수 있습니다. 시스템 디스크가 가득 차면 Sloth Center가 클릭 한 번으로 옮겨 줍니다(디스크 페이지).",
+  "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.": "어느 드라이브에든 게임을: Steam, Heroic, Lutris, Bottles가 모든 드라이브를 보며, 버튼 하나로 모든 게임을 새 드라이브로 옮깁니다.",
+  "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.": "Sloth OS가 제때 알려 줍니다. 디스크가 가득 차거나, 드라이브가 고장 나기 시작하거나, 앱이 실행되지 않을 때 도움이 되는 버튼과 함께 알립니다."
 }

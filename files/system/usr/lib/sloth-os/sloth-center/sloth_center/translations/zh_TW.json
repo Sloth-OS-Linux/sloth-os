@@ -1452,5 +1452,8 @@
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS 在這個磁碟機上：如果它損壞，電腦將無法啟動。",
   "Your apps are on this drive: if it fails, they can't start.": "你的應用程式在這個磁碟機上：如果它損壞，應用程式將無法啟動。",
   "Show the drives": "顯示磁碟機",
-  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris 和 Bottles 可以使用這台電腦上的所有磁碟機以及 USB 磁碟機，所以你的遊戲可以放在任何一個上。其他應用程式只能透過「開啟」和「儲存」視窗存取你的磁碟機：這樣你的檔案就不會受到它們的影響。"
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris 和 Bottles 可以使用這台電腦上的所有磁碟機以及 USB 磁碟機，所以你的遊戲可以放在任何一個上。其他應用程式只能透過「開啟」和「儲存」視窗存取你的磁碟機：這樣你的檔案就不會受到它們的影響。",
+  "Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page).": "應用程式可以放在另一個磁碟機上：系統磁碟快滿時，Sloth Center 一鍵把它們移過去（「磁碟」頁面）。",
+  "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.": "遊戲可放在任何磁碟機上：Steam、Heroic、Lutris 和 Bottles 能看到所有磁碟機，一個按鈕就能把所有遊戲移到新磁碟機。",
+  "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.": "Sloth OS 會及時提醒：磁碟快滿、磁碟機開始損壞或應用程式無法啟動時，都會附上一個能幫忙的按鈕。"
 }

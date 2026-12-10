@@ -1452,5 +1452,8 @@
   "Sloth OS is on this drive: if it fails, the computer won't start.": "このドライブには Sloth OS があります。故障するとコンピューターが起動しなくなります。",
   "Your apps are on this drive: if it fails, they can't start.": "このドライブにはアプリがあります。故障するとアプリが起動しなくなります。",
   "Show the drives": "ドライブを表示",
-  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris、Bottles は、このコンピューターのすべてのドライブと USB ドライブを使えるので、ゲームはどのドライブに置いてもかまいません。ほかのアプリは「開く」と「保存」のウィンドウを通してしかドライブにアクセスできないため、ファイルは守られています。"
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris、Bottles は、このコンピューターのすべてのドライブと USB ドライブを使えるので、ゲームはどのドライブに置いてもかまいません。ほかのアプリは「開く」と「保存」のウィンドウを通してしかドライブにアクセスできないため、ファイルは守られています。",
+  "Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page).": "アプリを別のドライブに置けるようになりました。システムディスクがいっぱいになったら、Sloth Center がワンクリックで移動します (ディスクのページ)。",
+  "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.": "ゲームはどのドライブにも置けます。Steam、Heroic、Lutris、Bottles はすべてのドライブを認識し、ボタン 1 つですべてのゲームを新しいドライブへ移せます。",
+  "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.": "Sloth OS が早めにお知らせします。空き容量が減ったとき、ドライブが故障しかけたとき、アプリが起動しないときに、役立つボタン付きで通知します。"
 }

@@ -1452,5 +1452,8 @@
   "Sloth OS is on this drive: if it fails, the computer won't start.": "Sloth OS 在这个驱动器上：如果它损坏，电脑将无法启动。",
   "Your apps are on this drive: if it fails, they can't start.": "你的应用在这个驱动器上：如果它损坏，应用将无法启动。",
   "Show the drives": "显示驱动器",
-  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris 和 Bottles 可以使用这台电脑上的所有驱动器以及 USB 驱动器，所以你的游戏可以放在任何一个上。其他应用只能通过“打开”和“保存”窗口访问你的驱动器：这样你的文件就不会受到它们的影响。"
+  "Steam, Heroic, Lutris and Bottles can use every drive in this computer and USB drives too, so your games can be on any of them. Other apps reach your drives only through the Open and Save windows: that keeps your files safe from them.": "Steam、Heroic、Lutris 和 Bottles 可以使用这台电脑上的所有驱动器以及 USB 驱动器，所以你的游戏可以放在任何一个上。其他应用只能通过“打开”和“保存”窗口访问你的驱动器：这样你的文件就不会受到它们的影响。",
+  "Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page).": "应用可以放在另一个驱动器上：系统盘快满时，Sloth Center 一键把它们移过去（“磁盘”页面）。",
+  "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.": "游戏可放在任何驱动器上：Steam、Heroic、Lutris 和 Bottles 能看到所有驱动器，一个按钮就能把所有游戏移到新驱动器。",
+  "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.": "Sloth OS 会及时提醒：磁盘快满、驱动器开始损坏或应用无法启动时，都会附上一个能帮忙的按钮。"
 }

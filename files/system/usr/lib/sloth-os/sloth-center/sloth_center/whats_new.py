@@ -21,6 +21,11 @@ WELCOME_DONE = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) 
 
 # Sloth OS version -> what it brought, for everyone (not developers): a few short sentences, the biggest first
 NOTES = {
+    "2.3": [
+        N_("Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page)."),
+        N_("Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button."),
+        N_("Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps."),
+    ],
     "2.2": [
         N_("Windows programs and games run with the newer Proton 11, which is already in the system, so they start even without internet."),
         N_("Everyday tools in Sloth Welcome: a calculator, a photo viewer, a PDF reader, a paint program and more, if you want them."),

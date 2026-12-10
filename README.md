@@ -56,6 +56,22 @@ progress bar and plain sentences.
 ## Release notes
 
 <details open>
+<summary><b>What's new in 2.3</b> (December 2026)</summary>
+
+**Apps on another drive:** when the system disk gets full, Sloth Center → Disks moves the apps to another drive in a
+click (an empty or NTFS drive can be prepared, a move done by hand can be taken over).
+
+**Games:** a games drive for Steam in a click, all games moved there with one button, and Steam, Heroic, Lutris and
+Bottles see every drive (the apps' own data stays closed to them).
+
+**Warnings in time:** the disk getting full, a drive starting to fail, an app that can't start, each with a button
+that helps.
+
+Full notes: [docs/releases/2.3.md](docs/releases/2.3.md).
+
+</details>
+
+<details>
 <summary><b>What's new in 2.2</b> (December 2026)</summary>
 
 **Windows programs and games:** UMU-Proton 11 with its newer runtime in the system, so programs start at once, even
