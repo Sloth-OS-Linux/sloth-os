@@ -35,16 +35,20 @@
     "uptime",
     "packages",
     "shell",
-    "display",
-    "de",
-    "wm",
+    // short names: fastfetch's own ("Display (Virtual-1)", "Desktop Environment", "Window Manager") are wider
+    // than the 12 columns of the names and pushed into the values (seen in the VM test 2026-12-10)
+    {"type": "display", "key": "Display"},
+    {"type": "de", "key": "Desktop"},
+    {"type": "wm", "key": "WM"},
     "terminal",
     "break",
     "cpu",
     "gpu",
     "memory",
     "swap",
-    "disk",
+    // the drives by their names ("Sloth OS", "Apps"), not by folders like "/etc"; the read-only system layer
+    // (overlay, 37 MB and always "100%") is not a drive and only alarmed people
+    {"type": "disk", "hideFS": "overlay", "key": "Disk", "format": "{size-used} / {size-total} ({size-percentage}){?name} - {name}{?}"},
     "break",
     "colors"
   ]

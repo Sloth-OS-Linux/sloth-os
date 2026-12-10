@@ -164,7 +164,18 @@ Kirigami.ApplicationWindow {
     function leaveMore() {
         moreMode = false;
         searchField.text = "";
-        Qt.callLater(() => moduleList.positionViewAtBeginning());  // the everyday rows first, as at the start
+        Qt.callLater(listToTop);  // the everyday rows first, as at the start
+    }
+
+    // The top of the page list. The hidden rows (More settings) are 0 high, so the list only guesses where its rows
+    // are until it has drawn them: positionViewAtBeginning() alone could land below the last row, on an empty list
+    // (seen in the VM test 2026-12-10, after "Skip guide"). Placing the first row first makes the guess exact.
+    function listToTop() {
+        if (moduleList.count === 0)
+            return;
+        moduleList.forceLayout();
+        moduleList.positionViewAtIndex(0, ListView.Beginning);
+        moduleList.positionViewAtBeginning();  // and the title of the first group above it, if there is one
     }
 
     // The first-run guide: each step lights up its pages in the list on the left, the rest of the window goes dark
@@ -413,7 +424,7 @@ Kirigami.ApplicationWindow {
                     onTextChanged: {
                         root.filter = text;
                         root.searchSelected = "";
-                        moduleList.positionViewAtBeginning();
+                        root.listToTop();
                     }
                 }
                 // narrowed to icons: the search widens the list again
@@ -507,7 +518,7 @@ Kirigami.ApplicationWindow {
         background: null
         onClosed: {
             guide.markSeen();
-            moduleList.positionViewAtBeginning();  // the guide scrolled the list: the everyday rows first again
+            root.listToTop();  // the guide scrolled the list: the everyday rows first again
         }
 
         readonly property var step: root.guideSteps[root.guideStep]
@@ -711,7 +722,7 @@ Kirigami.ApplicationWindow {
                 openModule(modules.findIndex(m => m.id === "status"));
             // the list scrolls to the lit row; on a short screen that hid the everyday rows at the top
             if (start < 0)
-                Qt.callLater(() => moduleList.positionViewAtBeginning());
+                Qt.callLater(listToTop);
         }
         if (!guide.seen)
             openGuide();

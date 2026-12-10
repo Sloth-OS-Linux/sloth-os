@@ -68,7 +68,9 @@ def error_text(raw):
 
 
 def size_text(nbytes):
-    for unit, div in (("GB", 1024 ** 3), ("MB", 1024 ** 2), ("kB", 1024)):
+    # GB as on the drive's box and on the Disks page (1000, not 1024): a 40 GB drive is not "37 GB" on one page and
+    # "43 GB" on the other (seen in the VM test 2026-12-10)
+    for unit, div in (("TB", 1000 ** 4), ("GB", 1000 ** 3), ("MB", 1000 ** 2), ("kB", 1000)):
         if nbytes >= div:
             value = nbytes / div
             return f"{value:.1f} {unit}".replace(".", ",") if value < 10 else f"{value:.0f} {unit}"
