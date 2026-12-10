@@ -1423,6 +1423,8 @@
   "Take it over": "Prevzemi",
   "These apps can't start, because a part they need is missing: {names}": "Te aplikacije se ne zaženejo, ker manjka del, ki ga potrebujejo: {names}",
   "Repairing the apps… This downloads what they need.": "Popravljanje aplikacij … Prenese se, kar potrebujejo.",
+  "Repairing the apps…": "Popravljanje aplikacij…",
+  "Downloading what they need. It can take a few minutes.": "Prenaša se, kar potrebujejo. To lahko traja nekaj minut.",
   "Repaired. The apps can start again.": "Popravljeno. Aplikacije se spet zaženejo.",
   "Couldn't repair them. Check the internet connection, then try again.": "Popravilo ni uspelo. Preverite internetno povezavo in poskusite znova.",
   "Can't start: a part it needs is missing": "Se ne zažene: manjka potreben del",

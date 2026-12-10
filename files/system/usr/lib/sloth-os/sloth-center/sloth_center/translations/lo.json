@@ -1423,6 +1423,8 @@
   "Take it over": "ຮັບຊ່ວງ",
   "These apps can't start, because a part they need is missing: {names}": "ແອັບເຫຼົ່ານີ້ເປີດບໍ່ໄດ້ ເພາະຂາດສ່ວນທີ່ຈຳເປັນ: {names}",
   "Repairing the apps… This downloads what they need.": "ກຳລັງສ້ອມແປງແອັບ… ກຳລັງດາວໂຫຼດສິ່ງທີ່ຈຳເປັນ.",
+  "Repairing the apps…": "ກຳລັງສ້ອມແປງແອັບ…",
+  "Downloading what they need. It can take a few minutes.": "ກຳລັງດາວໂຫລດສິ່ງທີ່ພວກມັນຕ້ອງການ. ອາດໃຊ້ເວລາສອງສາມນາທີ.",
   "Repaired. The apps can start again.": "ສ້ອມແປງແລ້ວ. ແອັບເປີດໄດ້ອີກ.",
   "Couldn't repair them. Check the internet connection, then try again.": "ສ້ອມແປງບໍ່ໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດ ແລ້ວລອງໃໝ່.",
   "Can't start: a part it needs is missing": "ເປີດບໍ່ໄດ້: ຂາດສ່ວນທີ່ຈຳເປັນ",

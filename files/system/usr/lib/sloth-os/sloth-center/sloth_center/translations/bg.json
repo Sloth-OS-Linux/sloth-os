@@ -1423,6 +1423,8 @@
   "Take it over": "Поеми го",
   "These apps can't start, because a part they need is missing: {names}": "Тези приложения не се стартират, защото липсва част, която им трябва: {names}",
   "Repairing the apps… This downloads what they need.": "Поправяне на приложенията… Изтегля се това, което им трябва.",
+  "Repairing the apps…": "Приложенията се поправят…",
+  "Downloading what they need. It can take a few minutes.": "Изтегля се това, което им трябва. Може да отнеме няколко минути.",
   "Repaired. The apps can start again.": "Поправено. Приложенията отново се стартират.",
   "Couldn't repair them. Check the internet connection, then try again.": "Не успяхме да ги поправим. Проверете интернет връзката и опитайте отново.",
   "Can't start: a part it needs is missing": "Не се стартира: липсва нужна част",

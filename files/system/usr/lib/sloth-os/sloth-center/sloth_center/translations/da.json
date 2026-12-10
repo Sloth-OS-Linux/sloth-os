@@ -1423,6 +1423,8 @@
   "Take it over": "Overtag",
   "These apps can't start, because a part they need is missing: {names}": "Disse apps starter ikke, fordi en del, de har brug for, mangler: {names}",
   "Repairing the apps… This downloads what they need.": "Reparerer apps… Det, de har brug for, hentes.",
+  "Repairing the apps…": "Reparerer apps…",
+  "Downloading what they need. It can take a few minutes.": "Henter det, de mangler. Det kan tage et par minutter.",
   "Repaired. The apps can start again.": "Repareret. Apps starter igen.",
   "Couldn't repair them. Check the internet connection, then try again.": "De kunne ikke repareres. Tjek internetforbindelsen, og prøv igen.",
   "Can't start: a part it needs is missing": "Starter ikke: en nødvendig del mangler",

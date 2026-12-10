@@ -1423,6 +1423,8 @@
   "Take it over": "பொறுப்பேற்கவும்",
   "These apps can't start, because a part they need is missing: {names}": "இந்தப் பயன்பாடுகள் தொடங்கவில்லை, ஏனெனில் அவற்றுக்குத் தேவையான ஒரு பகுதி இல்லை: {names}",
   "Repairing the apps… This downloads what they need.": "பயன்பாடுகளைச் சரிசெய்கிறது… அவற்றுக்குத் தேவையானது பதிவிறக்கப்படுகிறது.",
+  "Repairing the apps…": "செயலிகள் சரிசெய்யப்படுகின்றன…",
+  "Downloading what they need. It can take a few minutes.": "அவற்றுக்குத் தேவையானவை பதிவிறக்கப்படுகின்றன. இதற்குச் சில நிமிடங்கள் ஆகலாம்.",
   "Repaired. The apps can start again.": "சரிசெய்யப்பட்டது. பயன்பாடுகள் மீண்டும் தொடங்கும்.",
   "Couldn't repair them. Check the internet connection, then try again.": "சரிசெய்ய முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
   "Can't start: a part it needs is missing": "தொடங்காது: தேவையான பகுதி இல்லை",

@@ -1423,6 +1423,8 @@
   "Take it over": "Merre përsipër",
   "These apps can't start, because a part they need is missing: {names}": "Këto aplikacione nuk nisen, sepse u mungon një pjesë që u duhet: {names}",
   "Repairing the apps… This downloads what they need.": "Po riparohen aplikacionet… Po shkarkohet ajo që u duhet.",
+  "Repairing the apps…": "Po riparohen aplikacionet…",
+  "Downloading what they need. It can take a few minutes.": "Po shkarkohet ajo që u nevojitet. Mund të zgjasë disa minuta.",
   "Repaired. The apps can start again.": "U riparua. Aplikacionet nisen sërish.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nuk u riparuan dot. Kontrolloni lidhjen me internetin dhe riprovoni.",
   "Can't start: a part it needs is missing": "Nuk niset: mungon një pjesë e nevojshme",

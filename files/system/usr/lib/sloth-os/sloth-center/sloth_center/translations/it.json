@@ -1423,6 +1423,8 @@
   "Take it over": "Prendilo in carico",
   "These apps can't start, because a part they need is missing: {names}": "Queste app non si avviano perché manca una parte di cui hanno bisogno: {names}",
   "Repairing the apps… This downloads what they need.": "Riparazione delle app… Viene scaricato ciò che serve loro.",
+  "Repairing the apps…": "Riparazione delle app…",
+  "Downloading what they need. It can take a few minutes.": "Download di ciò che serve. Può richiedere qualche minuto.",
   "Repaired. The apps can start again.": "Riparato. Le app si avviano di nuovo.",
   "Couldn't repair them. Check the internet connection, then try again.": "Impossibile ripararle. Controlla la connessione a Internet e riprova.",
   "Can't start: a part it needs is missing": "Non si avvia: manca una parte necessaria",

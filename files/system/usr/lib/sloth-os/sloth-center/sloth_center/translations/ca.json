@@ -1423,6 +1423,8 @@
   "Take it over": "Assumeix-ho",
   "These apps can't start, because a part they need is missing: {names}": "Aquestes aplicacions no s'inicien perquè els falta una part que necessiten: {names}",
   "Repairing the apps… This downloads what they need.": "S'estan reparant les aplicacions… Es baixa el que necessiten.",
+  "Repairing the apps…": "S'estan reparant les aplicacions…",
+  "Downloading what they need. It can take a few minutes.": "Es baixa el que necessiten. Pot trigar uns minuts.",
   "Repaired. The apps can start again.": "Reparat. Les aplicacions tornen a iniciar-se.",
   "Couldn't repair them. Check the internet connection, then try again.": "No s'han pogut reparar. Comprova la connexió a internet i torna-ho a provar.",
   "Can't start: a part it needs is missing": "No s'inicia: falta una part necessària",

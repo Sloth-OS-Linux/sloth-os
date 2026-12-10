@@ -1423,6 +1423,8 @@
   "Take it over": "Neem dit oor",
   "These apps can't start, because a part they need is missing: {names}": "Hierdie toepassings begin nie, want 'n deel wat hulle nodig het, ontbreek: {names}",
   "Repairing the apps… This downloads what they need.": "Herstel die toepassings… Wat hulle nodig het, word afgelaai.",
+  "Repairing the apps…": "Die toeps word herstel…",
+  "Downloading what they need. It can take a few minutes.": "Wat hulle nodig het, word afgelaai. Dit kan ’n paar minute duur.",
   "Repaired. The apps can start again.": "Herstel. Die toepassings begin weer.",
   "Couldn't repair them. Check the internet connection, then try again.": "Kon hulle nie herstel nie. Gaan die internetverbinding na en probeer weer.",
   "Can't start: a part it needs is missing": "Begin nie: 'n nodige deel ontbreek",

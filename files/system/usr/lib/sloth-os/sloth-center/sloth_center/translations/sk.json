@@ -1423,6 +1423,8 @@
   "Take it over": "Prevziať",
   "These apps can't start, because a part they need is missing: {names}": "Tieto aplikácie sa nespustia, pretože chýba časť, ktorú potrebujú: {names}",
   "Repairing the apps… This downloads what they need.": "Opravujú sa aplikácie… Sťahuje sa, čo potrebujú.",
+  "Repairing the apps…": "Opravujú sa aplikácie…",
+  "Downloading what they need. It can take a few minutes.": "Sťahuje sa to, čo potrebujú. Môže to trvať niekoľko minút.",
   "Repaired. The apps can start again.": "Opravené. Aplikácie sa opäť spúšťajú.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nepodarilo sa ich opraviť. Skontrolujte pripojenie na internet a skúste to znova.",
   "Can't start: a part it needs is missing": "Nespustí sa: chýba potrebná časť",

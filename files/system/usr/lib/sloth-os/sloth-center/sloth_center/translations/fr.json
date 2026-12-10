@@ -1423,6 +1423,8 @@
   "Take it over": "Le reprendre",
   "These apps can't start, because a part they need is missing: {names}": "Ces applications ne démarrent pas, car il leur manque un élément nécessaire : {names}",
   "Repairing the apps… This downloads what they need.": "Réparation des applications… Ce dont elles ont besoin est téléchargé.",
+  "Repairing the apps…": "Réparation des applications…",
+  "Downloading what they need. It can take a few minutes.": "Téléchargement de ce dont elles ont besoin. Cela peut prendre quelques minutes.",
   "Repaired. The apps can start again.": "Réparé. Les applications démarrent à nouveau.",
   "Couldn't repair them. Check the internet connection, then try again.": "Impossible de les réparer. Vérifiez la connexion à Internet, puis réessayez.",
   "Can't start: a part it needs is missing": "Ne démarre pas : un élément nécessaire manque",

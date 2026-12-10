@@ -1423,6 +1423,8 @@
   "Take it over": "Өз қолыма алу",
   "These apps can't start, because a part they need is missing: {names}": "Бұл қолданбалар іске қосылмайды, өйткені оларға қажет бөлік жоқ: {names}",
   "Repairing the apps… This downloads what they need.": "Қолданбаларды жөндеу… Оларға қажеттісі жүктеледі.",
+  "Repairing the apps…": "Қолданбалар жөнделуде…",
+  "Downloading what they need. It can take a few minutes.": "Оларға қажеттісі жүктелуде. Бұл бірнеше минутқа созылуы мүмкін.",
   "Repaired. The apps can start again.": "Жөнделді. Қолданбалар қайта іске қосылады.",
   "Couldn't repair them. Check the internet connection, then try again.": "Оларды жөндеу мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз.",
   "Can't start: a part it needs is missing": "Іске қосылмайды: қажет бөлік жоқ",

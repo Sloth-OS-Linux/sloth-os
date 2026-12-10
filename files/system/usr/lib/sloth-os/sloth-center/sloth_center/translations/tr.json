@@ -1423,6 +1423,8 @@
   "Take it over": "Devral",
   "These apps can't start, because a part they need is missing: {names}": "Bu uygulamalar açılmıyor, çünkü ihtiyaç duydukları bir parça eksik: {names}",
   "Repairing the apps… This downloads what they need.": "Uygulamalar onarılıyor… İhtiyaç duydukları şeyler indiriliyor.",
+  "Repairing the apps…": "Uygulamalar onarılıyor…",
+  "Downloading what they need. It can take a few minutes.": "İhtiyaç duydukları indiriliyor. Bu birkaç dakika sürebilir.",
   "Repaired. The apps can start again.": "Onarıldı. Uygulamalar yeniden açılıyor.",
   "Couldn't repair them. Check the internet connection, then try again.": "Onarılamadı. İnternet bağlantısını kontrol edip yeniden deneyin.",
   "Can't start: a part it needs is missing": "Açılmıyor: gereken bir parça eksik",

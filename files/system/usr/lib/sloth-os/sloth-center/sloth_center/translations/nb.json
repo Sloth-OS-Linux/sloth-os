@@ -1423,6 +1423,8 @@
   "Take it over": "Overta",
   "These apps can't start, because a part they need is missing: {names}": "Disse appene starter ikke, fordi en del de trenger mangler: {names}",
   "Repairing the apps… This downloads what they need.": "Reparerer appene … Det de trenger lastes ned.",
+  "Repairing the apps…": "Reparerer appene…",
+  "Downloading what they need. It can take a few minutes.": "Laster ned det de trenger. Det kan ta noen minutter.",
   "Repaired. The apps can start again.": "Reparert. Appene starter igjen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Klarte ikke å reparere dem. Sjekk internettforbindelsen og prøv igjen.",
   "Can't start: a part it needs is missing": "Starter ikke: en nødvendig del mangler",

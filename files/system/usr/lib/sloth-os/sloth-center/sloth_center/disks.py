@@ -404,6 +404,9 @@ class DisksController(QObject):
             log.warning("system cleanup: %s", problem)
 
         def freed_text():
+            # Btrfs gives the space of deleted files back only when it writes its next commit: without this, 500 MB
+            # of old copies showed as "40 MB freed" (VM test 2026-12-10)
+            os.sync()
             freed = self._free_bytes() - self._free_before
             if freed < 1000 ** 2:
                 return tr("Nothing to clean up, everything's fine.")

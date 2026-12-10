@@ -1423,6 +1423,8 @@
   "Take it over": "לקחת לידיים",
   "These apps can't start, because a part they need is missing: {names}": "האפליקציות האלה לא נפתחות, כי חסר חלק שהן צריכות: {names}",
   "Repairing the apps… This downloads what they need.": "מתקן את האפליקציות… מוריד את מה שהן צריכות.",
+  "Repairing the apps…": "מתקן את היישומים…",
+  "Downloading what they need. It can take a few minutes.": "מוריד את מה שהם צריכים. זה יכול לקחת כמה דקות.",
   "Repaired. The apps can start again.": "תוקן. האפליקציות נפתחות שוב.",
   "Couldn't repair them. Check the internet connection, then try again.": "לא ניתן היה לתקן אותן. יש לבדוק את החיבור לאינטרנט ולנסות שוב.",
   "Can't start: a part it needs is missing": "לא נפתחת: חסר חלק נחוץ",

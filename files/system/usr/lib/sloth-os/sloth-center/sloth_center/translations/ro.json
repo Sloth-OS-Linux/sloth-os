@@ -1423,6 +1423,8 @@
   "Take it over": "Preia",
   "These apps can't start, because a part they need is missing: {names}": "Aceste aplicații nu pornesc, pentru că le lipsește o parte de care au nevoie: {names}",
   "Repairing the apps… This downloads what they need.": "Se repară aplicațiile… Se descarcă ce le trebuie.",
+  "Repairing the apps…": "Se repară aplicațiile…",
+  "Downloading what they need. It can take a few minutes.": "Se descarcă ce le lipsește. Poate dura câteva minute.",
   "Repaired. The apps can start again.": "Reparat. Aplicațiile pornesc din nou.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nu au putut fi reparate. Verifică conexiunea la internet, apoi încearcă din nou.",
   "Can't start: a part it needs is missing": "Nu pornește: lipsește o parte necesară",

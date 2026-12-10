@@ -1423,6 +1423,8 @@
   "Take it over": "Взять на себя",
   "These apps can't start, because a part they need is missing: {names}": "Эти приложения не запускаются: не хватает нужной им части: {names}",
   "Repairing the apps… This downloads what they need.": "Исправление приложений… Загружается то, что им нужно.",
+  "Repairing the apps…": "Приложения восстанавливаются…",
+  "Downloading what they need. It can take a few minutes.": "Скачивается то, что им нужно. Это может занять несколько минут.",
   "Repaired. The apps can start again.": "Исправлено. Приложения снова запускаются.",
   "Couldn't repair them. Check the internet connection, then try again.": "Не удалось их исправить. Проверьте подключение к интернету и попробуйте снова.",
   "Can't start: a part it needs is missing": "Не запускается: не хватает нужной части",

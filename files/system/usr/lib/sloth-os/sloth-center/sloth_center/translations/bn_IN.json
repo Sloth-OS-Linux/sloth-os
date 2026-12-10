@@ -1423,6 +1423,8 @@
   "Take it over": "নিজের হাতে নিন",
   "These apps can't start, because a part they need is missing: {names}": "এই অ্যাপগুলো চালু হয় না, কারণ এদের দরকারি একটি অংশ নেই: {names}",
   "Repairing the apps… This downloads what they need.": "অ্যাপগুলো মেরামত করা হচ্ছে… এদের যা দরকার তা ডাউনলোড হচ্ছে।",
+  "Repairing the apps…": "অ্যাপগুলি মেরামত করা হচ্ছে…",
+  "Downloading what they need. It can take a few minutes.": "ওদের যা দরকার তা ডাউনলোড হচ্ছে। কয়েক মিনিট লাগতে পারে।",
   "Repaired. The apps can start again.": "মেরামত হয়েছে। অ্যাপগুলো আবার চালু হয়।",
   "Couldn't repair them. Check the internet connection, then try again.": "মেরামত করা গেল না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
   "Can't start: a part it needs is missing": "চালু হয় না: দরকারি অংশ নেই",

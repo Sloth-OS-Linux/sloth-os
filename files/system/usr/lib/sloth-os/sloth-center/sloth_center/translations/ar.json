@@ -1423,6 +1423,8 @@
   "Take it over": "تولَّ الأمر",
   "These apps can't start, because a part they need is missing: {names}": "لا تعمل هذه التطبيقات لأن جزءًا تحتاجه مفقود: {names}",
   "Repairing the apps… This downloads what they need.": "جارٍ إصلاح التطبيقات… يُنزَّل ما تحتاجه.",
+  "Repairing the apps…": "جارٍ إصلاح التطبيقات…",
+  "Downloading what they need. It can take a few minutes.": "يجري تنزيل ما تحتاجه. قد يستغرق ذلك بضع دقائق.",
   "Repaired. The apps can start again.": "تم الإصلاح. تعمل التطبيقات من جديد.",
   "Couldn't repair them. Check the internet connection, then try again.": "تعذّر إصلاحها. تحقّق من الاتصال بالإنترنت ثم حاول مجددًا.",
   "Can't start: a part it needs is missing": "لا يعمل: جزء لازم مفقود",

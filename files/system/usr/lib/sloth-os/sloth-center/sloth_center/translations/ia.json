@@ -1423,6 +1423,8 @@
   "Take it over": "Prender a carga",
   "These apps can't start, because a part they need is missing: {names}": "Iste applicationes non initia, perque manca un parte que illos necessita: {names}",
   "Repairing the apps… This downloads what they need.": "Reparation del applicationes… Lo que illos necessita es discargate.",
+  "Repairing the apps…": "Reparation del applicationes…",
+  "Downloading what they need. It can take a few minutes.": "Discargante lo que illos necessita. Isto pote prender alcun minutas.",
   "Repaired. The apps can start again.": "Reparate. Le applicationes initia de novo.",
   "Couldn't repair them. Check the internet connection, then try again.": "Impossibile reparar los. Verifica le connexion a internet, postea reproba.",
   "Can't start: a part it needs is missing": "Non initia: un parte necessari manca",

@@ -265,6 +265,8 @@
   "Take it over": "Take it over",
   "These apps can't start, because a part they need is missing: {names}": "These apps can't start, because a part they need is missing: {names}",
   "Repairing the apps… This downloads what they need.": "Repairing the apps… This downloads what they need.",
+  "Repairing the apps…": "Repairing the apps…",
+  "Downloading what they need. It can take a few minutes.": "Downloading what they need. It can take a few minutes.",
   "Repaired. The apps can start again.": "Repaired. The apps can start again.",
   "Couldn't repair them. Check the internet connection, then try again.": "Couldn't repair them. Check the internet connection, then try again.",
   "Can't start: a part it needs is missing": "Can't start: a part it needs is missing",

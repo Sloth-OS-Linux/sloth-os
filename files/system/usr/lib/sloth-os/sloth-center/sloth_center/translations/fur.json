@@ -1423,6 +1423,8 @@
   "Take it over": "Cjapile sù",
   "These apps can't start, because a part they need is missing: {names}": "Chestis aplicazions no partissin, parcè che ur mancje une part che ur covente: {names}",
   "Repairing the apps… This downloads what they need.": "Daûr a justâ lis aplicazions… Si discjame ce che ur covente.",
+  "Repairing the apps…": "Daûr a comedâ lis aplicazions…",
+  "Downloading what they need. It can take a few minutes.": "Si discjame ce che i covente. E pues durâ cualchi minût.",
   "Repaired. The apps can start again.": "Justât. Lis aplicazions a partissin di gnûf.",
   "Couldn't repair them. Check the internet connection, then try again.": "No si è rivâts a justâlis. Controle la conession a internet e torne prove.",
   "Can't start: a part it needs is missing": "Nol partìs: e mancje une part che i covente",

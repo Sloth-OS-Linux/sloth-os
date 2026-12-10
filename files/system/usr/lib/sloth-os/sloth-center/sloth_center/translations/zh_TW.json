@@ -1423,6 +1423,8 @@
   "Take it over": "接管",
   "These apps can't start, because a part they need is missing: {names}": "這些應用程式無法啟動，因為缺少它們需要的元件：{names}",
   "Repairing the apps… This downloads what they need.": "正在修復應用程式… 會下載它們需要的內容。",
+  "Repairing the apps…": "正在修復應用程式…",
+  "Downloading what they need. It can take a few minutes.": "正在下載所需的內容，可能需要幾分鐘。",
   "Repaired. The apps can start again.": "已修復。應用程式可以再次啟動。",
   "Couldn't repair them. Check the internet connection, then try again.": "無法修復。請檢查網路連線，然後再試一次。",
   "Can't start: a part it needs is missing": "無法啟動：缺少需要的元件",

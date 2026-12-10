@@ -1423,6 +1423,8 @@
   "Take it over": "Ta over",
   "These apps can't start, because a part they need is missing: {names}": "Desse appane startar ikkje, fordi ein del dei treng manglar: {names}",
   "Repairing the apps… This downloads what they need.": "Reparerer appane … Det dei treng blir lasta ned.",
+  "Repairing the apps…": "Reparerer appane…",
+  "Downloading what they need. It can take a few minutes.": "Lastar ned det dei treng. Det kan ta nokre minutt.",
   "Repaired. The apps can start again.": "Reparert. Appane startar igjen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Klarte ikkje å reparere dei. Sjekk internettsambandet og prøv igjen.",
   "Can't start: a part it needs is missing": "Startar ikkje: ein naudsynt del manglar",

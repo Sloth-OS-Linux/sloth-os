@@ -1423,6 +1423,8 @@
   "Take it over": "引き継ぐ",
   "These apps can't start, because a part they need is missing: {names}": "これらのアプリは、必要な部品がないため起動できません: {names}",
   "Repairing the apps… This downloads what they need.": "アプリを修復しています… 必要なものをダウンロードします。",
+  "Repairing the apps…": "アプリを修復しています…",
+  "Downloading what they need. It can take a few minutes.": "必要なものをダウンロードしています。数分かかることがあります。",
   "Repaired. The apps can start again.": "修復しました。アプリはまた起動できます。",
   "Couldn't repair them. Check the internet connection, then try again.": "修復できませんでした。インターネット接続を確認して、もう一度お試しください。",
   "Can't start: a part it needs is missing": "起動できません: 必要な部品がありません",

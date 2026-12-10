@@ -1423,6 +1423,8 @@
   "Take it over": "Ta över",
   "These apps can't start, because a part they need is missing: {names}": "De här apparna startar inte, eftersom en del de behöver saknas: {names}",
   "Repairing the apps… This downloads what they need.": "Apparna repareras… Det de behöver laddas ner.",
+  "Repairing the apps…": "Reparerar apparna…",
+  "Downloading what they need. It can take a few minutes.": "Hämtar det som de behöver. Det kan ta några minuter.",
   "Repaired. The apps can start again.": "Reparerat. Apparna startar igen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Det gick inte att reparera dem. Kontrollera internetanslutningen och försök igen.",
   "Can't start: a part it needs is missing": "Startar inte: en del den behöver saknas",

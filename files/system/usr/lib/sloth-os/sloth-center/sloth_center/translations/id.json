@@ -1423,6 +1423,8 @@
   "Take it over": "Ambil alih",
   "These apps can't start, because a part they need is missing: {names}": "Aplikasi ini tidak bisa berjalan karena bagian yang dibutuhkannya hilang: {names}",
   "Repairing the apps… This downloads what they need.": "Memperbaiki aplikasi… Mengunduh yang dibutuhkan.",
+  "Repairing the apps…": "Memperbaiki aplikasi…",
+  "Downloading what they need. It can take a few minutes.": "Mengunduh yang mereka butuhkan. Ini bisa memakan beberapa menit.",
   "Repaired. The apps can start again.": "Sudah diperbaiki. Aplikasi bisa berjalan lagi.",
   "Couldn't repair them. Check the internet connection, then try again.": "Tidak bisa memperbaikinya. Periksa koneksi internet, lalu coba lagi.",
   "Can't start: a part it needs is missing": "Tidak bisa berjalan: bagian yang dibutuhkan hilang",

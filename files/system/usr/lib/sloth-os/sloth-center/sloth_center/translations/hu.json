@@ -1423,6 +1423,8 @@
   "Take it over": "Átveszem",
   "These apps can't start, because a part they need is missing: {names}": "Ezek az appok nem indulnak el, mert hiányzik egy részük, ami kell nekik: {names}",
   "Repairing the apps… This downloads what they need.": "Az appok javítása… Ez letölti, ami kell nekik.",
+  "Repairing the apps…": "Az appok javítása…",
+  "Downloading what they need. It can take a few minutes.": "Letöltöm, ami hiányzik nekik. Eltarthat néhány percig.",
   "Repaired. The apps can start again.": "Megjavítva. Az appok újra elindulnak.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nem sikerült megjavítani őket. Nézd meg az internetkapcsolatot, aztán próbáld újra.",
   "Can't start: a part it needs is missing": "Nem indul: hiányzik egy része, ami kell neki",

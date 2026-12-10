@@ -1423,6 +1423,8 @@
   "Take it over": "Ανάληψη",
   "These apps can't start, because a part they need is missing: {names}": "Αυτές οι εφαρμογές δεν ξεκινούν, γιατί λείπει ένα μέρος που χρειάζονται: {names}",
   "Repairing the apps… This downloads what they need.": "Επισκευή των εφαρμογών… Κατεβαίνει ό,τι χρειάζονται.",
+  "Repairing the apps…": "Επιδιόρθωση των εφαρμογών…",
+  "Downloading what they need. It can take a few minutes.": "Λήψη όσων χρειάζονται. Μπορεί να πάρει μερικά λεπτά.",
   "Repaired. The apps can start again.": "Επισκευάστηκαν. Οι εφαρμογές ξεκινούν ξανά.",
   "Couldn't repair them. Check the internet connection, then try again.": "Δεν ήταν δυνατή η επισκευή. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά.",
   "Can't start: a part it needs is missing": "Δεν ξεκινά: λείπει ένα απαραίτητο μέρος",

@@ -1423,6 +1423,8 @@
   "Take it over": "নিজৰ হাতলৈ লওক",
   "These apps can't start, because a part they need is missing: {names}": "এই এপবোৰ আৰম্ভ নহয়, কাৰণ সিহঁতৰ প্ৰয়োজনীয় এটা অংশ নাই: {names}",
   "Repairing the apps… This downloads what they need.": "এপবোৰ মেৰামতি কৰি আছে… সিহঁতক যি লাগে তাক ডাউনলোড কৰি আছে।",
+  "Repairing the apps…": "এপসমূহ মেৰামতি কৰা হৈছে…",
+  "Downloading what they need. It can take a few minutes.": "সিহঁতক প্ৰয়োজনীয় বস্তু ডাউনলোড কৰা হৈছে। ইয়াত কেইমিনিটমান লাগিব পাৰে।",
   "Repaired. The apps can start again.": "মেৰামতি হ'ল। এপবোৰ পুনৰ আৰম্ভ হয়।",
   "Couldn't repair them. Check the internet connection, then try again.": "মেৰামতি কৰিব নোৱাৰিলে। ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।",
   "Can't start: a part it needs is missing": "আৰম্ভ নহয়: প্ৰয়োজনীয় অংশ নাই",

@@ -35,9 +35,12 @@ def _save(data):
     STATE.write_text(json.dumps(data) + "\n")
 
 
-def _notify(title, body, actions=(), icon="dialog-warning", urgency="normal"):
-    """-> the chosen action's key, or ""."""
-    cmd = ["notify-send", "--app-name=Sloth OS", f"--icon={icon}", f"--urgency={urgency}", "--expire-time=0"]
+def _notify(title, body, actions=(), icon="dialog-warning", urgency="normal", replace="", stays=True):
+    """-> the chosen action's key, or "". replace: the id of a notification this one takes the place of; stays:
+    it waits on the screen until it is closed (a good news goes away by itself)."""
+    cmd = ["notify-send", "--app-name=Sloth OS", f"--icon={icon}", f"--urgency={urgency}"]
+    cmd += ["--expire-time=0"] if stays else []
+    cmd += [f"--replace-id={replace}"] if replace else []
     cmd += [f"--action={key}={text}" for key, text in actions]
     try:
         return subprocess.run(cmd + [title, body], capture_output=True, text=True).stdout.strip()
@@ -112,13 +115,22 @@ def broken_apps(state):
     if choice == "open":
         launch.open_center("apps")
     elif choice == "repair":
+        # the download can take minutes: something on the screen meanwhile (the result takes its place)
+        try:
+            working = subprocess.run(["notify-send", "--app-name=Sloth OS", "--icon=system-software-update",
+                                      "--expire-time=0", "--print-id", tr("Repairing the apps…"),
+                                      tr("Downloading what they need. It can take a few minutes.")],
+                                     capture_output=True, text=True).stdout.strip()
+        except OSError:
+            working = ""
         if installed_apps.repair(broken):
             state["broken"] = []               # fine again: the next time one breaks it is reported again
             _save(state)
-            _notify(tr("Repaired. The apps can start again."), names, icon="dialog-positive")
+            _notify(tr("Repaired. The apps can start again."), names, icon="dialog-positive", replace=working,
+                    stays=False)
         else:
             again = _notify(tr("Couldn't repair them. Check the internet connection, then try again."), names,
-                            [("open", tr("Open Sloth Center"))])
+                            [("open", tr("Open Sloth Center"))], replace=working)
             if again == "open":
                 launch.open_center("apps")
 

@@ -1423,6 +1423,8 @@
   "Take it over": "Ṭṭef-it",
   "These apps can't start, because a part they need is missing: {names}": "Isnasen-a ur bdin ara, acku ixuṣ-iten yiwen n uḥric i ten-yesran: {names}",
   "Repairing the apps… This downloads what they need.": "Aseggem n yisnasen… Ad d-yettwasader wayen i sen-ilaqen.",
+  "Repairing the apps…": "Aseggem n yisnasen…",
+  "Downloading what they need. It can take a few minutes.": "Asader n wayen i asen-ilaqen. Yezmer ad yeṭṭef kra n tesdatin.",
   "Repaired. The apps can start again.": "Yettwaseggem. Isnasen bdan daɣen.",
   "Couldn't repair them. Check the internet connection, then try again.": "Ur yezmir ara ad ten-yesseggem. Senqed tuqqna ɣer internet, syin ɛreḍ tikkelt-nniḍen.",
   "Can't start: a part it needs is missing": "Ur yebdi ara: ixuṣ uḥric i s-ilaqen",

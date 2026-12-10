@@ -1423,6 +1423,8 @@
   "Take it over": "Ota hoitoon",
   "These apps can't start, because a part they need is missing: {names}": "Nämä sovellukset eivät käynnisty, koska niiltä puuttuu tarvittava osa: {names}",
   "Repairing the apps… This downloads what they need.": "Korjataan sovelluksia… Niiden tarvitsemat osat ladataan.",
+  "Repairing the apps…": "Sovelluksia korjataan…",
+  "Downloading what they need. It can take a few minutes.": "Ladataan, mitä ne tarvitsevat. Tämä voi kestää muutaman minuutin.",
   "Repaired. The apps can start again.": "Korjattu. Sovellukset käynnistyvät taas.",
   "Couldn't repair them. Check the internet connection, then try again.": "Korjaus ei onnistunut. Tarkista internetyhteys ja yritä uudelleen.",
   "Can't start: a part it needs is missing": "Ei käynnisty: tarvittava osa puuttuu",

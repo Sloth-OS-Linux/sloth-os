@@ -1423,6 +1423,8 @@
   "Take it over": "ਸੰਭਾਲੋ",
   "These apps can't start, because a part they need is missing: {names}": "ਇਹ ਐਪਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀਆਂ, ਕਿਉਂਕਿ ਇਹਨਾਂ ਨੂੰ ਲੋੜੀਂਦਾ ਇੱਕ ਹਿੱਸਾ ਗੁੰਮ ਹੈ: {names}",
   "Repairing the apps… This downloads what they need.": "ਐਪਾਂ ਠੀਕ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ… ਇਹਨਾਂ ਦੀ ਲੋੜ ਦੀ ਚੀਜ਼ ਡਾਊਨਲੋਡ ਹੋ ਰਹੀ ਹੈ।",
+  "Repairing the apps…": "ਐਪਾਂ ਦੀ ਮੁਰੰਮਤ ਹੋ ਰਹੀ ਹੈ…",
+  "Downloading what they need. It can take a few minutes.": "ਜੋ ਉਹਨਾਂ ਨੂੰ ਚਾਹੀਦਾ ਹੈ ਉਹ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ। ਕੁਝ ਮਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ।",
   "Repaired. The apps can start again.": "ਠੀਕ ਹੋ ਗਿਆ। ਐਪਾਂ ਫਿਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।",
   "Couldn't repair them. Check the internet connection, then try again.": "ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "Can't start: a part it needs is missing": "ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ: ਲੋੜੀਂਦਾ ਹਿੱਸਾ ਗੁੰਮ ਹੈ",

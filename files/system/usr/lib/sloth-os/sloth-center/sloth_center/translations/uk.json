@@ -1423,6 +1423,8 @@
   "Take it over": "Перейняти",
   "These apps can't start, because a part they need is missing: {names}": "Ці застосунки не запускаються: бракує потрібної їм частини: {names}",
   "Repairing the apps… This downloads what they need.": "Виправлення застосунків… Завантажується те, що їм потрібно.",
+  "Repairing the apps…": "Відновлення застосунків…",
+  "Downloading what they need. It can take a few minutes.": "Завантажується те, що їм потрібно. Це може тривати кілька хвилин.",
   "Repaired. The apps can start again.": "Виправлено. Застосунки знову запускаються.",
   "Couldn't repair them. Check the internet connection, then try again.": "Не вдалося їх виправити. Перевірте з'єднання з інтернетом і спробуйте ще раз.",
   "Can't start: a part it needs is missing": "Не запускається: бракує потрібної частини",

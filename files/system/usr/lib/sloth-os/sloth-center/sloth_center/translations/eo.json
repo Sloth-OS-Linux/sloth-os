@@ -1423,6 +1423,8 @@
   "Take it over": "Transpreni",
   "These apps can't start, because a part they need is missing: {names}": "Ĉi tiuj aplikaĵoj ne startas, ĉar mankas parto, kiun ili bezonas: {names}",
   "Repairing the apps… This downloads what they need.": "Riparado de la aplikaĵoj… Elŝutiĝas tio, kion ili bezonas.",
+  "Repairing the apps…": "Riparado de la aplikaĵoj…",
+  "Downloading what they need. It can take a few minutes.": "Elŝutado de tio, kion ili bezonas. Tio povas daŭri kelkajn minutojn.",
   "Repaired. The apps can start again.": "Riparite. La aplikaĵoj denove startas.",
   "Couldn't repair them. Check the internet connection, then try again.": "Ne eblis ripari ilin. Kontrolu la retkonekton, poste reprovu.",
   "Can't start: a part it needs is missing": "Ne startas: mankas bezonata parto",

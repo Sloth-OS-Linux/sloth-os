@@ -1423,6 +1423,8 @@
   "Take it over": "Perimti",
   "These apps can't start, because a part they need is missing: {names}": "Šios programos nepasileidžia, nes trūksta joms reikalingos dalies: {names}",
   "Repairing the apps… This downloads what they need.": "Taisomos programos… Atsisiunčiama, ko joms reikia.",
+  "Repairing the apps…": "Taisomos programos…",
+  "Downloading what they need. It can take a few minutes.": "Atsisiunčiama tai, ko joms reikia. Tai gali užtrukti kelias minutes.",
   "Repaired. The apps can start again.": "Sutaisyta. Programos vėl pasileidžia.",
   "Couldn't repair them. Check the internet connection, then try again.": "Nepavyko jų sutaisyti. Patikrinkite interneto ryšį ir bandykite dar kartą.",
   "Can't start: a part it needs is missing": "Nepasileidžia: trūksta reikalingos dalies",

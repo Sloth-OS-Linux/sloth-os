@@ -1423,6 +1423,8 @@
   "Take it over": "Võta üle",
   "These apps can't start, because a part they need is missing: {names}": "Need rakendused ei käivitu, sest neil puudub vajalik osa: {names}",
   "Repairing the apps… This downloads what they need.": "Rakenduste parandamine… Laaditakse alla, mida neil vaja on.",
+  "Repairing the apps…": "Rakenduste parandamine…",
+  "Downloading what they need. It can take a few minutes.": "Laaditakse alla, mida neil vaja on. See võib võtta mõne minuti.",
   "Repaired. The apps can start again.": "Parandatud. Rakendused käivituvad jälle.",
   "Couldn't repair them. Check the internet connection, then try again.": "Parandamine ei õnnestunud. Kontrolli internetiühendust ja proovi uuesti.",
   "Can't start: a part it needs is missing": "Ei käivitu: vajalik osa puudub",
