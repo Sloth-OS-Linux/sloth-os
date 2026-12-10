@@ -45,7 +45,7 @@ CATEGORIES = [
             {"id": "org.kde.kolourpaint", "name": "KolourPaint"},
             {"id": "org.kde.kclock", "name": "KClock"},
             {"id": "org.kde.kweather", "name": "KWeather"},
-            {"id": "org.kde.kamoso", "name": "Kamoso"},
+            {"id": "org.gnome.Snapshot", "name": "Camera"},  # not Kamoso: it found no camera in Flatpak (2026-12-10)
             {"id": "org.kde.krecorder", "name": "KRecorder"},
             {"id": "com.github.johnfactotum.Foliate", "name": "Foliate"},
             {"id": "org.kde.kpat", "name": "KPatience"},

@@ -203,6 +203,10 @@ tests below pass (the user tests when they feel like it):
   Sloth Welcome can be opened again any time from the Start menu. 13 texts, 50 languages. Tried for real
   (tools/tests/welcome_install_test.py, in the image): Sloth Welcome's own installer put all 11 on in 77 s, it sees
   them as installed, and all 11 start
+  - [x] Kamoso -> Camera (GNOME Snapshot, 2026-12-10): on the user's computer Kamoso found no camera while the
+    browser's video call used it. Kamoso goes to PipeWire directly, and a Flatpak app sees no camera there;
+    Snapshot asks through the camera portal (KDE's "Allow … to use the camera?"). In the VM: installs,
+    asks, starts. To check on a computer with a camera
   - [ ] On the HP: Sloth Welcome from the Start menu, the page, install KCalc, it opens
 - [x] **UMU-Proton 11 bundled** (the user, 2026-12-04: "check first that it works well"). umu-launcher 1.4.4 is still
   the newest (its next release brings the Fedora 45 package, #739, and resumed Proton downloads, #745). UMU-Proton
