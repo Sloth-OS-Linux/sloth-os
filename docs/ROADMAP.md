@@ -63,7 +63,7 @@ Sloth Center → Disks → "Where apps are stored":
   an app without its runtime (notification, Repair), a new app (Steam) onto the drive, Games -> "Use it for
   games" (Steam sees the library, not the apps' data). Fixed too: the drive's own name on Disks, the language's
   decimal sign, the space freed (Btrfs: after a sync), a note while repairing, Steam's own folder stays library 0
-- [ ] The CI image with these fixes, then the test branch can go to main with the user's OK
+- [x] The CI image with these fixes (4c71162, VM test of 2026-12-10: live system, Welcome with Camera, fastfetch, Skip guide, moving the apps with a percent, the drive's own name); the test branch can go to main with the user's OK
 
 ### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
 - [x] Low space notification: the system disk over ~90% (or under 10 GB) -> a notification once (again when it
