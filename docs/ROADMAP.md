@@ -125,6 +125,12 @@ Sloth Center → Disks → "Where apps are stored":
       sloth-os-apps hidden, after moving the apps back the whole drive opened and the old entry went away; on the
       user's machine (manual binds) the flatpak folder is left out
 
+### Sloth OS 2.3 (the user, 2026-12-10: "mehet a main-re, majd a release")
+- [x] Released 2026-12-10: main 10226748 (CI green: both images, install test, GUI install test), the ISO from
+      :latest (run 48616799232, its GUI install test green; sha256 d860e4dd…), SourceForge 2.3/, website (the button
+      on SourceForge until the mirror check moves it to codecrafters.dk), wiki (release history, games on any drive,
+      Disks, troubleshooting), GitHub release, Discussions post
+
 ### Sloth OS 2.2 (the user, 2026-12-04: "let it be 2.2"; after the HP tests, no date yet)
 On the test branch, CI green (run 47288274230: both images, install test, GUI install test). Goes out when the HP
 tests below pass (the user tests when they feel like it):
