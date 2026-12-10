@@ -1,0 +1,44 @@
+name: README download link (codecrafters.dk)
+
+# The README's download link goes to the codecrafters.dk mirror once the website's mirror check has found the current
+# ISO there with the same SHA-256, and back to SourceForge if the mirror loses it (.github/scripts/readme_mirror.py)
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write                # the changed README.md
+
+concurrency:
+  group: readme-mirror
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Is the README's ISO on the mirror?
+        id: readme
+        run: |
+          out=$(python3 .github/scripts/readme_mirror.py)
+          echo "$out"
+          if echo "$out" | grep -qx changed; then echo "changed=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Commit the README (no image build: Markdown changes are ignored by build.yml)
+        if: steps.readme.outputs.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "README: the download link follows the codecrafters.dk mirror"
+          git push origin HEAD:main
+          # the test branch keeps everything main has: a fast-forward when it is at main, a merge otherwise
+          git fetch origin test/chunked-oci
+          git checkout -q -B test origin/test/chunked-oci
+          if git merge -q --no-edit main; then git push origin HEAD:test/chunked-oci; else
+            echo "::warning::test/chunked-oci could not take README.md from main; merge it by hand"; git merge --abort; fi

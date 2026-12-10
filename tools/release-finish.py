@@ -25,9 +25,9 @@ import time
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / ".github" / "scripts"))
+import readme_mirror  # noqa: E402  the README's "Current release" paragraph
 SF = "https://sourceforge.net/projects/sloth-os/files"
-# codecrafters.dk mirrors every release from SourceForge, under the same file name
-MIRROR = "https://codecrafters.dk/download/sloth-os/"
 TRACKERS = ["udp://tracker.opentrackr.org:1337/announce", "udp://open.demonii.com:1337/announce",
             "udp://tracker.torrent.eu.org:451/announce", "udp://exodus.desync.com:6969/announce"]
 PIECE = 4 * 1024 * 1024
@@ -202,14 +202,10 @@ def main():
 
     # README.md: the current release, and no "Coming soon" for it any more
     readme = REPO / "README.md"
+    # SourceForge first: .github/workflows/readme-mirror.yml moves the link to codecrafters.dk once the website's
+    # mirror check has found the ISO there
     replace_once(readme, r"\*\*Current release: Sloth OS .*?(?=\n## What Sloth OS can do)",
-                 f"**Current release: Sloth OS {v}** ({date}). Machines already running Sloth OS get it as a normal\n"
-                 f"update. Download: [{name}]({MIRROR}{name}) ({size},\n"
-                 f"a fast mirror kindly hosted by [codecrafters.dk](https://codecrafters.dk/), thank you!), or from\n"
-                 f"[SourceForge]({base}/download) (also as a\n"
-                 f"[torrent]({base}.torrent/download)), SHA-256 `{sha}`. What changed:\n"
-                 f"[release notes](#release-notes) below (also in [docs/releases/{v}.md](docs/releases/{v}.md)).\n",
-                 re.S)
+                 readme_mirror.block(v, date, name, size, sha, mirrored=False), re.S)
     # docs/releases/<version>.md: the download line
     replace_once(notes_path, r"\*\*Download:\*\*.*?(?=\[Installation guide\])",
                  f"**Download:** [{name}]({base}/download)\n({size}) · [torrent]({base}.torrent/download) · "

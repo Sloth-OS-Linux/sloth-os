@@ -12,6 +12,8 @@ on:
       - "tools/**"
       - "docs/**"
       - ".github/workflows/iso.yml"
+      - ".github/workflows/readme-mirror.yml"
+      - ".github/scripts/**"
   pull_request:
   workflow_dispatch: # start by hand from the GitHub interface
 

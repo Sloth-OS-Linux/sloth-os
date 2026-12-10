@@ -18,9 +18,7 @@ installer ISO is hosted on [SourceForge](https://sourceforge.net/projects/sloth-
 updates, games, troubleshooting, and the extras (wallpapers, logos, color schemes) to download.
 
 **Current release: Sloth OS 2.3** (December 2026). Machines already running Sloth OS get it as a normal
-update. Download: [sloth-os-2.3-x86_64.iso](https://codecrafters.dk/download/sloth-os/sloth-os-2.3-x86_64.iso) (5.4 GB,
-a fast mirror kindly hosted by [codecrafters.dk](https://codecrafters.dk/), thank you!), or from
-[SourceForge](https://sourceforge.net/projects/sloth-os/files/2.3/sloth-os-2.3-x86_64.iso/download) (also as a
+update. Download: [sloth-os-2.3-x86_64.iso](https://sourceforge.net/projects/sloth-os/files/2.3/sloth-os-2.3-x86_64.iso/download) (5.4 GB, from SourceForge; also as a
 [torrent](https://sourceforge.net/projects/sloth-os/files/2.3/sloth-os-2.3-x86_64.iso.torrent/download)), SHA-256 `d860e4dd41e257d83520c4932c73274dedac71444c64a1a99c3c5d1f9a0a63fa`. What changed:
 [release notes](#release-notes) below (also in [docs/releases/2.3.md](docs/releases/2.3.md)).
 
