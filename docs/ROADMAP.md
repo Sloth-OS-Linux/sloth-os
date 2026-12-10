@@ -59,7 +59,10 @@ Sloth Center → Disks → "Where apps are stored":
   (notification, red card, "Forget that drive" asked), the drive back. Fixed: no progress while copying (rsync 3.4's
   "B"), the empty Sloth Center list after "Skip guide", GB 1000 vs 1024, fastfetch names and drives, the disk
   notifications in the live installer, game-launcher-drives failing without the drive, 20 s on the logo at sign-in
-  without the drive (5 s now)
+  without the drive (5 s now). Then: the low space notification and "Clean up…", old copies of the apps deleted,
+  an app without its runtime (notification, Repair), a new app (Steam) onto the drive, Games -> "Use it for
+  games" (Steam sees the library, not the apps' data). Fixed too: the drive's own name on Disks, the language's
+  decimal sign, the space freed (Btrfs: after a sync), a note while repairing, Steam's own folder stays library 0
 - [ ] The CI image with these fixes, then the test branch can go to main with the user's OK
 
 ### Follow-ups of "apps on another drive" (the user, 2026-12-09: "mehet mind"; test branch, in this order)
