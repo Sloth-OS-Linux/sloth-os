@@ -117,6 +117,14 @@ def ensure_library(root, lib):
         folders = data["libraryfolders"] = {}
     if any(_same(ci(v, "path") or "", lib) for v in folders.values() if isinstance(v, dict)):
         return
+    if not folders:
+        # no list yet: Steam's own folder is library "0", the first one; the new drive must not take its place
+        # (the drive became "0" in the VM test of 2026-12-10)
+        own = Path(root)
+        own_info = ci(_read_vdf(own / "libraryfolder.vdf"), "libraryfolder") or {}
+        folders["0"] = {"path": str(own), "label": "", "contentid": ci(own_info, "contentid")
+                        or str(random.getrandbits(62)), "totalsize": "0", "update_clean_bytes_tally": "0",
+                        "time_last_update_verified": "0", "apps": {}}
     index = str(max([int(k) for k in folders if k.isdigit()], default=-1) + 1)
     folders[index] = {"path": str(lib), "label": "", "contentid": contentid, "totalsize": "0",
                       "update_clean_bytes_tally": "0", "time_last_update_verified": "0", "apps": {}}

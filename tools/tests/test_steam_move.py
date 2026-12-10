@@ -138,6 +138,12 @@ class SteamMoveTest(unittest.TestCase):
         steam_library.ensure_library(self.root, self.other)
         self.assertEqual(list(self.libraries()), [str(self.root), str(self.other)])
 
+    def test_new_list_keeps_steam_first(self):
+        """No libraryfolders.vdf yet: Steam's own folder stays library "0", the drive comes after it."""
+        (self.root / "steamapps/libraryfolders.vdf").unlink()
+        steam_library.ensure_library(self.root, self.other)
+        self.assertEqual(list(self.libraries()), [str(self.root), str(self.other)])
+
     def test_bad_installdir_is_ignored(self):
         """A manifest pointing outside the library is never followed (nothing outside it may be moved or deleted)."""
         bad = MANIFEST.replace('"installdir"\t\t"Cyberpunk 2077"', '"installdir"\t\t"../.."')
