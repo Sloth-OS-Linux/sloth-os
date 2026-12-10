@@ -7,3 +7,4 @@ __pycache__/
 
 # Only for the VM test (a local helper, it must not go into the ISO either)
 iso/files/deploy-vm.sh
+.aider*

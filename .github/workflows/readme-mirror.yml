@@ -30,7 +30,7 @@ jobs:
           out=$(python3 .github/scripts/readme_mirror.py)
           echo "$out"
           if echo "$out" | grep -qx changed; then echo "changed=1" >> "$GITHUB_OUTPUT"; fi
-      - name: Commit the README (no image build: Markdown changes are ignored by build.yml)
+      - name: Commit the README (no image build, build.yml ignores Markdown changes)
         if: steps.readme.outputs.changed == '1'
         run: |
           git config user.name "github-actions[bot]"
