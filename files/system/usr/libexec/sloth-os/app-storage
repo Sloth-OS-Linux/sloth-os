@@ -337,8 +337,10 @@ def write_unit(part, target):
     unit = unit_name(part["where"])
     if part.get("user"):
         user_unit = f"user@{int(part['uid'])}.service"
-        # JobTimeoutSec: if the drive is gone, signing in waits for it 20 s at most
-        when, wanted_by = f"Before={user_unit}\nPartOf={user_unit}\nJobTimeoutSec=20s\n", user_unit
+        # JobTimeoutSec: if the drive is gone, signing in waits for it 5 s at most. A bind mount always asks for the
+        # drive of its source again (systemd's own rule), and 20 s on the logo was long (VM test 2026-12-10); the
+        # start mounted the drive already if it is there, so signing in never needs to wait for it
+        when, wanted_by = f"Before={user_unit}\nPartOf={user_unit}\nJobTimeoutSec=5s\n", user_unit
     else:
         when, wanted_by = "Before=flatpak-system-helper.service\n", "local-fs.target"
     (UNIT_DIR / unit).write_text(

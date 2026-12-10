@@ -127,7 +127,14 @@ def main():
         before = before if isinstance(before, list) else []
     except (OSError, ValueError):
         before = []
-    changed = sum(merge(OVERRIDES / app, wanted, before) for app in LAUNCHERS)
+    try:
+        changed = sum(merge(OVERRIDES / app, wanted, before) for app in LAUNCHERS)
+    except OSError as e:
+        # the apps were moved to a drive that is not connected now: /var/lib/flatpak is the locked, empty folder of
+        # the system disk (seen in the VM test 2026-12-10). The apps can't start anyway; next start, with the
+        # drive, it is done (STATE is not written, so nothing is forgotten)
+        print(f"the overrides can't be written now ({e.strerror}): left for the next start")
+        return 0
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(wanted) + "\n")
     print(f"game launchers see: {' '.join(wanted)}; overrides changed: {changed}")
