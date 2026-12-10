@@ -95,10 +95,11 @@ for unit in \
     systemctl disable "$unit" 2>/dev/null || true
 done
 # the disk notifications: the live system's disk is a small overlay in memory ("The system disk is getting full",
-# seen in the VM test 2026-12-10), and there are no installed apps or drives of its own to speak about
+# seen in the VM test 2026-12-10), and there are no installed apps or drives of its own to speak about; the network
+# question (home, private, public) neither: the live system shares no folders
 for unit in sloth-steam-vulkan-layers.timer sloth-github-bundle-update.timer sloth-windows-prepare.timer \
     sloth-space-notify.service sloth-space-notify.timer sloth-apps-notify.service sloth-apps-notify.path \
-    sloth-drive-notify.service sloth-drive-notify.timer \
+    sloth-drive-notify.service sloth-drive-notify.timer sloth-network-notify.service sloth-network-notify.path \
     $(systemctl --global list-unit-files --no-legend 2>/dev/null | awk '{print $1}' | grep -Ei 'flatpak' || true); do
     systemctl --global disable "$unit" 2>/dev/null || true
 done

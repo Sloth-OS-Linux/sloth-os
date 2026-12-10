@@ -232,6 +232,13 @@ def default_kinds(cfg):
         if cfg["old"]:
             write_config(cfg)
         return
+    if not os.path.exists(CONFIG):
+        # a new system (every system from before network kinds has this file by now): nothing was saved before,
+        # so nothing becomes a home network unasked; the first network is asked about as any new one. It told
+        # "Your saved networks count as home networks" about the cable of a fresh install (VM test 2026-12-10)
+        cfg["defaulted"] = []
+        write_config(cfg)
+        return
     saved = connections(active=False)
     for uuid in saved:
         cfg["networks"].setdefault(uuid, "home")
