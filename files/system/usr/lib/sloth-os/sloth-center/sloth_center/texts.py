@@ -67,13 +67,18 @@ def error_text(raw):
     return tr(GENERIC_ERROR)
 
 
+def decimal(value):
+    """One decimal in the interface language's way: "2.2" in English, "2,2" in Hungarian (it was always a comma)."""
+    return QLocale(catalog.language()).toString(float(value), "f", 1)
+
+
 def size_text(nbytes):
     # GB as on the drive's box and on the Disks page (1000, not 1024): a 40 GB drive is not "37 GB" on one page and
     # "43 GB" on the other (seen in the VM test 2026-12-10)
     for unit, div in (("TB", 1000 ** 4), ("GB", 1000 ** 3), ("MB", 1000 ** 2), ("kB", 1000)):
         if nbytes >= div:
             value = nbytes / div
-            return f"{value:.1f} {unit}".replace(".", ",") if value < 10 else f"{value:.0f} {unit}"
+            return f"{decimal(value) if value < 10 else round(value)} {unit}"
     return f"{nbytes} B"
 
 

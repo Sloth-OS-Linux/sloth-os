@@ -17,7 +17,7 @@ import threading
 import time
 from pathlib import Path
 
-from PySide6.QtCore import QObject, Property, QProcess, QTimer, QUrl, Signal, Slot
+from PySide6.QtCore import QLocale, QObject, Property, QProcess, QTimer, QUrl, Signal, Slot
 from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QApplication
 
@@ -35,7 +35,8 @@ def _size_text(n):
     for unit, div in (("TB", 1000 ** 4), ("GB", 1000 ** 3), ("MB", 1000 ** 2)):
         if n >= div:
             v = n / div
-            return (f"{v:.1f}".replace(".", ",") if v < 10 else f"{v:.0f}") + f" {unit}"
+            # one decimal in the interface language's way ("2.2" in English, "2,2" in Hungarian)
+            return (QLocale(catalog.language()).toString(v, "f", 1) if v < 10 else f"{v:.0f}") + f" {unit}"
     return f"{n} B"
 
 # After this many seconds we consider the program properly started (the window hides)

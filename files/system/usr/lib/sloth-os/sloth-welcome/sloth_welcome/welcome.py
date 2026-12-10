@@ -8,7 +8,7 @@ import subprocess
 import threading
 from pathlib import Path
 
-from PySide6.QtCore import QObject, Property, Qt, Signal, Slot
+from PySide6.QtCore import QLocale, QObject, Property, Qt, Signal, Slot
 from PySide6.QtWidgets import QApplication
 
 from sloth_common import browser_bookmarks, sharing, taskbar, windows_import
@@ -21,9 +21,10 @@ log = logging.getLogger("sloth-welcome")
 
 
 def _size_text(nbytes):
-    if nbytes >= 1024**3:
-        return f"{nbytes / 1024**3:.1f} GB"
-    return f"{max(1, round(nbytes / 1024**2))} MB" if nbytes else "0 MB"
+    # GB as on the drive's box and in Sloth Center (1000, not 1024), one decimal in the language's way ("2.2" / "2,2")
+    if nbytes >= 1000**3:
+        return QLocale(i18n.language()).toString(nbytes / 1000**3, "f", 1) + " GB"
+    return f"{max(1, round(nbytes / 1000**2))} MB" if nbytes else "0 MB"
 
 CONFIG_DIR = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) / "sloth-os"
 DONE_MARKER = CONFIG_DIR / "welcome-done"

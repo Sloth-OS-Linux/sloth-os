@@ -17,6 +17,7 @@ from sloth_common import sharing
 from sloth_common.apps import imports, library, menu, packages
 
 from .i18n import N_, tr
+from .texts import size_text
 
 log = logging.getLogger("sloth-center.winprograms")
 
@@ -31,11 +32,7 @@ def _source_label(source):
 
 
 def _size_text(nbytes):
-    for unit, div in (("GB", 1024 ** 3), ("MB", 1024 ** 2)):
-        if nbytes >= div:
-            v = nbytes / div
-            return (f"{v:.1f}".replace(".", ",") if v < 10 else f"{v:.0f}") + f" {unit}"
-    return tr("less than 1 MB")
+    return size_text(nbytes) if nbytes >= 1000 ** 2 else tr("less than 1 MB")
 
 
 def _dir_size(path):

@@ -19,6 +19,7 @@ from . import cleanup as cl
 from .health import smart_state
 from .i18n import N_, tr
 from .rpmostree import RpmOstree, Transaction
+from .texts import size_text
 
 gi.require_version("Flatpak", "1.0")
 from gi.repository import Flatpak, Gio, GLib  # noqa: E402
@@ -29,12 +30,7 @@ log = logging.getLogger("sloth-center.disks")
 UD = "org.freedesktop.UDisks2"
 
 
-def _size_text(n):
-    for unit, div in (("TB", 1000 ** 4), ("GB", 1000 ** 3), ("MB", 1000 ** 2)):
-        if n >= div:
-            v = n / div
-            return (f"{v:.1f}".replace(".", ",") if v < 10 else f"{v:.0f}") + f" {unit}"
-    return f"{n} B"
+_size_text = size_text
 
 
 def _main_mount(mounts):
@@ -66,7 +62,8 @@ def list_drives():
             kind = tr("Removable drive")
         drives[path] = {"name": (d.get("Vendor", "") + " " + d.get("Model", "")).strip() or tr("Drive"),
                         "kind": kind, "size": d["Size"], "health": health,
-                        "temp": round(temp - 273.15) if temp else 0, "mounts": [], "used": 0, "total": 0, "free": 0}
+                        "temp": round(temp - 273.15) if temp else 0, "mounts": [], "labels": [], "used": 0, "total": 0,
+                        "free": 0}
 
     for path, ifs in objs.items():
         fs, block = ifs.get(UD + ".Filesystem"), ifs.get(UD + ".Block")
@@ -78,6 +75,9 @@ def list_drives():
         drive = drives[block["Drive"]]
         main = _main_mount(mounts)
         drive["mounts"].append(main)
+        label = str(block.get("IdLabel") or "").strip()
+        if label:
+            drive["labels"].append(label)
         try:
             st = os.statvfs(main)
             drive["total"] += st.f_blocks * st.f_frsize
@@ -95,6 +95,9 @@ def list_drives():
                             total=_size_text(d["total"]), free=_size_text(d["free"])) \
             if d["total"] else tr("{size}, not mounted", size=_size_text(d["size"]))
         d["system"] = bool(set(system_mounts) & set(d["mounts"]))
+        # the name the user gave it ("Apps", "Games") rather than the maker's model ("Msft Virtual Disk", seen in the
+        # VM test 2026-12-10); the model goes under it, as with the system disk
+        d["label"] = d["labels"][0] if len(set(d["labels"])) == 1 and not d["system"] else ""
         d["openPath"] = next((m for m in d["mounts"] if m not in ("/", "/var", "/boot", "/boot/efi", "/sysroot")),
                              os.path.expanduser("~") if d["system"] else "")
         out.append(d)

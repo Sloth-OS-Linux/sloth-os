@@ -569,13 +569,13 @@ Kirigami.ScrollablePage {
                                 level: 3
                                 Layout.fillWidth: true
                                 elide: Text.ElideRight
-                                text: card.modelData.system ? L.t("System disk") : card.modelData.name
+                                text: card.modelData.system ? L.t("System disk") : card.modelData.label || card.modelData.name
                             }
                             QQC2.Label {
                                 Layout.fillWidth: true
                                 elide: Text.ElideRight
                                 opacity: 0.7
-                                text: card.modelData.kind + (card.modelData.system ? " · " + card.modelData.name : "")
+                                text: card.modelData.kind + (card.modelData.system || card.modelData.label ? " · " + card.modelData.name : "")
                                       + (card.modelData.temp > 0 ? " · " + card.modelData.temp + " °C" : "")
                             }
                         }
