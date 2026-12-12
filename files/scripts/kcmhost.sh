@@ -18,6 +18,16 @@ dnf -y install --setopt=install_weak_deps=False \
 after=$(rpm -qa --qf '%{NAME}\n' | sort -u)
 added=$(comm -13 <(echo "$before") <(echo "$after"))
 
+# PySide6 uses Qt's private API, so it only works with the exact Qt version it was built for. When Fedora updates
+# Qt, an earlier step (or the install above) may pull the new Qt while a PySide6 that came with the base image
+# stays on the old one (the NVIDIA base image has it), and Sloth Center would not start. Bring it to the same Qt.
+qt_version=$(rpm -q --qf '%{VERSION}' qt6-qtbase)
+pyside_version=$(rpm -q --qf '%{VERSION}' python3-pyside6)
+if [[ "$qt_version" != "$pyside_version" ]]; then
+  echo "kcmhost: PySide6 $pyside_version does not match Qt $qt_version, updating PySide6"
+  dnf -y upgrade python3-pyside6
+fi
+
 cmake -S "$SRC" -B "$BUILD" -DCMAKE_BUILD_TYPE=Release
 cmake --build "$BUILD" -j"$(nproc)"
 install -d "$DEST"
