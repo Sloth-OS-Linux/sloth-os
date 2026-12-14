@@ -198,7 +198,7 @@ preinstalled: the app is offered or installed when the user turns the feature on
         screen permission either (it said so before the fix); the card says to check the graphics driver
   - [ ] On the HP (real graphics card): KDE's screen question and its "remember" choice, a clip and a recording
         during a game, the names, the on-screen message over a full-screen game, the notification after the game
-  - [ ] Then the 35 texts in 50 languages (after the live test, so they are translated once)
+  - [x] The texts in 50 languages (together with streaming and mods)
 - [ ] **Playing on the TV or a phone** (medium; streaming inside the home): Sunshine on this computer
   (dev.lizardbyte.app.Sunshine, GPL-3.0), Moonlight on the other device (com.moonlight_stream.Moonlight on another
   Sloth OS / Linux machine; the app stores on phones and TVs).
@@ -225,7 +225,7 @@ preinstalled: the app is offered or installed when the user turns the feature on
     ("New streaming session started", "CLIENT CONNECTED"), no KDE question, a second connection after
     disconnecting works too, one Sunshine running. So nothing on our side has to change, only Flathub's version.
   - [ ] HP test: a real TV or phone, a controller, sound.
-  - [ ] The new texts in the 49 other languages (after the tests, with the game clips texts).
+  - [x] The new texts in the 49 other languages (after the tests, with the game clips texts).
 - [ ] **Mods made easy** (chosen 2026-12-14: Limo with the steps written out). Limo (io.github.limo_app.limo,
   GPL-3.0, 1.2.2, Flathub verified) is the only general mod manager on Flathub; upstream quiet since May 2025 (Qt 5,
   a bad import bug #278), Nexus Mods' own app has no Flatpak. So Sloth OS adds nothing inside Limo and keeps it
@@ -239,7 +239,7 @@ preinstalled: the app is offered or installed when the user turns the feature on
   - [ ] HP test with a real game: Import from Steam, a mod from Nexus Mods (free account), Deploy, the game
     starts with it; a game on the second drive (Limo deploys with hard links: staging folder and game on
     different drives may fail).
-  - [ ] The new texts in the 49 other languages (with the game clips and streaming texts).
+  - [x] The new texts in the 49 other languages (with the game clips and streaming texts).
 
 ### Ideas for later (listed 2026-11-25; the user: "write them down, later"; decided 2026-11-26)
 - [x] **A test install after every build** (the user: yes, if it is free): a virtual machine in CI installs the fresh
