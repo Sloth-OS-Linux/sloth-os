@@ -168,14 +168,12 @@ tests below pass (the user tests when they feel like it):
 - ~~The developer panel: a "follow the test branch" choice (now only one build or the latest can be picked; the
       test branch needed a terminal command)~~: not wanted (the user, 2026-11-30: the one rpm-ostree rebase command is enough)
 
-### New gaming features (chosen by the user, 2026-12-14: all four)
+### New gaming features (chosen by the user, 2026-12-14: all four; game saves turned out to exist)
 All four from Flathub apps (checked on Flathub's API, 2026-12-14), each behind our own plain GUI, with nothing
 preinstalled: the app is offered or installed when the user turns the feature on. Order: smallest first.
-- [ ] **Game saves kept safe** (small–medium): automatic backups of the saves of games outside Steam (Heroic,
-  Battle.net, .exe; Steam has its own cloud), with restore. Ludusavi (com.github.mtkennerly.ludusavi, MIT, 0.31.0):
-  its CLI backs up by its manifest of game save locations, our side finds the Windows programs' prefixes and runs it
-  in the background (a timer and after a game exits), and the Games page gets "Saves: backed up today" with Restore.
-  Where the backups go: the user's folder by default, or a second drive / network folder.
+- [x] ~~**Game saves kept safe**~~: already there (c325ab4d): Games → Game saves, an hourly backup of every
+  game's saves with Ludusavi and a restore per game (game_saves.py, /usr/libexec/sloth-os/game-saves). Listed
+  here by mistake on 2026-12-14; nothing to do.
 - [ ] **Game clips and recording** (medium; like the Windows Game Bar): a shortcut saves the last 30 seconds of the
   game, another starts and stops a recording; the files go to Videos with a notification. GPU Screen Recorder
   (com.dec05eba.gpu_screen_recorder, GPL-3.0, 7.0.1; low load, AMD/Intel/NVIDIA hardware encoding). Settings on the
