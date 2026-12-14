@@ -168,6 +168,30 @@ tests below pass (the user tests when they feel like it):
 - ~~The developer panel: a "follow the test branch" choice (now only one build or the latest can be picked; the
       test branch needed a terminal command)~~: not wanted (the user, 2026-11-30: the one rpm-ostree rebase command is enough)
 
+### New gaming features (chosen by the user, 2026-12-14: all four)
+All four from Flathub apps (checked on Flathub's API, 2026-12-14), each behind our own plain GUI, with nothing
+preinstalled: the app is offered or installed when the user turns the feature on. Order: smallest first.
+- [ ] **Game saves kept safe** (small–medium): automatic backups of the saves of games outside Steam (Heroic,
+  Battle.net, .exe; Steam has its own cloud), with restore. Ludusavi (com.github.mtkennerly.ludusavi, MIT, 0.31.0):
+  its CLI backs up by its manifest of game save locations, our side finds the Windows programs' prefixes and runs it
+  in the background (a timer and after a game exits), and the Games page gets "Saves: backed up today" with Restore.
+  Where the backups go: the user's folder by default, or a second drive / network folder.
+- [ ] **Game clips and recording** (medium; like the Windows Game Bar): a shortcut saves the last 30 seconds of the
+  game, another starts and stops a recording; the files go to Videos with a notification. GPU Screen Recorder
+  (com.dec05eba.gpu_screen_recorder, GPL-3.0, 7.0.1; low load, AMD/Intel/NVIDIA hardware encoding). Settings on the
+  Games page (on/off, length, quality, the shortcuts); the replay buffer only runs while a game runs (game mode's
+  hook knows when).
+- [ ] **Playing on the TV or a phone** (medium; streaming inside the home): Sunshine on this computer
+  (dev.lizardbyte.app.Sunshine, GPL-3.0), Moonlight on the other device (com.moonlight_stream.Moonlight on another
+  Sloth OS / Linux machine; the app stores on phones and TVs). Sloth Center: one switch, then the pairing code typed
+  in our page instead of Sunshine's web interface; the firewall opened only on home networks (the sharing switches'
+  rule). Check: Sunshine's capture on KDE Wayland from a Flatpak (KMS capture needs a capability; the portal way
+  asks every time).
+- [ ] **Mods made easy** (large): Nexus Mods' "Mod Manager Download" button works and a mod reaches the game in a
+  click. Limo (io.github.limo_app.limo, GPL-3.0, 1.2.2) as the manager: it handles nxm:// links and deploys into the
+  game folder; our side registers the games it can find (Steam and our Windows programs' prefixes) so nobody types
+  a path. Survey first: which popular games it covers well, and Limo's last release is from 2025-05.
+
 ### Ideas for later (listed 2026-11-25; the user: "write them down, later"; decided 2026-11-26)
 - [x] **A test install after every build** (the user: yes, if it is free): a virtual machine in CI installs the fresh
   ISO every night, starts it, and checks that the sign-in screen and Sloth Center come up (the NVIDIA image's stock
