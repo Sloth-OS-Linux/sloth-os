@@ -1,0 +1,18 @@
+[Unit]
+Description=Sloth OS: playing on the TV or a phone (Sloth Center → Games)
+# not for the sign-in screen's own user (plasmalogin) or other system users: only people's accounts
+ConditionUser=!@system
+Documentation=file:///usr/lib/sloth-os/common/sloth_common/game_stream.py
+PartOf=graphical-session.target
+After=plasma-workspace.target
+
+[Service]
+Type=simple
+# does nothing until the user turns streaming on in Sloth Center (and Sunshine is installed); Sunshine runs only on a
+# home or private network
+ExecStart=/usr/libexec/sloth-os/game-stream run
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=plasma-workspace.target

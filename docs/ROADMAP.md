@@ -201,10 +201,19 @@ preinstalled: the app is offered or installed when the user turns the feature on
   - [ ] Then the 35 texts in 50 languages (after the live test, so they are translated once)
 - [ ] **Playing on the TV or a phone** (medium; streaming inside the home): Sunshine on this computer
   (dev.lizardbyte.app.Sunshine, GPL-3.0), Moonlight on the other device (com.moonlight_stream.Moonlight on another
-  Sloth OS / Linux machine; the app stores on phones and TVs). Sloth Center: one switch, then the pairing code typed
-  in our page instead of Sunshine's web interface; the firewall opened only on home networks (the sharing switches'
-  rule). Check: Sunshine's capture on KDE Wayland from a Flatpak (KMS capture needs a capability; the portal way
-  asks every time).
+  Sloth OS / Linux machine; the app stores on phones and TVs).
+  - [x] Code (2026-12-14): Sloth Center → Games → "Play on your TV or phone": one switch (Sunshine from Discover),
+    the steps written out on the card (Moonlight, the computer's name, the code, "Desktop" or "Steam Big Picture"),
+    the 4-digit code typed in our page and a notification when a TV waits for it, the paired devices with Remove.
+    Sunshine's web page is never shown: Sloth OS makes its account (`--creds`, a random password in the 0600
+    settings file) and calls its local API. It runs only on a home or private network (the sharing network kinds;
+    a warning with "This is my home network" otherwise), so the firewall needs no change: Fedora's zone already
+    lets 1025-65535 in, and on a public network Sunshine is simply stopped. Portal capture (the only one a Flatpak
+    has on Wayland) with Sunshine's restore token: KDE asks once. Sunshine's udev rules and `uhid` come with the
+    image instead of its pkexec script. Service: sloth-game-stream.service; 13 tests (tools/tests/test_game_stream.py).
+  - [ ] VM test: install, KDE's question, pairing with Moonlight in the same VM, the public network warning.
+  - [ ] HP test: a real TV or phone, a controller, sound.
+  - [ ] The new texts in the 49 other languages (after the tests, with the game clips texts).
 - [ ] **Mods made easy** (large): Nexus Mods' "Mod Manager Download" button works and a mod reaches the game in a
   click. Limo (io.github.limo_app.limo, GPL-3.0, 1.2.2) as the manager: it handles nxm:// links and deploys into the
   game folder; our side registers the games it can find (Steam and our Windows programs' prefixes) so nobody types

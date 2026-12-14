@@ -536,6 +536,218 @@ Kirigami.ScrollablePage {
             }
         }
 
+        // --- Play on your TV or phone: streaming in the home (game_stream.py, Sunshine; Moonlight on the TV) -----------
+        Kirigami.AbstractCard {
+            Layout.fillWidth: true
+            contentItem: ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                RowLayout {
+                    Layout.fillWidth: true
+                    Kirigami.Heading { level: 3; Layout.fillWidth: true; text: L.t("Play on your TV or phone") }
+                    QQC2.Switch {
+                        visible: gameStream.installed && gameStream.busy !== "install" && gameStream.busy !== "setup"
+                        checked: gameStream.enabled
+                        onToggled: {
+                            if (checked) gameStream.turnOn(); else gameStream.turnOff();
+                            checked = Qt.binding(() => gameStream.enabled)
+                        }
+                    }
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    opacity: 0.8
+                    text: L.t("The game runs on this computer, and a TV, phone, tablet or another computer in your home shows it. You play there with a controller or the touch screen. Both have to be on the same home network.")
+                }
+                QQC2.Button {
+                    visible: !gameStream.enabled && gameStream.busy === ""
+                    icon.name: "video-television"
+                    text: gameStream.installed ? L.t("Turn on") : L.t("Turn on (installs Sunshine, 37 MB)")
+                    onClicked: gameStream.turnOn()
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: gameStream.busy === "install"
+                    opacity: 0.8
+                    text: L.t("Click Install in Discover. Streaming turns on by itself when it is installed.")
+                }
+                QQC2.ProgressBar {
+                    Layout.fillWidth: true
+                    visible: gameStream.busy === "setup"
+                    indeterminate: true
+                }
+
+                // not a home network: say so, and offer to mark it as home in one click (same as Disks → Networks)
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Warning
+                    visible: gameStream.enabled && gameStream.busy === ""
+                             && ["public", "unknown"].indexOf(gameStream.networkKind) >= 0
+                    text: L.tf("Streaming works only on your home network, so nobody on a café's or hotel's Wi-Fi can see this computer. \"{network}\" is marked as public. If it's your home network, mark it as home.", { network: gameStream.networkName || L.t("This network") })
+                    actions: [
+                        Kirigami.Action {
+                            icon.name: "go-home"
+                            text: L.t("This is my home network")
+                            enabled: gameStream.networkKey !== "" && !sharing.busy
+                            onTriggered: sharing.setNetworkKind(gameStream.networkKey, "home")
+                        }
+                    ]
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Warning
+                    visible: gameStream.enabled && gameStream.busy === "" && gameStream.networkKind === "offline"
+                    text: L.t("This computer isn't connected to a network. Connect it to your home Wi-Fi or plug in a cable.")
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Information
+                    visible: gameStream.enabled && gameStream.state === "permission"
+                    text: L.t("Your computer asks once which screen it may share with the TV. Choose your screen, allow it and keep \"Allow restoring\" ticked, so it is never asked again.")
+                }
+
+                // a TV or phone waits for its code
+                Repeater {
+                    model: gameStream.enabled ? gameStream.pending : []
+                    delegate: Kirigami.AbstractCard {
+                        id: pairCard
+                        required property var modelData
+                        Layout.fillWidth: true
+                        contentItem: ColumnLayout {
+                            spacing: Kirigami.Units.smallSpacing
+                            QQC2.Label {
+                                Layout.fillWidth: true
+                                wrapMode: Text.Wrap
+                                font.bold: true
+                                text: L.tf("{device} wants to play on this computer", { device: pairCard.modelData.name })
+                            }
+                            QQC2.Label {
+                                Layout.fillWidth: true
+                                wrapMode: Text.Wrap
+                                text: L.tf("Type the 4-digit code that Moonlight shows on {device}:", { device: pairCard.modelData.name })
+                            }
+                            RowLayout {
+                                QQC2.TextField {
+                                    id: pinField
+                                    implicitWidth: Kirigami.Units.gridUnit * 6
+                                    maximumLength: 4
+                                    inputMethodHints: Qt.ImhDigitsOnly
+                                    validator: RegularExpressionValidator { regularExpression: /[0-9]{0,4}/ }
+                                    placeholderText: "0000"
+                                    onAccepted: connectButton.clicked()
+                                }
+                                QQC2.Button {
+                                    id: connectButton
+                                    icon.name: "network-connect"
+                                    text: L.t("Connect")
+                                    enabled: pinField.text.length === 4 && gameStream.busy === ""
+                                    onClicked: gameStream.pair(pairCard.modelData.id, pinField.text, pairCard.modelData.name)
+                                }
+                                QQC2.BusyIndicator {
+                                    visible: gameStream.busy === "pair"
+                                    implicitHeight: connectButton.implicitHeight
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // how to start, step by step: always visible while on, the user may come back weeks later
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    visible: gameStream.enabled && gameStream.busy === ""
+                    spacing: Kirigami.Units.smallSpacing
+                    Kirigami.Heading { level: 4; text: L.t("How to play on a TV or phone") }
+                    GridLayout {
+                        Layout.fillWidth: true
+                        columns: 2
+                        columnSpacing: Kirigami.Units.largeSpacing
+                        rowSpacing: Kirigami.Units.smallSpacing
+                        QQC2.Label { font.bold: true; text: "1."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("On the TV, phone or tablet, install the free Moonlight app from its app store (Google Play, the App Store, or the TV's own store). On another computer, get it from moonlight-stream.org.")
+                        }
+                        QQC2.Label { font.bold: true; text: "2."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.tf("Open Moonlight. This computer shows up in it as \"{name}\". Select it.", { name: gameStream.computerName })
+                        }
+                        QQC2.Label { font.bold: true; text: "3."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("The first time, Moonlight shows a 4-digit code. A box for it appears here (and a notification): type the code and click Connect. This is needed only once for each device.")
+                        }
+                        QQC2.Label { font.bold: true; text: "4."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("In Moonlight, choose \"Desktop\" to see this computer's screen, or \"Steam Big Picture\" for a view made for controllers. Then start a game as usual.")
+                        }
+                    }
+                    QQC2.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.Wrap
+                        opacity: 0.8
+                        text: L.t("Tip: for the smoothest picture, connect this computer to the router with a cable, and keep the TV or phone close to the router.")
+                    }
+                }
+
+                // the paired devices
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    visible: gameStream.enabled && gameStream.devices.length > 0
+                    spacing: Kirigami.Units.smallSpacing
+                    Kirigami.Heading { level: 4; text: L.t("Paired devices") }
+                    Repeater {
+                        model: gameStream.devices
+                        delegate: RowLayout {
+                            id: deviceRow
+                            required property var modelData
+                            Layout.fillWidth: true
+                            Kirigami.Icon {
+                                source: "video-television"
+                                implicitWidth: Kirigami.Units.iconSizes.smallMedium
+                                implicitHeight: implicitWidth
+                            }
+                            QQC2.Label { Layout.fillWidth: true; elide: Text.ElideRight; text: deviceRow.modelData.name }
+                            QQC2.Button {
+                                icon.name: "list-remove"
+                                text: L.t("Remove")
+                                QQC2.ToolTip.visible: hovered
+                                QQC2.ToolTip.text: L.t("It can't connect any more until you pair it again with a new code.")
+                                onClicked: gameStream.forget(deviceRow.modelData.uuid, deviceRow.modelData.name)
+                            }
+                        }
+                    }
+                }
+
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: gameStream.statusText !== "" && gameStream.busy === ""
+                    opacity: 0.8
+                    text: gameStream.statusText
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Error
+                    visible: gameStream.errorText !== ""
+                    text: gameStream.errorText
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Positive
+                    visible: gameStream.infoText !== "" && gameStream.busy === ""
+                    text: gameStream.infoText
+                }
+            }
+        }
+
         // --- Game saves: an hourly backup of every game's saves (game_saves.py, Ludusavi) ------------------------
         Kirigami.AbstractCard {
             Layout.fillWidth: true
