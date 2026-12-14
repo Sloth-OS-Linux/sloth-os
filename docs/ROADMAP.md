@@ -179,6 +179,19 @@ preinstalled: the app is offered or installed when the user turns the feature on
   (com.dec05eba.gpu_screen_recorder, GPL-3.0, 7.0.1; low load, AMD/Intel/NVIDIA hardware encoding). Settings on the
   Games page (on/off, length, quality, the shortcuts); the replay buffer only runs while a game runs (game mode's
   hook knows when).
+  Code done 2026-12-14 (test branch), not tried live yet: sloth_common/game_clips.py (settings, the command
+  line, the socket client), sloth_center/game_clips_service.py (/usr/libexec/sloth-os/game-clips run|save|record|
+  setup; sloth-game-clips.service watches for games itself, since game mode's state exists only with game mode on),
+  the card on the Games page (game_clips.py), the shortcuts Meta+Alt+G / Meta+Alt+R in
+  share/kglobalaccel/org.slothos.game-clips.desktop (kglobalacceld registers an action's X-KDE-Shortcuts from there;
+  NoDisplay would make it skip the file). Portal capture (-w portal) with a restore token asked once when turning it
+  on, KDE's on-screen display for "Clip saved" (notifications wait during a game), the clips named after the game,
+  one notification when the game ends. The processor's encoder when the graphics card has none. Checked: the
+  Flathub build (r1570) has -ipc, gsr-cli and -restore-portal-session. Tests: tools/tests/test_game_clips.py (14,
+  in the image); the Games page loads without QML errors (offscreen, QT_FORCE_STDERR_LOGGING=1).
+  - [ ] Live, in the VM or on the HP: KDE's screen question and its "remember" choice, the shortcuts, a clip and a
+        recording during a game, the names, the notification after the game, the processor's encoder in the VM
+  - [ ] Then the 35 texts in 50 languages (after the live test, so they are translated once)
 - [ ] **Playing on the TV or a phone** (medium; streaming inside the home): Sunshine on this computer
   (dev.lizardbyte.app.Sunshine, GPL-3.0), Moonlight on the other device (com.moonlight_stream.Moonlight on another
   Sloth OS / Linux machine; the app stores on phones and TVs). Sloth Center: one switch, then the pairing code typed

@@ -67,6 +67,7 @@ def main():
     from .accessibility import AccessibilityController
     from .power import PowerController
     from .game_saves import GameSavesController
+    from .game_clips import GameClipsController
     from .game_mode_ctl import GameModeController
     from .advanced import AdvancedController
     from .backup import BackupController
@@ -143,6 +144,7 @@ def main():
     accessibility = AccessibilityController()
     power = PowerController()
     game_saves = GameSavesController()
+    game_clips = GameClipsController()
     game_mode = GameModeController()
     cloud = CloudController()
     games = GamesController()
@@ -187,6 +189,7 @@ def main():
     engine.rootContext().setContextProperty("accessibility", accessibility)
     engine.rootContext().setContextProperty("power", power)
     engine.rootContext().setContextProperty("gameSaves", game_saves)
+    engine.rootContext().setContextProperty("gameClips", game_clips)
     engine.rootContext().setContextProperty("gameMode", game_mode)
     engine.rootContext().setContextProperty("cloud", cloud)
     engine.rootContext().setContextProperty("games", games)

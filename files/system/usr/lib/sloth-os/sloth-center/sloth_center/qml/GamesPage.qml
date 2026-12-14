@@ -423,6 +423,119 @@ Kirigami.ScrollablePage {
             text: games.infoText
         }
 
+        // --- Game clips: the last moments of a game saved with a shortcut (game_clips.py, GPU Screen Recorder) -----
+        Kirigami.AbstractCard {
+            Layout.fillWidth: true
+            contentItem: ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                RowLayout {
+                    Layout.fillWidth: true
+                    Kirigami.Heading { level: 3; Layout.fillWidth: true; text: L.t("Game clips") }
+                    QQC2.Switch {
+                        visible: gameClips.installed && gameClips.busy === ""
+                        checked: gameClips.enabled
+                        onToggled: {
+                            if (checked) gameClips.turnOn(); else gameClips.turnOff();
+                            checked = Qt.binding(() => gameClips.enabled)
+                        }
+                    }
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    opacity: 0.8
+                    text: L.t("Like the Game Bar on Windows: while a game runs, its last moments are kept, and a shortcut saves them as a video. Nothing is written until you press it.")
+                }
+                QQC2.Button {
+                    visible: !gameClips.enabled && gameClips.busy === ""
+                    icon.name: "media-record"
+                    text: gameClips.installed ? L.t("Turn on") : L.t("Turn on (installs GPU Screen Recorder, 27 MB)")
+                    onClicked: gameClips.turnOn()
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: gameClips.busy === "install"
+                    opacity: 0.8
+                    text: L.t("Click Install in Discover. Game clips turn on by themselves when it is installed.")
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Information
+                    visible: gameClips.busy === "setup"
+                    text: L.t("KDE now asks which screen Game clips may see. Choose your screen and keep \"Allow restoring\" ticked, so it is asked only once.")
+                }
+                QQC2.ProgressBar {
+                    Layout.fillWidth: true
+                    visible: gameClips.busy === "setup"
+                    indeterminate: true
+                }
+                GridLayout {
+                    Layout.fillWidth: true
+                    visible: gameClips.enabled && gameClips.busy === ""
+                    columns: 2
+                    columnSpacing: Kirigami.Units.largeSpacing
+                    QQC2.Label { font.bold: true; text: "Meta+Alt+G" }
+                    QQC2.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.Wrap
+                        text: L.t("Save the last moments of the game")
+                    }
+                    QQC2.Label { font.bold: true; text: "Meta+Alt+R" }
+                    QQC2.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.Wrap
+                        text: L.t("Start a recording, or stop and save it")
+                    }
+                }
+                RowLayout {
+                    Layout.fillWidth: true
+                    visible: gameClips.enabled && gameClips.busy === ""
+                    QQC2.Label { text: L.t("Clip length:") }
+                    QQC2.ComboBox {
+                        id: clipLength
+                        model: gameClips.lengths
+                        displayText: lengthText(gameClips.seconds)
+                        currentIndex: gameClips.lengths.indexOf(gameClips.seconds)
+                        delegate: QQC2.ItemDelegate {
+                            required property var modelData
+                            width: clipLength.width
+                            text: clipLength.lengthText(modelData)
+                        }
+                        onActivated: index => gameClips.setSeconds(gameClips.lengths[index])
+                        function lengthText(s) {
+                            return s < 60 ? L.tf("{n} seconds", {n: s}) : (s === 60 ? L.t("1 minute") : L.tf("{n} minutes", {n: s / 60}))
+                        }
+                    }
+                    Item { Layout.fillWidth: true }
+                    QQC2.Button {
+                        icon.name: "folder-open"
+                        text: L.t("Open folder")
+                        onClicked: gameClips.openFolder()
+                    }
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: gameClips.statusText !== "" && gameClips.busy === ""
+                    opacity: 0.8
+                    text: gameClips.statusText
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Error
+                    visible: gameClips.errorText !== ""
+                    text: gameClips.errorText
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Positive
+                    visible: gameClips.infoText !== "" && gameClips.busy === ""
+                    text: gameClips.infoText
+                }
+            }
+        }
+
         // --- Game saves: an hourly backup of every game's saves (game_saves.py, Ludusavi) ------------------------
         Kirigami.AbstractCard {
             Layout.fillWidth: true

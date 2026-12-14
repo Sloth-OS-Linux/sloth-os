@@ -1,0 +1,18 @@
+[Unit]
+Description=Sloth OS: game clips (Sloth Center → Games → Game clips)
+# not for the sign-in screen's own user (plasmalogin) or other system users: only people's accounts
+ConditionUser=!@system
+Documentation=file:///usr/lib/sloth-os/common/sloth_common/game_clips.py
+PartOf=graphical-session.target
+After=plasma-workspace.target
+
+[Service]
+Type=simple
+# does nothing until the user turns game clips on in Sloth Center (and GPU Screen Recorder is installed)
+ExecStart=/usr/libexec/sloth-os/game-clips run
+Restart=on-failure
+RestartSec=10
+Nice=5
+
+[Install]
+WantedBy=plasma-workspace.target

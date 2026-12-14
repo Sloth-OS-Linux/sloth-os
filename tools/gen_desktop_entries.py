@@ -191,6 +191,29 @@ ENTRIES = {
                      "application/x-cd-image;application/x-iso9660-image;"),
         ("Categories", "Utility;"),
     ],
+    # Game clips' shortcuts (sloth_common/game_clips.py): kglobalacceld registers the actions of the .desktop files in
+    # share/kglobalaccel with their X-KDE-Shortcuts as defaults, and starts an action's Exec when its keys are pressed.
+    # Not in share/applications, so no Start menu entry; NoDisplay would make kglobalacceld skip it. The user can
+    # change the keys in KDE's Shortcuts settings, under this name.
+    "files/system/usr/share/kglobalaccel/org.slothos.game-clips.desktop": [
+        ("Type", "Application"),
+        ("Name", ("sloth-center", "Game clips")),
+        ("Exec", "sloth-center --page games"),
+        ("Icon", "media-record"),
+        ("Terminal", "false"),
+        ("StartupNotify", "false"),
+        ("Actions", "save;record;"),
+        ("[Desktop Action save]", None),
+        ("Name", ("sloth-center", "Save the last moments of the game")),
+        ("Icon", "media-record"),
+        ("Exec", "/usr/libexec/sloth-os/game-clips save"),
+        ("X-KDE-Shortcuts", "Meta+Alt+G"),
+        ("[Desktop Action record]", None),
+        ("Name", ("sloth-center", "Start a recording, or stop and save it")),
+        ("Icon", "media-record"),
+        ("Exec", "/usr/libexec/sloth-os/game-clips record"),
+        ("X-KDE-Shortcuts", "Meta+Alt+R"),
+    ],
     # Dolphin, right-click on a file or folder (on a folder's empty area: that folder): Previous versions
     "files/system/usr/share/kio/servicemenus/org.slothos.versions.desktop": [
         ("Type", "Service"),

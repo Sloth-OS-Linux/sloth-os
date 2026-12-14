@@ -71,6 +71,7 @@ modules:
         - sloth-github-bundle-update.timer   # daily update of the apps installed as GitHub packages (e.g. ArtCraft)
         - sloth-game-saves.timer             # hourly backup of game saves, once turned on in Sloth Center → Games
         - sloth-game-mode.service            # game mode: Do Not Disturb, GameMode, best performance while a game runs
+        - sloth-game-clips.service           # game clips: the last moments of a game saved with a shortcut (Games)
         # the system disk getting full: a notification at sign-in and hourly (Sloth Center → Disks)
         - sloth-space-notify.service
         - sloth-space-notify.timer

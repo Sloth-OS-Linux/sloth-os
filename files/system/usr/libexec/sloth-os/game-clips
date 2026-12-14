@@ -1,0 +1,14 @@
+#!/usr/bin/python3 -I
+"""Game clips (Sloth Center → Games → Game clips): sloth_center/game_clips_service.py has the commands,
+sloth_common/game_clips.py the whole description.
+
+  game-clips run | save | record | setup
+"""
+import sys
+
+sys.path.insert(0, "/usr/lib/sloth-os/common")
+sys.path.insert(0, "/usr/lib/sloth-os/sloth-center")
+
+from sloth_center.game_clips_service import main  # noqa: E402
+
+sys.exit(main(sys.argv))
