@@ -124,7 +124,7 @@ class GameClipsController(QObject):
         if code == 0:
             self._settings["enabled"] = True
             gc.save(self._settings)
-            self._info = tr("Game clips are on. In a game, press Meta+Alt+G to save the last moments, and Meta+Alt+R "
+            self._info = tr("Game clips are on. In a game, press Meta+Alt+G to save the last moments, and Meta+Alt+V "
                             "to start or stop a recording.")
         elif code == 2:
             self._error = tr("Game clips need to see the screen. Click Turn on again, choose your screen and keep "

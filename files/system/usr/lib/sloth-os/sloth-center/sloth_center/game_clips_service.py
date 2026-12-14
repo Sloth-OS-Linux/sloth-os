@@ -4,7 +4,7 @@
                       Recorder runs in replay mode; saved clips get the game's name, a message on the screen says so,
                       and when the game ends one notification tells how many were saved, with "Open folder"
   game-clips save     Meta+Alt+G: save the last moments of the game
-  game-clips record   Meta+Alt+R: start a recording, or stop and save it
+  game-clips record   Meta+Alt+V: start a recording, or stop and save it
   game-clips setup    turning the feature on in Sloth Center: KDE asks once for the permission to see the screen
                       (while nothing else happens); exit 0 when it was given and kept, 2 when not, 3 when the
                       recorder can't start
@@ -58,8 +58,12 @@ def open_folder(path):
 
 
 def encoder_problem(text):
-    """The recorder's error output says it has no video encoder it can use (no graphics card driver for it)."""
+    """The recorder's error output says it has no video encoder it can use (no graphics card driver for it). Not
+    when it has no graphics driver at all: it needs OpenGL on the graphics card to capture, the processor's encoder
+    does not help then ("using llvmpipe (software rendering) for opengl", seen in a virtual machine)."""
     text = text.lower()
+    if "llvmpipe" in text or "failed to load opengl" in text:
+        return False
     return any(w in text for w in ("encoder", "vaapi", "nvenc", "vulkan video", "codec"))
 
 
@@ -183,7 +187,7 @@ class Service:
             gc.save(settings)        # the next game (and this one, at the next look) uses the processor
             return
         self.blocked = self.settings_mtime()
-        if portal_problem(text) or not gc.TOKEN.exists():
+        if portal_problem(text):
             self.status("error", rec.game, "permission")
             threading.Thread(target=notify, daemon=True, args=(
                 tr("Game clips can't see the screen"),
@@ -262,7 +266,7 @@ def toggle_recording():
         if ok:
             RECORDING.parent.mkdir(parents=True, exist_ok=True)
             RECORDING.touch()
-            osd(tr("Recording… Press Meta+Alt+R again to stop"), "media-record")
+            osd(tr("Recording… Press Meta+Alt+V again to stop"), "media-record")
             return 0
         log.info("start-replay-recording: %s (stopping instead)", data)
     ok, data = gc.request("stop-replay-recording", timeout=60)

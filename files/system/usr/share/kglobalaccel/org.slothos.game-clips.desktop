@@ -16,4 +16,4 @@ X-KDE-Shortcuts=Meta+Alt+G
 Name=Start a recording, or stop and save it
 Icon=media-record
 Exec=/usr/libexec/sloth-os/game-clips record
-X-KDE-Shortcuts=Meta+Alt+R
+X-KDE-Shortcuts=Meta+Alt+V

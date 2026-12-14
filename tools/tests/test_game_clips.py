@@ -129,6 +129,9 @@ class Service(unittest.TestCase):
         self.assertTrue(svc.encoder_problem("gsr error: failed to find a vaapi device"))
         self.assertTrue(svc.encoder_problem("Error: no h264 encoder"))
         self.assertFalse(svc.encoder_problem("all fine"))
+        self.assertFalse(svc.encoder_problem(
+            "gsr error: your opengl environment is not properly setup. It's using llvmpipe (software rendering) "
+            "for opengl instead of your graphics card.\ngsr error: failed to load opengl"))
         self.assertTrue(svc.portal_problem("gsr error: desktop portal capture failed: request was cancelled"))
         self.assertFalse(svc.portal_problem("portal session started"))
 
@@ -256,6 +259,17 @@ class Service(unittest.TestCase):
         os.utime(self.settings_path, (time.time() + 5, time.time() + 5))
         s.tick()
         self.assertEqual(len(self.recorders), 2)
+
+    def test_no_graphics_driver_is_not_a_permission_problem(self):
+        s = svc.Service()
+        self.games = {("steam", "1"): {"pids": [5], "name": "Hades"}}
+        s.tick()
+        rec = self.recorders[0]
+        rec.dead, rec.errors = True, ["gsr error: It's using llvmpipe (software rendering)", "gsr error: failed to load opengl"]
+        s.tick()
+        self.assertFalse(gc.load()["cpu"])
+        self.assertEqual(self.status()["error"], "start")
+        svc.notify.assert_not_called()
 
     def test_length_change_restarts(self):
         s = svc.Service()

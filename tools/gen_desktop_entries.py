@@ -212,7 +212,7 @@ ENTRIES = {
         ("Name", ("sloth-center", "Start a recording, or stop and save it")),
         ("Icon", "media-record"),
         ("Exec", "/usr/libexec/sloth-os/game-clips record"),
-        ("X-KDE-Shortcuts", "Meta+Alt+R"),
+        ("X-KDE-Shortcuts", "Meta+Alt+V"),
     ],
     # Dolphin, right-click on a file or folder (on a folder's empty area: that folder): Previous versions
     "files/system/usr/share/kio/servicemenus/org.slothos.versions.desktop": [

@@ -1,5 +1,5 @@
 """Game clips (Sloth Center → Games → Game clips): like the Windows Game Bar, a shortcut saves the last moments of
-the game (Meta+Alt+G), another starts and stops a recording (Meta+Alt+R).
+the game (Meta+Alt+G), another starts and stops a recording (Meta+Alt+V).
 
 GPU Screen Recorder (Flathub, installed from the Games page) does the work. While a game runs (the same detection as
 game mode, sloth_common/game_mode.find_games), the clips service (sloth_center/game_clips_service.py,

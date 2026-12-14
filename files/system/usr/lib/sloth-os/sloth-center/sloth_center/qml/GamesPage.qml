@@ -481,7 +481,7 @@ Kirigami.ScrollablePage {
                         wrapMode: Text.Wrap
                         text: L.t("Save the last moments of the game")
                     }
-                    QQC2.Label { font.bold: true; text: "Meta+Alt+R" }
+                    QQC2.Label { font.bold: true; text: "Meta+Alt+V" }
                     QQC2.Label {
                         Layout.fillWidth: true
                         wrapMode: Text.Wrap
