@@ -221,6 +221,9 @@ preinstalled: the app is offered or installed when the user turns the feature on
     device connects ("Loaded portal restore token", ports stop answering, Moonlight: "sloth is now offline"):
     Sunshine issue #5750, fixed by #6044 (KDE confirmed), only in the prereleases (v2026.1213, v2026.1214).
     Before this reaches main: a Sunshine stable with #6044 on Flathub, then the VM test of a real stream again.
+    Checked with the prerelease bundle (v2026.1214.917, installed by hand in the VM only): the stream starts
+    ("New streaming session started", "CLIENT CONNECTED"), no KDE question, a second connection after
+    disconnecting works too, one Sunshine running. So nothing on our side has to change, only Flathub's version.
   - [ ] HP test: a real TV or phone, a controller, sound.
   - [ ] The new texts in the 49 other languages (after the tests, with the game clips texts).
 - [ ] **Mods made easy** (large): Nexus Mods' "Mod Manager Download" button works and a mod reaches the game in a
