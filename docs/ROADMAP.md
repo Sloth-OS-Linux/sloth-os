@@ -226,10 +226,20 @@ preinstalled: the app is offered or installed when the user turns the feature on
     disconnecting works too, one Sunshine running. So nothing on our side has to change, only Flathub's version.
   - [ ] HP test: a real TV or phone, a controller, sound.
   - [ ] The new texts in the 49 other languages (after the tests, with the game clips texts).
-- [ ] **Mods made easy** (large): Nexus Mods' "Mod Manager Download" button works and a mod reaches the game in a
-  click. Limo (io.github.limo_app.limo, GPL-3.0, 1.2.2) as the manager: it handles nxm:// links and deploys into the
-  game folder; our side registers the games it can find (Steam and our Windows programs' prefixes) so nobody types
-  a path. Survey first: which popular games it covers well, and Limo's last release is from 2025-05.
+- [ ] **Mods made easy** (chosen 2026-12-14: Limo with the steps written out). Limo (io.github.limo_app.limo,
+  GPL-3.0, 1.2.2, Flathub verified) is the only general mod manager on Flathub; upstream quiet since May 2025 (Qt 5,
+  a bad import bug #278), Nexus Mods' own app has no Flatpak. So Sloth OS adds nothing inside Limo and keeps it
+  replaceable.
+  - [x] Code (2026-12-14): Sloth Center → Games → "Mods" (sloth_center/mods.py): "Install Limo" (Discover), then
+    Open Limo, "Get your Nexus Mods API key", "Open the Mods folder", and five steps in Limo's own words (Import
+    from Steam, the staging directory in ~/Mods, the API key, "Mod Manager Download", Deploy). Makes sure nxm://
+    links open Limo ("Use Limo for it" when another program took them).
+  - [x] VM test: the card, Limo's first start ("New Application", "Import from Steam", the + next to
+    "Application"), an nxm:// link opening Limo.
+  - [ ] HP test with a real game: Import from Steam, a mod from Nexus Mods (free account), Deploy, the game
+    starts with it; a game on the second drive (Limo deploys with hard links: staging folder and game on
+    different drives may fail).
+  - [ ] The new texts in the 49 other languages (with the game clips and streaming texts).
 
 ### Ideas for later (listed 2026-11-25; the user: "write them down, later"; decided 2026-11-26)
 - [x] **A test install after every build** (the user: yes, if it is free): a virtual machine in CI installs the fresh

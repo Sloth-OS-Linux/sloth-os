@@ -749,6 +749,127 @@ Kirigami.ScrollablePage {
             }
         }
 
+        // --- Mods: Limo, a mod manager for Nexus Mods, and the steps in its own words (mods.py) ---------------------
+        Kirigami.AbstractCard {
+            Layout.fillWidth: true
+            contentItem: ColumnLayout {
+                spacing: Kirigami.Units.largeSpacing
+                Kirigami.Heading { level: 3; Layout.fillWidth: true; text: L.t("Mods") }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    opacity: 0.8
+                    text: L.t("Mods change or add to a game: fixes, new items, better graphics. Limo, a free mod manager, installs them from Nexus Mods (nexusmods.com) and can take them out again. The game's own files are kept, so turning a mod off brings the game back as it was.")
+                }
+                QQC2.Button {
+                    visible: !mods.installed && mods.busy === ""
+                    icon.name: "run-build-install"
+                    text: L.t("Install Limo")
+                    onClicked: mods.install()
+                }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: mods.busy === "install"
+                    opacity: 0.8
+                    text: L.t("Click Install in Discover. The steps appear here when it is installed.")
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Warning
+                    visible: mods.installed && !mods.linksReady
+                    text: L.t("Nexus Mods' \"Mod Manager Download\" button opens another program now, not Limo.")
+                    actions: [
+                        Kirigami.Action {
+                            icon.name: "emblem-default"
+                            text: L.t("Use Limo for it")
+                            onTriggered: mods.useForLinks()
+                        }
+                    ]
+                }
+                Flow {
+                    Layout.fillWidth: true
+                    visible: mods.installed
+                    spacing: Kirigami.Units.smallSpacing
+                    QQC2.Button {
+                        icon.name: "applications-games"
+                        text: L.t("Open Limo")
+                        onClicked: mods.openLimo()
+                    }
+                    QQC2.Button {
+                        icon.name: "dialog-password"
+                        text: L.t("Get your Nexus Mods API key")
+                        onClicked: mods.openApiKeyPage()
+                    }
+                    QQC2.Button {
+                        icon.name: "folder-open"
+                        text: L.t("Open the Mods folder")
+                        onClicked: mods.openFolder()
+                    }
+                }
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    visible: mods.installed
+                    spacing: Kirigami.Units.smallSpacing
+                    Kirigami.Heading { level: 4; text: L.t("How to add mods") }
+                    GridLayout {
+                        Layout.fillWidth: true
+                        columns: 2
+                        columnSpacing: Kirigami.Units.largeSpacing
+                        rowSpacing: Kirigami.Units.smallSpacing
+                        QQC2.Label { font.bold: true; text: "1."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("Add the game to Limo. The first time Limo opens, it asks for one (\"New Application\"); later click the + button next to \"Application\". Click \"Import from Steam\", select the game and click OK.")
+                        }
+                        QQC2.Label { font.bold: true; text: "2."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.tf("At \"Staging directory\", click the folder button, open the \"{folder}\" folder in your home folder, make a new folder named after the game and choose it. Limo keeps this game's mods there. Then click OK.", { folder: L.t("Mods") })
+                        }
+                        QQC2.Label { font.bold: true; text: "3."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("Once only: connect Limo to your Nexus Mods account. Click \"Get your Nexus Mods API key\" above, sign in, and copy the personal API key at the bottom of the page. In Limo, click the settings button (top right), open the \"NexusMods\" tab, click \"Set API key\" and paste it.")
+                        }
+                        QQC2.Label { font.bold: true; text: "4."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("On nexusmods.com, open a mod's Files tab and click \"Mod Manager Download\". The browser asks whether to open Limo: allow it. Limo downloads the mod and shows \"Install Mod\": click OK.")
+                        }
+                        QQC2.Label { font.bold: true; text: "5."; Layout.alignment: Qt.AlignTop }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            text: L.t("In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.")
+                        }
+                    }
+                    QQC2.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.Wrap
+                        opacity: 0.8
+                        text: L.t("Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.")
+                    }
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Error
+                    visible: mods.errorText !== ""
+                    text: mods.errorText
+                }
+                Kirigami.InlineMessage {
+                    Layout.fillWidth: true
+                    type: Kirigami.MessageType.Positive
+                    visible: mods.infoText !== ""
+                    text: mods.infoText
+                }
+            }
+        }
+
         // --- Game saves: an hourly backup of every game's saves (game_saves.py, Ludusavi) ------------------------
         Kirigami.AbstractCard {
             Layout.fillWidth: true

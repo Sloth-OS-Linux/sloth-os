@@ -69,6 +69,7 @@ def main():
     from .game_saves import GameSavesController
     from .game_clips import GameClipsController
     from .game_stream import GameStreamController
+    from .mods import ModsController
     from .game_mode_ctl import GameModeController
     from .advanced import AdvancedController
     from .backup import BackupController
@@ -147,6 +148,7 @@ def main():
     game_saves = GameSavesController()
     game_clips = GameClipsController()
     game_stream = GameStreamController()
+    mods = ModsController()
     game_mode = GameModeController()
     cloud = CloudController()
     games = GamesController()
@@ -193,6 +195,7 @@ def main():
     engine.rootContext().setContextProperty("gameSaves", game_saves)
     engine.rootContext().setContextProperty("gameClips", game_clips)
     engine.rootContext().setContextProperty("gameStream", game_stream)
+    engine.rootContext().setContextProperty("mods", mods)
     engine.rootContext().setContextProperty("gameMode", game_mode)
     engine.rootContext().setContextProperty("cloud", cloud)
     engine.rootContext().setContextProperty("games", games)
