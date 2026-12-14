@@ -232,7 +232,9 @@ class Service(unittest.TestCase):
                         mock.patch.object(gs, "SUNSHINE_CONF", d / "sunshine/sunshine.conf"),
                         mock.patch.object(gs, "NETWORK_STATE", d / "state.json"),
                         mock.patch.object(gs, "installed", lambda: True),
-                        mock.patch.object(gs, "pending", lambda pw: [])]
+                        mock.patch.object(gs, "pending", lambda pw: []),
+                        mock.patch.object(svc, "quiet", self._quiet)]
+        self.commands = []
         for p in self.patches:
             p.start()
         self.procs = []
@@ -245,6 +247,10 @@ class Service(unittest.TestCase):
         for p in self.patches:
             p.stop()
         self.dir.cleanup()
+
+    def _quiet(self, cmd, timeout=30):
+        self.commands.append(cmd)
+        return True
 
     def _start(self):
         self.procs.append(FakeProc(self.ends_after))
@@ -262,9 +268,11 @@ class Service(unittest.TestCase):
         self.service.tick()
         self.assertEqual(len(self.procs), 1)                        # still the same one
         self.assertEqual(gs.read_status()["state"], "on")
+        self.assertEqual(self.commands, [gs.kill_command()])          # a leftover one ended before the start
         self.set_network("public")
         self.service.tick()
         self.assertTrue(self.procs[0].terminated)
+        self.assertEqual(self.commands[-1], gs.kill_command())       # Sunshine itself, not only `flatpak run`
         self.assertEqual(gs.read_status(), {"state": "network", "kind": "public", "network": "Net"})
         self.set_network("")
         self.service.tick()
@@ -302,6 +310,32 @@ class Service(unittest.TestCase):
             time.sleep(0.2)
         self.assertEqual(notify.call_count, 1)
         self.assertIn("TV", notify.call_args[0][0])
+
+
+@unittest.skipIf(svc is None, "needs PySide6")
+class SetupTeardown(unittest.TestCase):
+    def test_setup_allows_and_teardown_takes_back(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            runs, quiet = [], []
+            done = mock.Mock(returncode=0, stdout="", stderr="")
+            with mock.patch.object(gs, "SETTINGS", d / "s.json"), \
+                    mock.patch.object(gs, "SUNSHINE_CONF", d / "sunshine.conf"), \
+                    mock.patch.object(svc.subprocess, "run", lambda cmd, **kw: runs.append(cmd) or done), \
+                    mock.patch.object(svc, "quiet", lambda cmd, timeout=30: quiet.append(cmd) or True):
+                self.assertEqual(svc.setup(), 0)
+                settings = gs.load()
+                self.assertTrue(settings["enabled"])
+                self.assertEqual(runs, [gs.creds_command(settings["password"])])
+                self.assertIn(gs.permission_command(True), quiet)
+                self.assertEqual(svc.teardown(), 0)
+                self.assertEqual(quiet[-2:], [gs.kill_command(), gs.permission_command(False)])
+            with mock.patch.object(gs, "SETTINGS", d / "s2.json"), \
+                    mock.patch.object(gs, "SUNSHINE_CONF", d / "sunshine.conf"), \
+                    mock.patch.object(svc.subprocess, "run", lambda cmd, **kw: done), \
+                    mock.patch.object(svc, "quiet", lambda cmd, timeout=30: False):
+                self.assertEqual(svc.setup(), 3)                      # KDE's permission could not be set
+                self.assertFalse(gs.load()["enabled"])
 
 
 if __name__ == "__main__":

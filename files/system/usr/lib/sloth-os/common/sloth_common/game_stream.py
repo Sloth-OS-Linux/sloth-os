@@ -1,9 +1,11 @@
 """Playing on the TV or a phone (Sloth Center → Games → Play on your TV or phone): the game runs on this computer,
 and a TV, phone, tablet or another computer in the home shows it and takes the controller.
 
-Sunshine (Flathub) streams; the other device runs the free Moonlight app. Sunshine sees the screen through the desktop
-portal (KDE asks once, the first time it starts, and keeps the answer: portal restore token, persist mode "until
-revoked"); controllers come in through uinput and uhid, which the image opens to the signed-in user
+Sunshine (Flathub) streams; the other device runs the free Moonlight app. Sunshine sees the screen and moves the
+pointer through the desktop portal (RemoteDesktop). KDE would ask at every connection (Sunshine opens several portal
+sessions with one restore token, and the token is single-use), so turning streaming on puts Sunshine on KDE's list of
+apps allowed without asking (permission_command), and turning it off takes it off; KDE still shows "Remote Control
+Started" while it runs. Controllers come in through uinput and uhid, which the image opens to the signed-in user
 (usr/lib/udev/rules.d/60-sloth-game-stream.rules, usr/lib/modules-load.d/sloth-game-stream.conf), so Sunshine's own
 pkexec setup script is never needed.
 
@@ -121,6 +123,22 @@ def creds_command(password):
 
 def run_command():
     return ["flatpak", "run", APP]
+
+
+def kill_command():
+    """Ends every running Sunshine: Flatpak moves the app into a systemd scope of its own, so stopping
+    `flatpak run` (or the service) would leave Sunshine itself running."""
+    return ["flatpak", "kill", APP]
+
+
+def permission_command(allow):
+    """KDE's own list of apps allowed to see the screen and move the pointer without asking (the portal looks it up
+    in the "kde-authorized" table, "remote-desktop" row). Without it KDE asks again at every connection, also when
+    "without asking next time" was ticked, and nobody can answer while sitting at the TV. Turning streaming on is
+    the user's answer, said in plain words on the card; turning it off takes it back."""
+    if allow:
+        return ["flatpak", "permission-set", "kde-authorized", "remote-desktop", APP, "yes"]
+    return ["flatpak", "permission-remove", "kde-authorized", "remote-desktop", APP]
 
 
 def network(path=None):

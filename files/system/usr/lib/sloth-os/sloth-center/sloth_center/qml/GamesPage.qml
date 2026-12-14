@@ -559,6 +559,13 @@ Kirigami.ScrollablePage {
                     opacity: 0.8
                     text: L.t("The game runs on this computer, and a TV, phone, tablet or another computer in your home shows it. You play there with a controller or the touch screen. Both have to be on the same home network.")
                 }
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.Wrap
+                    visible: !gameStream.enabled
+                    opacity: 0.8
+                    text: L.t("Turning it on lets Sunshine, the app that streams, see the screen and move the pointer without asking each time: that is how the TV shows the game and how your controller reaches it. Only the devices you pair with a code can connect.")
+                }
                 QQC2.Button {
                     visible: !gameStream.enabled && gameStream.busy === ""
                     icon.name: "video-television"
@@ -599,12 +606,6 @@ Kirigami.ScrollablePage {
                     type: Kirigami.MessageType.Warning
                     visible: gameStream.enabled && gameStream.busy === "" && gameStream.networkKind === "offline"
                     text: L.t("This computer isn't connected to a network. Connect it to your home Wi-Fi or plug in a cable.")
-                }
-                Kirigami.InlineMessage {
-                    Layout.fillWidth: true
-                    type: Kirigami.MessageType.Information
-                    visible: gameStream.enabled && gameStream.state === "permission"
-                    text: L.t("Your computer asks once which screen it may share with the TV. Choose your screen, allow it and keep \"Allow restoring\" ticked, so it is never asked again.")
                 }
 
                 // a TV or phone waits for its code
@@ -680,13 +681,13 @@ Kirigami.ScrollablePage {
                         QQC2.Label {
                             Layout.fillWidth: true
                             wrapMode: Text.Wrap
-                            text: L.t("The first time, Moonlight shows a 4-digit code. A box for it appears here (and a notification): type the code and click Connect. This is needed only once for each device.")
+                            text: L.t("The first time, Moonlight shows a 4-digit code and says to type it in Sunshine's web page. Type it here instead: a box for it appears on this card (and a notification). Click Connect. This is needed only once for each device.")
                         }
                         QQC2.Label { font.bold: true; text: "4."; Layout.alignment: Qt.AlignTop }
                         QQC2.Label {
                             Layout.fillWidth: true
                             wrapMode: Text.Wrap
-                            text: L.t("In Moonlight, choose \"Desktop\" to see this computer's screen, or \"Steam Big Picture\" for a view made for controllers. Then start a game as usual.")
+                            text: L.t("In Moonlight, choose \"Desktop\". The TV now shows this computer's screen: start a game as usual. With a controller, Steam's Big Picture mode is the easiest to use. To stop, press Ctrl+Alt+Shift+Q (on a phone: the back button).")
                         }
                     }
                     QQC2.Label {

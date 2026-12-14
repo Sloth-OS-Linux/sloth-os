@@ -3,8 +3,9 @@
   game-stream run     the user service (sloth-game-stream.service): while streaming is on and the computer is on a
                       home or private network, Sunshine runs; on any other network it is stopped. When a TV or phone
                       asks to connect, a notification says where to type its code.
-  game-stream setup   turning the feature on in Sloth Center: Sunshine's settings and its account (exit 0, or 3 when
-                      Sunshine could not save them)
+  game-stream setup   turning the feature on in Sloth Center: Sunshine's settings, its account and KDE's permission
+                      to see the screen without asking (exit 0, or 3 when one of them failed)
+  game-stream teardown  turning it off: Sunshine stops and loses that permission
 
 Start: /usr/libexec/sloth-os/game-stream <command>
 """
@@ -16,6 +17,7 @@ import time
 
 from sloth_common import game_stream as gs
 
+from . import launch
 from .i18n import tr
 
 log = logging.getLogger("game-stream")
@@ -34,9 +36,17 @@ def notify(title, body, actions=(), icon="video-television"):
         return ""
 
 
+def quiet(cmd, timeout=30):
+    """-> True when the command worked (its output is not needed)."""
+    try:
+        return subprocess.run(cmd, capture_output=True, timeout=timeout).returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
 def open_page():
-    subprocess.Popen(["sloth-center", "--page", "games"], start_new_session=True,
-                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # its own transient unit (launch.py): a child of this service would share its cgroup
+    launch.open_center("games")
 
 
 class Service:
@@ -60,6 +70,7 @@ class Service:
         return self.proc is not None and self.proc.poll() is None
 
     def start(self):
+        quiet(gs.kill_command())      # one left from before (an earlier session, a crash): never two at once
         try:
             gs.write_conf()
         except OSError as e:
@@ -70,6 +81,8 @@ class Service:
     def stop(self):
         if self.proc is None:
             return
+        # Sunshine runs in Flatpak's own scope: ending `flatpak run` alone would leave it running
+        quiet(gs.kill_command())
         if self.proc.poll() is None:
             self.proc.terminate()
             try:
@@ -167,15 +180,25 @@ def setup():
     if r.returncode != 0:
         log.warning("creds: %s", (r.stderr or r.stdout)[-500:])
         return 3
+    if not quiet(gs.permission_command(True)):
+        log.warning("KDE permission could not be set")
+        return 3
     settings["enabled"] = True
     gs.save(settings)
+    return 0
+
+
+def teardown():
+    """Turning streaming off: Sunshine stops, and it is no longer allowed to see the screen without asking."""
+    quiet(gs.kill_command())
+    quiet(gs.permission_command(False))
     return 0
 
 
 def main(argv):
     logging.basicConfig(level=logging.INFO, format="%(name)s: %(message)s")
     what = argv[1] if len(argv) > 1 else ""
-    actions = {"run": run, "setup": setup}
+    actions = {"run": run, "setup": setup, "teardown": teardown}
     if what not in actions:
         print(__doc__, file=sys.stderr)
         return 64

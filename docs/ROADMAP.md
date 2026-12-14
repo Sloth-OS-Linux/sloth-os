@@ -210,8 +210,17 @@ preinstalled: the app is offered or installed when the user turns the feature on
     a warning with "This is my home network" otherwise), so the firewall needs no change: Fedora's zone already
     lets 1025-65535 in, and on a public network Sunshine is simply stopped. Portal capture (the only one a Flatpak
     has on Wayland) with Sunshine's restore token: KDE asks once. Sunshine's udev rules and `uhid` come with the
-    image instead of its pkexec script. Service: sloth-game-stream.service; 13 tests (tools/tests/test_game_stream.py).
-  - [ ] VM test: install, KDE's question, pairing with Moonlight in the same VM, the public network warning.
+    image instead of its pkexec script. Service: sloth-game-stream.service; 14 tests (tools/tests/test_game_stream.py).
+  - [x] VM test (2026-12-14, Sunshine 2026.914 from Flathub, Moonlight in the same VM): Discover install, setup,
+    the public network warning and "This is my home network", Moonlight finding "sloth", the notification and the
+    code box, pairing ("roth is connected", Paired devices). Fixed on the way: stopping `flatpak run` left Sunshine
+    running (three at once after restarts; now `flatpak kill`), KDE asked again at every connection although
+    "without asking next time" was ticked (now Sunshine is put on KDE's kde-authorized list when turned on, taken
+    off when turned off), the card's texts now match KDE's and Moonlight's own words.
+  - [ ] **Blocked upstream**: with Sunshine 2026.914 (Flathub's current stable) the stream itself hangs when a
+    device connects ("Loaded portal restore token", ports stop answering, Moonlight: "sloth is now offline"):
+    Sunshine issue #5750, fixed by #6044 (KDE confirmed), only in the prereleases (v2026.1213, v2026.1214).
+    Before this reaches main: a Sunshine stable with #6044 on Flathub, then the VM test of a real stream again.
   - [ ] HP test: a real TV or phone, a controller, sound.
   - [ ] The new texts in the 49 other languages (after the tests, with the game clips texts).
 - [ ] **Mods made easy** (large): Nexus Mods' "Mod Manager Download" button works and a mod reaches the game in a

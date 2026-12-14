@@ -79,8 +79,7 @@ class GameStreamController(QObject):
         if state == "network":
             return tr("Paused: this network isn't marked as your home network, so no TV or phone can connect.")
         if state == "permission":
-            return tr("Waiting for permission to share the screen. Look for KDE's question, choose your screen and "
-                      "allow it.")
+            return tr("Starting… If KDE asks whether Sunshine may see the screen, click Allow.")
         if state == "error":
             return tr("Streaming couldn't start. Turn it off and on again; if it still fails, check that the "
                       "graphics driver is installed (Drivers and hardware).")
@@ -161,8 +160,8 @@ class GameStreamController(QObject):
         self._busy = ""
         self._settings = gs.load()
         if code == 0:
-            self._info = tr("Streaming is on. Your computer now asks once which screen it may share: choose your "
-                            "screen and allow it.")
+            self._info = tr("Streaming is on. While a TV or phone is connected, KDE shows \"Remote Control "
+                            "Started\": that is Sunshine showing the screen there.")
         else:
             self._error = tr("Streaming couldn't be set up. Try again; if it still fails, reinstall Sunshine in "
                              "Discover.")
@@ -173,6 +172,8 @@ class GameStreamController(QObject):
         self._settings = gs.load()
         self._settings["enabled"] = False
         gs.save(self._settings)
+        threading.Thread(target=lambda: subprocess.run([SCRIPT, "teardown"], capture_output=True, timeout=60),
+                         daemon=True).start()
         self._error = ""
         self._info = tr("Streaming is off. The TVs and phones you paired stay paired for next time.")
         self.changed.emit()
