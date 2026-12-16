@@ -236,6 +236,8 @@ preinstalled: the app is offered or installed when the user turns the feature on
     running (three at once after restarts; now `flatpak kill`), KDE asked again at every connection although
     "without asking next time" was ticked (now Sunshine is put on KDE's kde-authorized list when turned on, taken
     off when turned off), the card's texts now match KDE's and Moonlight's own words.
+  - [x] Hidden for now (the user, 2026-12-16: "rejtsd el a tevest"): the Games card has `visible: false`, so the
+    test branch can go to main. When a Sunshine stable with #6044 is on Flathub: take that line out, test again.
   - [ ] **Blocked upstream**: with Sunshine 2026.914 (Flathub's current stable) the stream itself hangs when a
     device connects ("Loaded portal restore token", ports stop answering, Moonlight: "sloth is now offline"):
     Sunshine issue #5750, fixed by #6044 (KDE confirmed), only in the prereleases (v2026.1213, v2026.1214).

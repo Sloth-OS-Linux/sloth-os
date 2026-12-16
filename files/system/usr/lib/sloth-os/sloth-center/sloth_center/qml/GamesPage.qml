@@ -544,8 +544,12 @@ Kirigami.ScrollablePage {
         }
 
         // --- Play on your TV or phone: streaming in the home (game_stream.py, Sunshine; Moonlight on the TV) -----------
+        // Hidden until Flathub's Sunshine has the fix for the stream hanging when a device connects (#6044, only in
+        // its prereleases now; ROADMAP "Playing on the TV or a phone"). sloth-game-stream.service does nothing while
+        // streaming was never turned on, so the rest can stay.
         Kirigami.AbstractCard {
             Layout.fillWidth: true
+            visible: false
             contentItem: ColumnLayout {
                 spacing: Kirigami.Units.largeSpacing
                 RowLayout {
