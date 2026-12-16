@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "U Limu kliknite „Deploy”. Time modovi ulaze u igru; zatim pokrenite igru kao i obično. Da biste uklonili mod, odznačite ga u Limu i ponovno kliknite „Deploy”.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Dobro je znati: Limo sam pronalazi igre sa Steama. Najprije pročitajte stranicu svakog moda: mnogi modovi trebaju drugi mod ili alat, a stranica kaže koji. Ako se igra ne pokrene nakon dodavanja modova, odznačite najnoviji i kliknite Deploy.",
   "Get Steam and other game stores": "Nabavi Steam i druge trgovine igara",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Ništa nije unaprijed instalirano: aplikacije biraš u Sloth Welcome i instaliraju se samo one."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Ništa nije unaprijed instalirano: aplikacije biraš u Sloth Welcome i instaliraju se samo one.",
+  "Drives": "Diskovi",
+  "{free} free": "{free} slobodno",
+  "All drives are healthy": "Svi diskovi su ispravni",
+  "Needs attention: {names}": "Treba pažnju: {names}",
+  "Your files are saved every hour": "Tvoje datoteke spremaju se svaki sat",
+  "All apps can start": "Sve aplikacije se mogu pokrenuti",
+  "Can't start: {names}": "Ne može se pokrenuti: {names}"
 }

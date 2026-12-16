@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Limo ਵਿੱਚ \"Deploy\" ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ। ਇਹ ਮੋਡਾਂ ਨੂੰ ਗੇਮ ਵਿੱਚ ਪਾਉਂਦਾ ਹੈ; ਫਿਰ ਆਮ ਵਾਂਗ ਗੇਮ ਸ਼ੁਰੂ ਕਰੋ। ਕੋਈ ਮੋਡ ਹਟਾਉਣ ਲਈ, Limo ਵਿੱਚ ਇਸਦਾ ਨਿਸ਼ਾਨ ਹਟਾਓ ਅਤੇ \"Deploy\" ਉੱਤੇ ਦੁਬਾਰਾ ਕਲਿੱਕ ਕਰੋ।",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "ਜਾਣਨਾ ਚੰਗਾ ਹੈ: Limo Steam ਦੀਆਂ ਗੇਮਾਂ ਆਪਣੇ ਆਪ ਲੱਭ ਲੈਂਦਾ ਹੈ। ਪਹਿਲਾਂ ਹਰ ਮੋਡ ਦਾ ਪੰਨਾ ਪੜ੍ਹੋ: ਕਈ ਮੋਡਾਂ ਨੂੰ ਕੰਮ ਕਰਨ ਲਈ ਕਿਸੇ ਹੋਰ ਮੋਡ ਜਾਂ ਟੂਲ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਪੰਨਾ ਦੱਸਦਾ ਹੈ ਕਿਹੜਾ। ਜੇ ਮੋਡ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਗੇਮ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ, ਤਾਂ ਸਭ ਤੋਂ ਨਵੇਂ ਦਾ ਨਿਸ਼ਾਨ ਹਟਾਓ ਅਤੇ Deploy ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ।",
   "Get Steam and other game stores": "Steam ਅਤੇ ਹੋਰ ਗੇਮ ਸਟੋਰ ਲਵੋ",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "ਕੁਝ ਵੀ ਪਹਿਲਾਂ ਤੋਂ ਇੰਸਟਾਲ ਨਹੀਂ ਹੁੰਦਾ: ਤੁਸੀਂ Sloth Welcome ਵਿੱਚ ਆਪਣੀਆਂ ਐਪਾਂ ਚੁਣਦੇ ਹੋ, ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਇੰਸਟਾਲ ਹੁੰਦੀਆਂ ਹਨ।"
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "ਕੁਝ ਵੀ ਪਹਿਲਾਂ ਤੋਂ ਇੰਸਟਾਲ ਨਹੀਂ ਹੁੰਦਾ: ਤੁਸੀਂ Sloth Welcome ਵਿੱਚ ਆਪਣੀਆਂ ਐਪਾਂ ਚੁਣਦੇ ਹੋ, ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਇੰਸਟਾਲ ਹੁੰਦੀਆਂ ਹਨ।",
+  "Drives": "ਡਰਾਈਵਾਂ",
+  "{free} free": "{free} ਖਾਲੀ",
+  "All drives are healthy": "ਸਾਰੀਆਂ ਡਰਾਈਵਾਂ ਠੀਕ ਹਨ",
+  "Needs attention: {names}": "ਧਿਆਨ ਚਾਹੀਦਾ: {names}",
+  "Your files are saved every hour": "ਤੁਹਾਡੀਆਂ ਫ਼ਾਈਲਾਂ ਹਰ ਘੰਟੇ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ",
+  "All apps can start": "ਸਾਰੀਆਂ ਐਪਾਂ ਚੱਲ ਸਕਦੀਆਂ ਹਨ",
+  "Can't start: {names}": "ਨਹੀਂ ਚੱਲ ਸਕਦੀ: {names}"
 }

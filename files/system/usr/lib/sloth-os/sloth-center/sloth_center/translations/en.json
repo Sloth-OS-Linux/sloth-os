@@ -299,5 +299,12 @@
   "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.": "Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button.",
   "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.": "Sloth OS warns you in time: when the disk is getting full, a drive starts failing or an app can't start, with a button that helps.",
   "Get Steam and other game stores": "Get Steam and other game stores",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.",
+  "Drives": "Drives",
+  "{free} free": "{free} free",
+  "All drives are healthy": "All drives are healthy",
+  "Needs attention: {names}": "Needs attention: {names}",
+  "Your files are saved every hour": "Your files are saved every hour",
+  "All apps can start": "All apps can start",
+  "Can't start: {names}": "Can't start: {names}"
 }

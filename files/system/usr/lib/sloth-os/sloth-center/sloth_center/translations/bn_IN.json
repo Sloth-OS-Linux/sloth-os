@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Limo-তে \"Deploy\"-এ ক্লিক করুন। এটি মোডগুলোকে গেমে রাখে; তারপর যথারীতি গেম শুরু করুন। কোনো মোড সরাতে, Limo-তে এর চিহ্ন তুলে দিয়ে আবার \"Deploy\"-এ ক্লিক করুন।",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "জেনে রাখা ভালো: Limo নিজে থেকেই Steam-এর গেম খুঁজে পায়। আগে প্রতিটি মোডের পেজ পড়ুন: অনেক মোডের কাজ করতে অন্য মোড বা টুল লাগে, আর পেজে লেখা থাকে কোনটি। মোড যোগ করার পরে গেম চালু না হলে, সবচেয়ে নতুনটির চিহ্ন তুলে দিয়ে Deploy-এ ক্লিক করুন।",
   "Get Steam and other game stores": "Steam ও অন্যান্য গেম স্টোর নিন",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "কিছুই আগে থেকে ইনস্টল করা থাকে না: আপনি Sloth Welcome-এ আপনার অ্যাপ বেছে নেন, আর শুধু সেগুলোই ইনস্টল হয়।"
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "কিছুই আগে থেকে ইনস্টল করা থাকে না: আপনি Sloth Welcome-এ আপনার অ্যাপ বেছে নেন, আর শুধু সেগুলোই ইনস্টল হয়।",
+  "Drives": "ড্রাইভ",
+  "{free} free": "{free} খালি",
+  "All drives are healthy": "সব ড্রাইভ ভালো আছে",
+  "Needs attention: {names}": "নজর দরকার: {names}",
+  "Your files are saved every hour": "আপনার ফাইল প্রতি ঘণ্টায় সংরক্ষিত হয়",
+  "All apps can start": "সব অ্যাপ চালু হতে পারে",
+  "Can't start: {names}": "চালু হতে পারে না: {names}"
 }

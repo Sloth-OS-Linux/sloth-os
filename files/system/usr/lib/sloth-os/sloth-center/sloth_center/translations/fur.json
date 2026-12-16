@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "In Limo, frache «Deploy». Chest al met i mods tal zûc; dopo invie il zûc come simpri. Par gjavâ un mod, gjave il segn in Limo e frache di gnûf «Deploy».",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Bon di savê: Limo al cjate bessôl i zûcs di Steam. Lei prime la pagjine di ogni mod: tancj mods a àn bisugne di un altri mod o di un imprest, e la pagjine e dîs cuâl. Se un zûc nol partìs dopo vê zontât mods, gjave il segn al plui gnûf e frache Deploy.",
   "Get Steam and other game stores": "Oten Steam e altris buteghis di zûcs",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nuie al è preinstalât: tu sielzis lis tôs aplicazions in Sloth Welcome, e dome chês a vegnin instaladis."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nuie al è preinstalât: tu sielzis lis tôs aplicazions in Sloth Welcome, e dome chês a vegnin instaladis.",
+  "Drives": "Unitâts",
+  "{free} free": "{free} libars",
+  "All drives are healthy": "Dutis lis unitâts a son sanis",
+  "Needs attention: {names}": "Al covente atenzion: {names}",
+  "Your files are saved every hour": "I tiei files a vegnin salvâts ogni ore",
+  "All apps can start": "Dutis lis aplicazions a puedin partî",
+  "Can't start: {names}": "No pues partî: {names}"
 }

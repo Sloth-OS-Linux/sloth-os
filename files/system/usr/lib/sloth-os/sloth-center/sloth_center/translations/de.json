@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Klicke in Limo auf „Deploy“. Das bringt die Mods ins Spiel; starte das Spiel dann wie gewohnt. Um einen Mod herauszunehmen, entferne in Limo seinen Haken und klicke erneut auf „Deploy“.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Gut zu wissen: Limo findet Spiele von Steam selbst. Lies zuerst die Seite jedes Mods: Viele Mods brauchen einen anderen Mod oder ein Werkzeug, und die Seite sagt, welches. Startet ein Spiel nach dem Hinzufügen von Mods nicht, entferne den Haken beim neuesten und klicke auf Deploy.",
   "Get Steam and other game stores": "Steam und andere Spiele-Stores holen",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nichts ist vorinstalliert: Du wählst deine Apps in Sloth Welcome aus, und nur diese werden installiert."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nichts ist vorinstalliert: Du wählst deine Apps in Sloth Welcome aus, und nur diese werden installiert.",
+  "Drives": "Laufwerke",
+  "{free} free": "{free} frei",
+  "All drives are healthy": "Alle Laufwerke sind in Ordnung",
+  "Needs attention: {names}": "Braucht Aufmerksamkeit: {names}",
+  "Your files are saved every hour": "Deine Dateien werden stündlich gesichert",
+  "All apps can start": "Alle Apps können starten",
+  "Can't start: {names}": "Startet nicht: {names}"
 }

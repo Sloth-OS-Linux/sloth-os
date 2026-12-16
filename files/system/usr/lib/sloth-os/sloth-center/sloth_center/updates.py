@@ -20,6 +20,8 @@ from .i18n import tr
 from . import registry_check, texts, whats_new
 from .rpmostree import RpmOstree, Transaction
 
+RETRY_AFTER = (5, 20)                  # seconds before the quiet second and third try
+
 log = logging.getLogger("sloth-center.updates")
 
 # sloth-helper updates-pause
@@ -315,6 +317,7 @@ class UpdatesController(QObject):
 
     def _begin(self, mode, status):
         self._mode = mode
+        self._last = mode
         self._status = status
         self._detail = ""
         self._progress = -1
@@ -360,6 +363,19 @@ class UpdatesController(QObject):
             self._mode = ""
             self._attach_background()
             return
+        # A network hiccup (Wi-Fi just woke up, the server answered slowly) or a version signed a minute later: a
+        # check or an update tries again by itself twice before it says anything; the page keeps "Looking for
+        # updates…" meanwhile
+        last = getattr(self, "_last", "")
+        if last in ("check", "upgrade") and texts.is_transient(raw) and getattr(self, "_tries", 0) < len(RETRY_AFTER):
+            delay = RETRY_AFTER[getattr(self, "_tries", 0)]
+            self._tries = getattr(self, "_tries", 0) + 1
+            log.info("trying again in %d s (%d)", delay, self._tries)
+            self._mode = last                  # still busy for the page
+            self.changed.emit()
+            QTimer.singleShot(delay * 1000, self._again)
+            return
+        self._tries = 0
         self._mode = ""
         self._error = texts.error_text(raw)
         self.changed.emit()
@@ -405,9 +421,34 @@ class UpdatesController(QObject):
             self._info = tr("The update is ready. Restart the computer whenever it suits you.")
             self.changed.emit()
 
+    @Property(bool, notify=changed)
+    def canRetry(self):
+        """The error came from a check or an update: "Try again" starts it again (not a rollback)."""
+        return bool(self._error) and getattr(self, "_last", "") in ("check", "upgrade") and not self._mode
+
+    def _again(self):
+        self._mode = ""
+        last = self._last
+        if last == "check" and self._ostree:
+            self._begin("check", tr("Looking for updates…"))
+            self._ostree.check_update(self._follow, self._on_error)
+        elif last == "upgrade" and self._ostree:
+            self._begin("upgrade", tr("Looking for updates…"))
+            self._ostree.upgrade(self._follow, self._on_error)
+
+    @Slot()
+    def retry(self):
+        self._tries = 0
+        last = getattr(self, "_last", "")
+        if last == "check":
+            self.checkForUpdates()
+        elif last == "upgrade":
+            self.installUpdate()
+
     @Slot()
     def checkForUpdates(self):
         if self._ostree and not self._mode:
+            self._tries = 0
             self._begin("check", tr("Looking for updates…"))
             self._ostree.check_update(self._follow, self._on_error)
 
@@ -425,6 +466,7 @@ class UpdatesController(QObject):
     def installUpdateAnyway(self):
         self._metered_warning = False
         if self._ostree and not self._mode:
+            self._tries = 0
             self._begin("upgrade", tr("Looking for updates…"))
             self._ostree.upgrade(self._follow, self._on_error)
         else:

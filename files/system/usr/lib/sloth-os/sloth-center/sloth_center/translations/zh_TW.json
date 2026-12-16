@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "在 Limo 中點選「Deploy」。這會把模組放進遊戲；然後像平常一樣啟動遊戲。要移除模組，請在 Limo 中取消勾選它，再點選一次「Deploy」。",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "小提醒：Limo 會自動找到 Steam 中的遊戲。請先閱讀每個模組的頁面：許多模組需要另一個模組或工具才能運作，頁面上會寫明是哪一個。如果新增模組後遊戲無法啟動，請取消勾選最新的那個並點選 Deploy。",
   "Get Steam and other game stores": "取得 Steam 和其他遊戲商店",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "沒有預先安裝任何應用程式：你在 Sloth Welcome 中挑選應用程式，只會安裝你選的那些。"
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "沒有預先安裝任何應用程式：你在 Sloth Welcome 中挑選應用程式，只會安裝你選的那些。",
+  "Drives": "磁碟",
+  "{free} free": "可用 {free}",
+  "All drives are healthy": "所有磁碟都正常",
+  "Needs attention: {names}": "需要注意：{names}",
+  "Your files are saved every hour": "你的檔案每小時儲存一次",
+  "All apps can start": "所有應用程式都能啟動",
+  "Can't start: {names}": "無法啟動：{names}"
 }

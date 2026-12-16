@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Në Limo, kliko “Deploy”. Kjo i fut mod-et në lojë; pastaj nis lojën si zakonisht. Për të hequr një mod, hiqi shenjën në Limo dhe kliko sërish “Deploy”.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Mirë ta dish: Limo i gjen vetë lojërat nga Steam. Lexo së pari faqen e çdo mod-i: shumë mod-e kanë nevojë për një mod tjetër ose një mjet, dhe faqja thotë cilin. Nëse një lojë nuk niset pasi shton mod-e, hiqi shenjën më të riut dhe kliko Deploy.",
   "Get Steam and other game stores": "Merr Steam dhe dyqane të tjera lojërash",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Asgjë nuk vjen e parainstaluar: i zgjedh aplikacionet në Sloth Welcome dhe instalohen vetëm ato."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Asgjë nuk vjen e parainstaluar: i zgjedh aplikacionet në Sloth Welcome dhe instalohen vetëm ato.",
+  "Drives": "Disqet",
+  "{free} free": "{free} të lira",
+  "All drives are healthy": "Të gjitha disqet janë në rregull",
+  "Needs attention: {names}": "Kërkon vëmendje: {names}",
+  "Your files are saved every hour": "Skedarët e tu ruhen çdo orë",
+  "All apps can start": "Të gjitha aplikacionet mund të nisen",
+  "Can't start: {names}": "Nuk niset: {names}"
 }

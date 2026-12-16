@@ -74,6 +74,35 @@ def _apps():
              "text": tr("These apps can't start, because a part they need is missing: {names}", names=names)}]
 
 
+def glance():
+    """The System status page's tiles: {"storage": {"state", "free"}, "drives": {"state", "names"},
+    "apps": {"state", "names"}}; state: "ok", "warning" or "error"."""
+    out = {}
+    try:
+        from . import space_notify
+        st = os.statvfs("/var")
+        free, total = st.f_bavail * st.f_frsize, st.f_blocks * st.f_frsize
+        level = space_notify.level(free, total)
+        out["storage"] = {"state": {"low": "warning", "critical": "error"}.get(level, "ok"), "free": size_text(free)}
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        from . import drive_notify
+        bad = [d for d in drive_notify.drives() if d["state"] in ("worn", "failing")]
+        out["drives"] = {"state": "error" if any(d["state"] == "failing" for d in bad) else "warning" if bad else "ok",
+                         "names": ", ".join(d["name"] for d in bad)}
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        from . import installed_apps
+        broken = [a for a in installed_apps.list_apps() if a.get("missing")]
+        out["apps"] = {"state": "warning" if broken else "ok",
+                       "names": ", ".join(dict.fromkeys(a["name"] for a in broken))}
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
 def collect():
     out = []
     for check in (_apps_drive, _drives, _space, _apps):
@@ -91,22 +120,27 @@ class AttentionController(QObject):
     def __init__(self, parent=None):
         super().__init__(parent)
         self._items, self._hidden, self._busy, self._when = [], set(), False, -60.0
+        self._glance = {}
         self._ready.connect(self._on_ready)
 
     @Property("QVariantList", notify=changed)
     def items(self):
         return [i for i in self._items if i["id"] not in self._hidden]
 
+    @Property("QVariantMap", notify=changed)
+    def glance(self):
+        return self._glance
+
     @Slot()
     def refresh(self):
         if self._busy or time.monotonic() - self._when < 20:     # the window got the focus again right away
             return
         self._busy, self._when = True, time.monotonic()
-        threading.Thread(target=lambda: self._ready.emit(collect()), daemon=True).start()
+        threading.Thread(target=lambda: self._ready.emit((collect(), glance())), daemon=True).start()
 
     def _on_ready(self, found):
         self._busy = False
-        self._items = found
+        self._items, self._glance = found
         self.changed.emit()
 
     @Slot(str)

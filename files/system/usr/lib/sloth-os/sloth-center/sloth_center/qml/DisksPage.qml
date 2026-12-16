@@ -329,6 +329,12 @@ Kirigami.ScrollablePage {
                     visible: appStorage.message !== "" && !appStorage.busy
                     type: appStorage.problem ? Kirigami.MessageType.Warning : Kirigami.MessageType.Positive
                     text: appStorage.message
+                    actions: Kirigami.Action {
+                        visible: appStorage.canRetry
+                        icon.name: "view-refresh"
+                        text: L.t("Try again")
+                        onTriggered: appStorage.retry()
+                    }
                 }
                 RowLayout {
                     Layout.fillWidth: true

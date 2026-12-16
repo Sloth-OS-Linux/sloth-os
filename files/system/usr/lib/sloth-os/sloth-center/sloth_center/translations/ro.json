@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "În Limo, apasă „Deploy”. Asta pune modurile în joc; apoi pornește jocul ca de obicei. Ca să scoți un mod, debifează-l în Limo și apasă din nou „Deploy”.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Bine de știut: Limo găsește singur jocurile din Steam. Citește mai întâi pagina fiecărui mod: multe moduri au nevoie de alt mod sau de o unealtă, iar pagina spune care. Dacă un joc nu pornește după ce ai adăugat moduri, debifează-l pe cel mai nou și apasă Deploy.",
   "Get Steam and other game stores": "Obține Steam și alte magazine de jocuri",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nimic nu este preinstalat: îți alegi aplicațiile în Sloth Welcome și se instalează doar acelea."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nimic nu este preinstalat: îți alegi aplicațiile în Sloth Welcome și se instalează doar acelea.",
+  "Drives": "Unități",
+  "{free} free": "{free} libere",
+  "All drives are healthy": "Toate unitățile sunt în regulă",
+  "Needs attention: {names}": "Necesită atenție: {names}",
+  "Your files are saved every hour": "Fișierele tale sunt salvate în fiecare oră",
+  "All apps can start": "Toate aplicațiile pot porni",
+  "Can't start: {names}": "Nu poate porni: {names}"
 }

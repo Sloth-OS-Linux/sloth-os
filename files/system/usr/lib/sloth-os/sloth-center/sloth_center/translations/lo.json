@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "ໃນ Limo, ຄລິກ \"Deploy\". ສິ່ງນີ້ໃສ່ມອດເຂົ້າໃນເກມ; ແລ້ວເລີ່ມເກມຕາມປົກກະຕິ. ເພື່ອເອົາມອດອອກ, ຍົກເລີກການໝາຍມັນໃນ Limo ແລະ ຄລິກ \"Deploy\" ອີກຄັ້ງ.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "ຄວນຮູ້: Limo ຊອກຫາເກມຈາກ Steam ເອງ. ອ່ານໜ້າຂອງແຕ່ລະມອດກ່ອນ: ຫຼາຍມອດຕ້ອງການມອດອື່ນ ຫຼື ເຄື່ອງມື, ແລະ ໜ້ານັ້ນບອກວ່າອັນໃດ. ຖ້າເກມບໍ່ເລີ່ມຫຼັງຈາກເພີ່ມມອດ, ຍົກເລີກການໝາຍອັນໃໝ່ສຸດ ແລະ ຄລິກ Deploy.",
   "Get Steam and other game stores": "ຮັບ Steam ແລະ ຮ້ານເກມອື່ນໆ",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "ບໍ່ມີຫຍັງຕິດຕັ້ງໄວ້ກ່ອນ: ທ່ານເລືອກແອັບໃນ Sloth Welcome, ແລະ ຈະຕິດຕັ້ງສະເພາະແອັບເຫຼົ່ານັ້ນ."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "ບໍ່ມີຫຍັງຕິດຕັ້ງໄວ້ກ່ອນ: ທ່ານເລືອກແອັບໃນ Sloth Welcome, ແລະ ຈະຕິດຕັ້ງສະເພາະແອັບເຫຼົ່ານັ້ນ.",
+  "Drives": "ໄດຣຟ໌",
+  "{free} free": "ວ່າງ {free}",
+  "All drives are healthy": "ໄດຣຟ໌ທັງໝົດປົກກະຕິ",
+  "Needs attention: {names}": "ຕ້ອງເອົາໃຈໃສ່: {names}",
+  "Your files are saved every hour": "ໄຟລ໌ຂອງທ່ານຖືກບັນທຶກທຸກຊົ່ວໂມງ",
+  "All apps can start": "ແອັບທັງໝົດເປີດໄດ້",
+  "Can't start: {names}": "ເປີດບໍ່ໄດ້: {names}"
 }

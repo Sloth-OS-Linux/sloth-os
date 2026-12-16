@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Limo-ত \"Deploy\"ত ক্লিক কৰক। ই মডবোৰ খেলত ভৰায়; তাৰ পিছত সদায়ৰ দৰে খেল আৰম্ভ কৰক। কোনো মড আঁতৰাবলৈ, Limo-ত ইয়াৰ চিহ্ন আঁতৰাই আকৌ \"Deploy\"ত ক্লিক কৰক।",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "জানি থোৱা ভাল: Limo-এ নিজে নিজে Steam-ৰ খেলবোৰ বিচাৰি পায়। প্ৰথমে প্ৰতিটো মডৰ পৃষ্ঠা পঢ়ক: বহুতো মডক কাম কৰিবলৈ আন এটা মড বা সঁজুলি লাগে, আৰু পৃষ্ঠাত কোনটো লাগে লিখা থাকে। মড যোগ কৰাৰ পিছত খেল আৰম্ভ নহ'লে, আটাইতকৈ নতুনটোৰ চিহ্ন আঁতৰাই Deploy-ত ক্লিক কৰক।",
   "Get Steam and other game stores": "Steam আৰু অন্য খেল ষ্ট'ৰ লওক",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "একোৱেই আগতে ইনষ্টল কৰা নাথাকে: আপুনি Sloth Welcome-ত আপোনাৰ এপবোৰ বাছে, আৰু কেৱল সেইবোৰহে ইনষ্টল হয়।"
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "একোৱেই আগতে ইনষ্টল কৰা নাথাকে: আপুনি Sloth Welcome-ত আপোনাৰ এপবোৰ বাছে, আৰু কেৱল সেইবোৰহে ইনষ্টল হয়।",
+  "Drives": "ড্ৰাইভ",
+  "{free} free": "{free} খালী",
+  "All drives are healthy": "সকলো ড্ৰাইভ ভাল আছে",
+  "Needs attention: {names}": "মনোযোগ লাগে: {names}",
+  "Your files are saved every hour": "আপোনাৰ ফাইলবোৰ প্ৰতি ঘণ্টাত সাঁচি থোৱা হয়",
+  "All apps can start": "সকলো এপ আৰম্ভ হ'ব পাৰে",
+  "Can't start: {names}": "আৰম্ভ হ'ব নোৱাৰে: {names}"
 }

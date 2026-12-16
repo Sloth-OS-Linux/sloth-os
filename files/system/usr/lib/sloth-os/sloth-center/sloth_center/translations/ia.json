@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "In Limo, clicca “Deploy”. Isto mitte le mods in le joco; postea initia le joco como usual. Pro remover un mod, dismarca lo in Limo e clicca “Deploy” de novo.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Bon a saper: Limo trova le jocos de Steam per se mesme. Lege primo le pagina de cata mod: multe mods require un altere mod o un utensile, e le pagina dice qual. Si un joco non initia post adder mods, dismarca le plus nove e clicca Deploy.",
   "Get Steam and other game stores": "Obtener Steam e altere botecas de jocos",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nihil es preinstallate: tu selige tu applicationes in Sloth Welcome, e solmente illos es installate."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nihil es preinstallate: tu selige tu applicationes in Sloth Welcome, e solmente illos es installate.",
+  "Drives": "Unitates",
+  "{free} free": "{free} libere",
+  "All drives are healthy": "Tote le unitates es san",
+  "Needs attention: {names}": "Require attention: {names}",
+  "Your files are saved every hour": "Tu files es salvate cata hora",
+  "All apps can start": "Tote le applicationes pote initiar",
+  "Can't start: {names}": "Non pote initiar: {names}"
 }

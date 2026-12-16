@@ -34,6 +34,12 @@ Kirigami.ScrollablePage {
             visible: updates.errorText !== ""
             text: updates.errorText
             showCloseButton: true
+            actions: Kirigami.Action {
+                visible: updates.canRetry
+                icon.name: "view-refresh"
+                text: L.t("Try again")
+                onTriggered: updates.retry()
+            }
         }
 
         Kirigami.InlineMessage {

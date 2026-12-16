@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Klik “Deploy” in Limo. Dit sit die mods in die speletjie; begin dan die speletjie soos gewoonlik. Om ’n mod uit te haal, ontmerk dit in Limo en klik weer “Deploy”.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Goed om te weet: Limo vind speletjies van Steam vanself. Lees eers elke mod se bladsy: baie mods het ’n ander mod of ’n hulpmiddel nodig, en die bladsy sê watter een. As ’n speletjie nie begin nadat jy mods bygevoeg het nie, ontmerk die nuutste een en klik Deploy.",
   "Get Steam and other game stores": "Kry Steam en ander speletjiewinkels",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Niks is vooraf geïnstalleer nie: jy kies jou programme in Sloth Welcome, en net dié word geïnstalleer."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Niks is vooraf geïnstalleer nie: jy kies jou programme in Sloth Welcome, en net dié word geïnstalleer.",
+  "Drives": "Skywe",
+  "{free} free": "{free} vry",
+  "All drives are healthy": "Alle skywe is gesond",
+  "Needs attention: {names}": "Het aandag nodig: {names}",
+  "Your files are saved every hour": "Jou lêers word elke uur gestoor",
+  "All apps can start": "Alle programme kan begin",
+  "Can't start: {names}": "Kan nie begin nie: {names}"
 }

@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "V Limo klikněte na „Deploy“. Tím se mody dostanou do hry; pak hru spusťte jako obvykle. Chcete-li mod odebrat, zrušte jeho zaškrtnutí v Limo a znovu klikněte na „Deploy“.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Dobré vědět: Limo najde hry ze Steamu samo. Nejdřív si přečtěte stránku každého modu: mnoho modů potřebuje jiný mod nebo nástroj a stránka uvádí který. Pokud se hra po přidání modů nespustí, zrušte zaškrtnutí toho nejnovějšího a klikněte na Deploy.",
   "Get Steam and other game stores": "Získat Steam a další obchody s hrami",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nic není předinstalováno: aplikace si vyberete v Sloth Welcome a nainstalují se jen ty."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nic není předinstalováno: aplikace si vyberete v Sloth Welcome a nainstalují se jen ty.",
+  "Drives": "Disky",
+  "{free} free": "Volno {free}",
+  "All drives are healthy": "Všechny disky jsou v pořádku",
+  "Needs attention: {names}": "Vyžaduje pozornost: {names}",
+  "Your files are saved every hour": "Vaše soubory se ukládají každou hodinu",
+  "All apps can start": "Všechny aplikace lze spustit",
+  "Can't start: {names}": "Nelze spustit: {names}"
 }

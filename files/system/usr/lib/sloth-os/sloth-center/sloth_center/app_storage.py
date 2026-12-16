@@ -367,6 +367,15 @@ class AppStorageController(QObject):
         """The drive is erased for the apps, then they move there."""
         self._start(["prepare", device])
 
+    @Property(bool, notify=changed)
+    def canRetry(self):
+        return self._problem and not self._busy and bool(getattr(self, "_last_args", None))
+
+    @Slot()
+    def retry(self):
+        if getattr(self, "_last_args", None):
+            self._start(self._last_args)
+
     @Slot()
     def adopt(self):
         """A move done by hand is taken over (nothing is copied)."""
@@ -376,6 +385,7 @@ class AppStorageController(QObject):
         if self._busy:
             return
         self._busy, self._progress, self._message, self._problem = True, 0, "", False
+        self._last_args = None if args[0] == "prepare" else list(args)
         self._stage_text = tr(STAGES["checking"])
         self.changed.emit()
         op = args[0]

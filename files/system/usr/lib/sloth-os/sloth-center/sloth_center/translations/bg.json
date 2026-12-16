@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "В Limo натиснете „Deploy“. Това поставя модовете в играта; след това стартирайте играта както обикновено. За да премахнете мод, махнете отметката му в Limo и натиснете отново „Deploy“.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Добре е да знаете: Limo сам намира игрите от Steam. Първо прочетете страницата на всеки мод: много модове се нуждаят от друг мод или инструмент и страницата казва кой. Ако играта не стартира след добавяне на модове, махнете отметката на най-новия и натиснете Deploy.",
   "Get Steam and other game stores": "Вземете Steam и други магазини за игри",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Нищо не е инсталирано предварително: избирате приложенията си в Sloth Welcome и се инсталират само те."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Нищо не е инсталирано предварително: избирате приложенията си в Sloth Welcome и се инсталират само те.",
+  "Drives": "Дискове",
+  "{free} free": "{free} свободни",
+  "All drives are healthy": "Всички дискове са в изправност",
+  "Needs attention: {names}": "Нуждае се от внимание: {names}",
+  "Your files are saved every hour": "Файловете ви се запазват всеки час",
+  "All apps can start": "Всички приложения могат да стартират",
+  "Can't start: {names}": "Не може да стартира: {names}"
 }

@@ -59,6 +59,13 @@ def stage_text(raw, current=None):
     return current or tr(GENERIC_BUSY)
 
 
+def is_transient(raw):
+    """A network hiccup or a version not signed yet: worth a quiet second try."""
+    low = (raw or "").lower()
+    patterns = [p for pats, text in _ERRORS if text.startswith(("Couldn't reach", "The latest update isn't")) for p in pats]
+    return any(p in low for p in patterns)
+
+
 def error_text(raw):
     low = (raw or "").lower()
     for patterns, text in _ERRORS:

@@ -68,6 +68,81 @@ Kirigami.ScrollablePage {
             text: L.tf("Log saved: {path}. Send this file to whoever is helping you.", { path: health.savedPath })
         }
 
+        // --- At a glance: one tile each for what people look after; a click opens its page ----------------
+        GridLayout {
+            id: glance
+            Layout.fillWidth: true
+            columns: width > Kirigami.Units.gridUnit * 40 ? 5 : width > Kirigami.Units.gridUnit * 24 ? 3 : 2
+            columnSpacing: Kirigami.Units.largeSpacing
+            rowSpacing: Kirigami.Units.largeSpacing
+            readonly property var g: attention.glance
+            Repeater {
+                model: [
+                    { page: "updates", icon: "system-software-update", title: L.t("Updates"),
+                      state: updates.needsReboot || updates.updateAvailable ? "warning" : "ok",
+                      text: updates.needsReboot ? L.t("Restart needed")
+                          : updates.updateAvailable ? L.t("A new update is available") : L.t("Your system is up to date") },
+                    { page: "disks", icon: "drive-harddisk", title: L.t("Storage"),
+                      state: glance.g.storage ? glance.g.storage.state : "",
+                      text: glance.g.storage ? L.tf("{free} free", { free: glance.g.storage.free }) : L.t("Checking…") },
+                    { page: "disks", icon: "drive-harddisk-system", title: L.t("Drives"),
+                      state: glance.g.drives ? glance.g.drives.state : "",
+                      text: !glance.g.drives ? L.t("Checking…")
+                          : glance.g.drives.state === "ok" ? L.t("All drives are healthy")
+                          : L.tf("Needs attention: {names}", { names: glance.g.drives.names }) },
+                    { page: "backup", icon: "backup", title: L.t("File backup"),
+                      state: backup.enabled ? "ok" : "warning",
+                      text: backup.enabled ? L.t("Your files are saved every hour") : L.t("Turned off") },
+                    { page: "apps", icon: "applications-all", title: L.t("Apps"),
+                      state: glance.g.apps ? glance.g.apps.state : "",
+                      text: !glance.g.apps ? L.t("Checking…")
+                          : glance.g.apps.state === "ok" ? L.t("All apps can start")
+                          : L.tf("Can't start: {names}", { names: glance.g.apps.names }) }
+                ]
+                delegate: QQC2.ItemDelegate {
+                    id: tile
+                    required property var modelData
+                    Layout.fillWidth: true
+                    Layout.preferredWidth: 1
+                    Layout.fillHeight: true
+                    Accessible.name: modelData.title + ": " + modelData.text
+                    onClicked: if (page.navigation) page.navigation.openModuleById(modelData.page)
+                    background: Rectangle {
+                        radius: Kirigami.Units.cornerRadius
+                        color: tile.hovered ? Kirigami.Theme.hoverColor : Kirigami.Theme.alternateBackgroundColor
+                        border.width: tile.modelData.state === "ok" || tile.modelData.state === "" ? 0 : 2
+                        border.color: tile.modelData.state === "error" ? Kirigami.Theme.negativeTextColor
+                                                                       : Kirigami.Theme.neutralTextColor
+                    }
+                    contentItem: ColumnLayout {
+                        spacing: Kirigami.Units.smallSpacing
+                        RowLayout {
+                            Kirigami.Icon {
+                                source: tile.modelData.icon
+                                implicitWidth: Kirigami.Units.iconSizes.smallMedium
+                                implicitHeight: Kirigami.Units.iconSizes.smallMedium
+                            }
+                            Kirigami.Heading { Layout.fillWidth: true; level: 4; text: tile.modelData.title; elide: Text.ElideRight }
+                            Kirigami.Icon {
+                                visible: tile.modelData.state !== ""
+                                source: tile.modelData.state === "ok" ? "checkmark"
+                                      : tile.modelData.state === "error" ? "dialog-error" : "dialog-warning"
+                                color: tile.modelData.state === "ok" ? Kirigami.Theme.positiveTextColor : undefined
+                                implicitWidth: Kirigami.Units.iconSizes.small
+                                implicitHeight: Kirigami.Units.iconSizes.small
+                            }
+                        }
+                        QQC2.Label {
+                            Layout.fillWidth: true
+                            wrapMode: Text.Wrap
+                            opacity: 0.85
+                            text: tile.modelData.text
+                        }
+                    }
+                }
+            }
+        }
+
         Kirigami.AbstractCard {
             Layout.fillWidth: true
             contentItem: RowLayout {

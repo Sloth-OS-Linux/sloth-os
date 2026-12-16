@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Di Limo, klik \"Deploy\". Ini memasukkan mod ke game; lalu mulai game seperti biasa. Untuk mencopot mod, hapus centangnya di Limo dan klik \"Deploy\" lagi.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Perlu diketahui: Limo menemukan game dari Steam dengan sendirinya. Baca dulu halaman setiap mod: banyak mod butuh mod lain atau alat tertentu, dan halamannya menyebutkan yang mana. Jika game tidak mau mulai setelah menambah mod, hapus centang yang terbaru dan klik Deploy.",
   "Get Steam and other game stores": "Dapatkan Steam dan toko game lainnya",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Tidak ada yang terpasang sejak awal: Anda memilih aplikasi di Sloth Welcome, dan hanya itu yang dipasang."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Tidak ada yang terpasang sejak awal: Anda memilih aplikasi di Sloth Welcome, dan hanya itu yang dipasang.",
+  "Drives": "Drive",
+  "{free} free": "{free} kosong",
+  "All drives are healthy": "Semua drive sehat",
+  "Needs attention: {names}": "Perlu perhatian: {names}",
+  "Your files are saved every hour": "File Anda disimpan setiap jam",
+  "All apps can start": "Semua aplikasi bisa berjalan",
+  "Can't start: {names}": "Tidak bisa berjalan: {names}"
 }

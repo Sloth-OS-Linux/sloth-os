@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "En Limo, alklaku “Deploy”. Tio metas la modifaĵojn en la ludon; poste lanĉu la ludon kiel kutime. Por forpreni modifaĵon, malmarku ĝin en Limo kaj alklaku “Deploy” denove.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Bone sciinde: Limo trovas ludojn el Steam memage. Unue legu la paĝon de ĉiu modifaĵo: multaj modifaĵoj bezonas alian modifaĵon aŭ ilon, kaj la paĝo diras kiun. Se ludo ne startas post aldono de modifaĵoj, malmarku la plej novan kaj alklaku Deploy.",
   "Get Steam and other game stores": "Akiri Steam kaj aliajn ludbutikojn",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nenio estas antaŭinstalita: vi elektas viajn aplikaĵojn en Sloth Welcome, kaj nur tiuj estas instalitaj."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Nenio estas antaŭinstalita: vi elektas viajn aplikaĵojn en Sloth Welcome, kaj nur tiuj estas instalitaj.",
+  "Drives": "Diskoj",
+  "{free} free": "{free} liberaj",
+  "All drives are healthy": "Ĉiuj diskoj estas sanaj",
+  "Needs attention: {names}": "Bezonas atenton: {names}",
+  "Your files are saved every hour": "Viaj dosieroj estas konservataj ĉiuhore",
+  "All apps can start": "Ĉiuj aplikaĵoj povas starti",
+  "Can't start: {names}": "Ne povas starti: {names}"
 }

@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Klik på „Deploy“ i Limo. Det lægger mods ind i spillet; start så spillet som sædvanligt. For at fjerne en mod skal du fjerne fluebenet i Limo og klikke på „Deploy“ igen.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Godt at vide: Limo finder selv spil fra Steam. Læs først hver mods side: mange mods kræver en anden mod eller et værktøj, og siden siger hvilket. Starter et spil ikke efter at du har tilføjet mods, så fjern fluebenet ved den nyeste og klik på Deploy.",
   "Get Steam and other game stores": "Hent Steam og andre spilbutikker",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Intet er forudinstalleret: du vælger dine apps i Sloth Welcome, og kun de bliver installeret."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Intet er forudinstalleret: du vælger dine apps i Sloth Welcome, og kun de bliver installeret.",
+  "Drives": "Drev",
+  "{free} free": "{free} ledigt",
+  "All drives are healthy": "Alle drev er sunde",
+  "Needs attention: {names}": "Kræver opmærksomhed: {names}",
+  "Your files are saved every hour": "Dine filer gemmes hver time",
+  "All apps can start": "Alle apps kan starte",
+  "Can't start: {names}": "Kan ikke starte: {names}"
 }

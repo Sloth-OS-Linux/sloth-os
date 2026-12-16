@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Limo’da “Deploy”a tıkla. Bu, modları oyuna koyar; sonra oyunu her zamanki gibi başlat. Bir modu çıkarmak için Limo’da işaretini kaldır ve yeniden “Deploy”a tıkla.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Bilmekte fayda var: Limo, Steam oyunlarını kendisi bulur. Önce her modun sayfasını oku: birçok mod başka bir moda veya araca ihtiyaç duyar ve sayfa hangisi olduğunu söyler. Mod ekledikten sonra bir oyun başlamazsa en yenisinin işaretini kaldır ve Deploy’a tıkla.",
   "Get Steam and other game stores": "Steam'i ve diğer oyun mağazalarını edinin",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Hiçbir şey önceden yüklü gelmez: uygulamalarınızı Sloth Welcome'da seçersiniz ve yalnızca onlar yüklenir."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Hiçbir şey önceden yüklü gelmez: uygulamalarınızı Sloth Welcome'da seçersiniz ve yalnızca onlar yüklenir.",
+  "Drives": "Sürücüler",
+  "{free} free": "{free} boş",
+  "All drives are healthy": "Tüm sürücüler sağlıklı",
+  "Needs attention: {names}": "İlgi gerekiyor: {names}",
+  "Your files are saved every hour": "Dosyalarınız her saat kaydedilir",
+  "All apps can start": "Tüm uygulamalar açılabilir",
+  "Can't start: {names}": "Açılamıyor: {names}"
 }

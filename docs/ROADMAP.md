@@ -132,7 +132,17 @@ Sloth Center → Disks → "Where apps are stored":
       Later, the bar's width with the sidebar)
 - [x] Helpful empty pages: Games ("Get Steam and other game stores"), Apps (nothing is preinstalled), Windows
       programs (Install a program…, and the message below the cards, not over them). Tested in the VM
-- [ ] Later, if wanted: an Overview start page (idea 1) and a UX walk-through of every page in the VM (idea 5)
+- [x] At a glance (idea 1, 2026-12-16: "mehet az 1-es es a 2-es"): tiles on top of System status (the start page):
+      Updates, Storage, Drives, File backup, Apps, each with its state (a frame when it needs attention) and a click
+      to its page. Tested in the VM (all fine; a full disk: a red frame; the tile opens Disks)
+- [x] The same ending everywhere (idea 2): "Try again" on a failed update check or update and on a failed move of
+      the apps (not after erasing a drive: that is asked again). Tested in the VM (offline check: the error with Try
+      again; online again: Try again finds the update)
+- [x] Updates don't show an error at the first network hiccup (the user: "zavaro neha, hogy a frissiteseknel ezt
+      csinalja"): a check or an update tries again quietly twice (after 5 and 20 s) when the server can't be reached
+      or the version isn't signed yet; the error only after that. Tested in the VM (network off, check, network on:
+      no error, the update found)
+- [ ] Later, if wanted: a UX walk-through of every page in the VM (idea 5)
 
 ### Sloth OS 2.3 (the user, 2026-12-10: "mehet a main-re, majd a release")
 - [x] Released 2026-12-10: main 10226748 (CI green: both images, install test, GUI install test), the ISO from

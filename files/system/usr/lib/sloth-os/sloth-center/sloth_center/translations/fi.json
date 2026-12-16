@@ -1546,5 +1546,12 @@
   "In Limo, click \"Deploy\". This puts the mods into the game; then start the game as usual. To take a mod out, untick it in Limo and click \"Deploy\" again.": "Napsauta Limossa ”Deploy”. Se vie modit peliin; käynnistä sitten peli tavalliseen tapaan. Jos haluat poistaa modin, poista sen valinta Limossa ja napsauta ”Deploy” uudelleen.",
   "Good to know: Limo finds games from Steam by itself. Read each mod's page first: many mods need another mod or a tool to work, and the page says which. If a game doesn't start after adding mods, untick the newest one and click Deploy.": "Hyvä tietää: Limo löytää Steamin pelit itse. Lue ensin jokaisen modin sivu: monet modit tarvitsevat toisen modin tai työkalun, ja sivu kertoo minkä. Jos peli ei käynnisty modien lisäämisen jälkeen, poista uusimman valinta ja napsauta Deploy.",
   "Get Steam and other game stores": "Hanki Steam ja muita pelikauppoja",
-  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Mitään ei ole esiasennettu: valitset sovelluksesi Sloth Welcomessa, ja vain ne asennetaan."
+  "Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.": "Mitään ei ole esiasennettu: valitset sovelluksesi Sloth Welcomessa, ja vain ne asennetaan.",
+  "Drives": "Asemat",
+  "{free} free": "{free} vapaana",
+  "All drives are healthy": "Kaikki asemat ovat kunnossa",
+  "Needs attention: {names}": "Vaatii huomiota: {names}",
+  "Your files are saved every hour": "Tiedostosi tallennetaan tunnin välein",
+  "All apps can start": "Kaikki sovellukset voivat käynnistyä",
+  "Can't start: {names}": "Ei käynnisty: {names}"
 }
