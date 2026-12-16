@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Назар қажет: {names}",
   "Your files are saved every hour": "Файлдарыңыз әр сағат сайын сақталады",
   "All apps can start": "Барлық қолданбалар іске қосыла алады",
-  "Can't start: {names}": "Іске қосылмайды: {names}"
+  "Can't start: {names}": "Іске қосылмайды: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Ойын клиптері: Meta+Alt+G ойынның соңғы сәттерін сақтайды, Meta+Alt+V оны жазады. Sloth Center → Ойындар бөлімінде қосыңыз.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Модтар оңай: Ойындар → Модтар мод менеджерін орнатып, Nexus Mods-тан мод қосу қадамдарын көрсетеді.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center назар қажет нәрсені көрсетеді: әр беттің жоғарғы жағында жолақ және бастапқы бетте шолу."
 }

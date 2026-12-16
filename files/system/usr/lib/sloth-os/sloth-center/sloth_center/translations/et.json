@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Vajab tähelepanu: {names}",
   "Your files are saved every hour": "Sinu failid salvestatakse iga tund",
   "All apps can start": "Kõik rakendused saavad käivituda",
-  "Can't start: {names}": "Ei käivitu: {names}"
+  "Can't start: {names}": "Ei käivitu: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Mänguklipid: Meta+Alt+G salvestab mängu viimased hetked, Meta+Alt+V salvestab videot. Lülita sisse Sloth Center → Mängud.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Modid lihtsalt: Mängud → Modid paigaldab modihalduri ja näitab samme Nexus Modsi modide lisamiseks.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center näitab, mis vajab sind: riba iga lehe ülaosas ja ülevaade avalehel."
 }

@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "கவனம் தேவை: {names}",
   "Your files are saved every hour": "உங்கள் கோப்புகள் ஒவ்வொரு மணி நேரமும் சேமிக்கப்படுகின்றன",
   "All apps can start": "எல்லா பயன்பாடுகளும் தொடங்கலாம்",
-  "Can't start: {names}": "தொடங்க முடியவில்லை: {names}"
+  "Can't start: {names}": "தொடங்க முடியவில்லை: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "விளையாட்டுக் கிளிப்புகள்: Meta+Alt+G விளையாட்டின் கடைசி தருணங்களைச் சேமிக்கிறது, Meta+Alt+V பதிவு செய்கிறது. Sloth Center → விளையாட்டுகள் இல் இயக்குங்கள்.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "எளிதான மோட்கள்: விளையாட்டுகள் → மோட்கள் ஒரு மோட் மேலாளரை நிறுவி Nexus Mods இலிருந்து மோட்களைச் சேர்க்கும் படிகளைக் காட்டுகிறது.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center உங்கள் கவனம் தேவைப்படுவதைக் காட்டுகிறது: ஒவ்வொரு பக்கத்தின் மேலும் ஒரு பட்டை, தொடக்கப் பக்கத்தில் ஒரு மேலோட்டம்."
 }

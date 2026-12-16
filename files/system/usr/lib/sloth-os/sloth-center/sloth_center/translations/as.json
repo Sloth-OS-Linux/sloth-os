@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "মনোযোগ লাগে: {names}",
   "Your files are saved every hour": "আপোনাৰ ফাইলবোৰ প্ৰতি ঘণ্টাত সাঁচি থোৱা হয়",
   "All apps can start": "সকলো এপ আৰম্ভ হ'ব পাৰে",
-  "Can't start: {names}": "আৰম্ভ হ'ব নোৱাৰে: {names}"
+  "Can't start: {names}": "আৰম্ভ হ'ব নোৱাৰে: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "খেলৰ ক্লিপ: Meta+Alt+G-এ খেলৰ শেষ মুহূৰ্তবোৰ সাঁচে, Meta+Alt+V-এ ৰেকৰ্ড কৰে। Sloth Center → খেলত ইয়াক অন কৰক।",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "সহজ মড: খেল → মডে এটা মড মেনেজাৰ ইনষ্টল কৰে আৰু Nexus Mods-ৰ পৰা মড যোগ কৰাৰ পদক্ষেপ দেখুৱায়।",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center-এ আপোনাৰ প্ৰয়োজনীয় কথা দেখুৱায়: প্ৰতিটো পৃষ্ঠাৰ ওপৰত এডাল বাৰ, আৰু আৰম্ভণি পৃষ্ঠাত এটা অৱলোকন।"
 }

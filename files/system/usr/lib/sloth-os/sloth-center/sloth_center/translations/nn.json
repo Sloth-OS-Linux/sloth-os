@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Treng tilsyn: {names}",
   "Your files are saved every hour": "Filene dine blir lagra kvar time",
   "All apps can start": "Alle appar kan starte",
-  "Can't start: {names}": "Kan ikkje starte: {names}"
+  "Can't start: {names}": "Kan ikkje starte: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Spelklipp: Meta+Alt+G lagrar dei siste augneblinkane av eit spel, Meta+Alt+V tek det opp. Slå det på i Sloth Center → Spel.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Mods på ein enkel måte: Spel → Mods installerer ein modhandsamar og viser stega for å leggje til mods frå Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center viser kva som treng deg: ei linje øvst på kvar side og eit oversyn på startsida."
 }

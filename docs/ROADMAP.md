@@ -125,6 +125,11 @@ Sloth Center → Disks → "Where apps are stored":
       sloth-os-apps hidden, after moving the apps back the whole drive opened and the old entry went away; on the
       user's machine (manual binds) the flatpak folder is left out
 
+### Sloth OS 2.4 (the user, 2026-12-16: "majd ha kesz a build akkor mehet egy ilyen 2.4-nek")
+Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV streaming stays hidden (Sunshine).
+- [ ] Release: the test branch build green, then main (the version, What's new in 50 languages, docs/releases/2.4.md,
+      README), main's build, the ISO from :latest, SourceForge 2.4/, website, wiki, GitHub release, Discussions post
+
 ### UX touches (the user, 2026-12-16: "mehet a 3-as es a 4-es"; test branch)
 - [x] A bar on top of Sloth Center for what needs the user (attention.py): the apps' drive missing, a worn or failing
       drive, the system disk getting full, apps that can't start; the button leads to the fix, "Later" hides it until

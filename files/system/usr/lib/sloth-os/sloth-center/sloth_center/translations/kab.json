@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Yesra lmendad: {names}",
   "Your files are saved every hour": "Ifuyla-k ttwaskelsen yal asrag",
   "All apps can start": "Akk isnasen zemren ad bdun",
-  "Can't start: {names}": "Ur yezmir ara ad yebdu: {names}"
+  "Can't start: {names}": "Ur yezmir ara ad yebdu: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Tiklipin n wuraren: Meta+Alt+G yeskelsen tasragin tineggura n wurar, Meta+Alt+V yessekles-it. Rmed-it deg Sloth Center → Uraren.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Imudan s sshala: Uraren → Imudan yessebded amsefrak n imudan yerna yesskanay tifadiwin i tmerna n imudan seg Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center yesskanay ayen yesran tamawt-ik: afeggag deg uqerru n yal asebter, akked tamuɣli tamatut deg usebter amezwaru."
 }

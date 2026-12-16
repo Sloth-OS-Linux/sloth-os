@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Figyelmet kér: {names}",
   "Your files are saved every hour": "A fájljaid óránként mentődnek",
   "All apps can start": "Minden app el tud indulni",
-  "Can't start: {names}": "Nem indul: {names}"
+  "Can't start: {names}": "Nem indul: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Játékklipek: a Meta+Alt+G elmenti a játék utolsó pillanatait, a Meta+Alt+V felveszi. Bekapcsolás: Sloth Center → Játékok.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Modok egyszerűen: a Játékok → Modok telepít egy modkezelőt, és megmutatja, hogyan adhatsz hozzá modokat a Nexus Modsról.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "A Sloth Center megmutatja, mi vár rád: egy sáv minden oldal tetején, és egy áttekintés a kezdőoldalon."
 }

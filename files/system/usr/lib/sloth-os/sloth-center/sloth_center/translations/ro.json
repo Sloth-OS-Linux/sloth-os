@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Necesită atenție: {names}",
   "Your files are saved every hour": "Fișierele tale sunt salvate în fiecare oră",
   "All apps can start": "Toate aplicațiile pot porni",
-  "Can't start: {names}": "Nu poate porni: {names}"
+  "Can't start: {names}": "Nu poate porni: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Clipuri din jocuri: Meta+Alt+G salvează ultimele momente dintr-un joc, Meta+Alt+V îl înregistrează. Pornește-l în Sloth Center → Jocuri.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Moduri ușor: Jocuri → Moduri instalează un manager de moduri și arată pașii pentru a adăuga moduri de pe Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center arată ce are nevoie de tine: o bară sus pe fiecare pagină și o privire de ansamblu pe pagina de start."
 }

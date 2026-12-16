@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "საჭიროებს ყურადღებას: {names}",
   "Your files are saved every hour": "თქვენი ფაილები ყოველ საათს ინახება",
   "All apps can start": "ყველა აპი ირთვება",
-  "Can't start: {names}": "ვერ ირთვება: {names}"
+  "Can't start: {names}": "ვერ ირთვება: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "თამაშის კლიპები: Meta+Alt+G ინახავს თამაშის ბოლო მომენტებს, Meta+Alt+V იწერს მას. ჩართეთ Sloth Center → თამაშები.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "მოდები მარტივად: თამაშები → მოდები აყენებს მოდების მენეჯერს და გაჩვენებთ, როგორ დაამატოთ მოდები Nexus Mods-დან.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center გაჩვენებთ, რა საჭიროებს თქვენს ყურადღებას: ზოლი ყოველი გვერდის თავში და მიმოხილვა საწყის გვერდზე."
 }

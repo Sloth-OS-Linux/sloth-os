@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Perlu perhatian: {names}",
   "Your files are saved every hour": "File Anda disimpan setiap jam",
   "All apps can start": "Semua aplikasi bisa berjalan",
-  "Can't start: {names}": "Tidak bisa berjalan: {names}"
+  "Can't start: {names}": "Tidak bisa berjalan: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Klip game: Meta+Alt+G menyimpan momen terakhir sebuah game, Meta+Alt+V merekamnya. Aktifkan di Sloth Center → Game.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Mod jadi mudah: Game → Mod memasang pengelola mod dan menunjukkan langkah menambah mod dari Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center menunjukkan apa yang perlu Anda tangani: bilah di atas setiap halaman, dan ringkasan di halaman awal."
 }

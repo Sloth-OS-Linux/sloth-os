@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Reikia dėmesio: {names}",
   "Your files are saved every hour": "Jūsų failai įrašomi kas valandą",
   "All apps can start": "Visos programos gali pasileisti",
-  "Can't start: {names}": "Nepasileidžia: {names}"
+  "Can't start: {names}": "Nepasileidžia: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Žaidimų klipai: Meta+Alt+G išsaugo paskutines žaidimo akimirkas, Meta+Alt+V jį įrašo. Įjunkite Sloth Center → Žaidimai.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Modifikacijos paprastai: Žaidimai → Modifikacijos įdiegia modifikacijų tvarkytuvę ir parodo, kaip pridėti modifikacijas iš Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center rodo, kam reikia jūsų dėmesio: juostą kiekvieno puslapio viršuje ir apžvalgą pradžios puslapyje."
 }

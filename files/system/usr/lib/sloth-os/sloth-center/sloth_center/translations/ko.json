@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "확인 필요: {names}",
   "Your files are saved every hour": "파일이 매시간 저장됩니다",
   "All apps can start": "모든 앱을 실행할 수 있습니다",
-  "Can't start: {names}": "실행할 수 없음: {names}"
+  "Can't start: {names}": "실행할 수 없음: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "게임 클립: Meta+Alt+G로 게임의 마지막 순간을 저장하고, Meta+Alt+V로 녹화합니다. Sloth Center → 게임에서 켜세요.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "쉬운 모드: 게임 → 모드에서 모드 관리자를 설치하고 Nexus Mods에서 모드를 추가하는 단계를 보여 줍니다.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center가 확인이 필요한 일을 보여 줍니다: 모든 페이지 위쪽의 막대와 시작 페이지의 개요."
 }

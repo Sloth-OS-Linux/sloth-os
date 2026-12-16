@@ -56,6 +56,23 @@ progress bar and plain sentences.
 ## Release notes
 
 <details open>
+<summary><b>What's new in 2.4</b> (December 2026)</summary>
+
+**Game clips:** Meta+Alt+G saves the last moments of a game (15 seconds to 2 minutes), Meta+Alt+V starts and stops a
+recording; the videos go to Videos, named after the game.
+
+**Mods:** Sloth Center → Games → Mods installs Limo, opens Nexus Mods' "Mod Manager Download" links in it, and shows the
+steps.
+
+**Sloth Center:** a bar on top of every page for what needs you (a full disk, a failing drive, an app that can't
+start), an overview of the computer on the start page, and "Try again" when an update or a move fails. Updates no
+longer show an error at the first network hiccup.
+
+Full notes: [docs/releases/2.4.md](docs/releases/2.4.md).
+
+</details>
+
+<details>
 <summary><b>What's new in 2.3</b> (December 2026)</summary>
 
 **Apps on another drive:** when the system disk gets full, Sloth Center → Disks moves the apps to another drive in a

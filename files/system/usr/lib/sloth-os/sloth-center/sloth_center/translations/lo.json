@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "ຕ້ອງເອົາໃຈໃສ່: {names}",
   "Your files are saved every hour": "ໄຟລ໌ຂອງທ່ານຖືກບັນທຶກທຸກຊົ່ວໂມງ",
   "All apps can start": "ແອັບທັງໝົດເປີດໄດ້",
-  "Can't start: {names}": "ເປີດບໍ່ໄດ້: {names}"
+  "Can't start: {names}": "ເປີດບໍ່ໄດ້: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "ຄລິບເກມ: Meta+Alt+G ບັນທຶກຊ່ວງສຸດທ້າຍຂອງເກມ, Meta+Alt+V ອັດວິດີໂອ. ເປີດໃຊ້ໃນ Sloth Center → ເກມ.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "ມອດງ່າຍໆ: ເກມ → ມອດ ຕິດຕັ້ງຕົວຈັດການມອດ ແລະ ສະແດງຂັ້ນຕອນເພີ່ມມອດຈາກ Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center ສະແດງສິ່ງທີ່ຕ້ອງການທ່ານ: ແຖບຢູ່ເທິງທຸກໜ້າ, ແລະ ພາບລວມຢູ່ໜ້າເລີ່ມຕົ້ນ."
 }

@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "注意が必要: {names}",
   "Your files are saved every hour": "ファイルは 1 時間ごとに保存されます",
   "All apps can start": "すべてのアプリが起動できます",
-  "Can't start: {names}": "起動できません: {names}"
+  "Can't start: {names}": "起動できません: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "ゲームクリップ: Meta+Alt+G でゲームの直前の場面を保存、Meta+Alt+V で録画します。Sloth Center → ゲーム でオンにできます。",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "MOD を簡単に: ゲーム → Mod で MOD マネージャーをインストールし、Nexus Mods から MOD を追加する手順を表示します。",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center が対応の必要なことを表示: 各ページ上部のバーと、スタートページの概要。"
 }

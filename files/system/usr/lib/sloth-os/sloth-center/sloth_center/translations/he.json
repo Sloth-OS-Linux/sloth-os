@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "דורש תשומת לב: {names}",
   "Your files are saved every hour": "הקבצים שלך נשמרים כל שעה",
   "All apps can start": "כל האפליקציות יכולות לפעול",
-  "Can't start: {names}": "לא מצליח לפעול: {names}"
+  "Can't start: {names}": "לא מצליח לפעול: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "קטעי משחק: ‏Meta+Alt+G שומר את הרגעים האחרונים של משחק, ‏Meta+Alt+V מקליט אותו. מפעילים ב-Sloth Center ← משחקים.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "מודים בקלות: משחקים ← מודים מתקין מנהל מודים ומראה איך להוסיף מודים מ-Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "‏Sloth Center מראה מה צריך אותך: פס בראש כל עמוד וסקירה בעמוד הפתיחה."
 }

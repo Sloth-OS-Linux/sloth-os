@@ -21,6 +21,11 @@ WELCOME_DONE = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) 
 
 # Sloth OS version -> what it brought, for everyone (not developers): a few short sentences, the biggest first
 NOTES = {
+    "2.4": [
+        N_("Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games."),
+        N_("Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods."),
+        N_("Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page."),
+    ],
     "2.3": [
         N_("Apps can live on another drive: when the system disk gets full, Sloth Center moves them there in a click (Disks page)."),
         N_("Games on any drive: Steam, Heroic, Lutris and Bottles see every drive, and all games move to a new drive with one button."),

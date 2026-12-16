@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Kërkon vëmendje: {names}",
   "Your files are saved every hour": "Skedarët e tu ruhen çdo orë",
   "All apps can start": "Të gjitha aplikacionet mund të nisen",
-  "Can't start: {names}": "Nuk niset: {names}"
+  "Can't start: {names}": "Nuk niset: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Klipe lojërash: Meta+Alt+G ruan çastet e fundit të një loje, Meta+Alt+V e regjistron. Aktivizoje te Sloth Center → Lojëra.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Mod-e lehtësisht: Lojëra → Mod-e instalon një menaxhues mod-esh dhe tregon hapat për të shtuar mod-e nga Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center tregon çfarë ka nevojë për ty: një shirit në krye të çdo faqeje dhe një përmbledhje në faqen e nisjes."
 }

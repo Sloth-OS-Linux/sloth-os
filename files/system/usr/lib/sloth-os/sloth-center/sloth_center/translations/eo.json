@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Bezonas atenton: {names}",
   "Your files are saved every hour": "Viaj dosieroj estas konservataj ĉiuhore",
   "All apps can start": "Ĉiuj aplikaĵoj povas starti",
-  "Can't start: {names}": "Ne povas starti: {names}"
+  "Can't start: {names}": "Ne povas starti: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Ludaj klipoj: Meta+Alt+G konservas la lastajn momentojn de ludo, Meta+Alt+V registras ĝin. Ŝaltu ĝin en Sloth Center → Ludoj.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Facilaj modifoj: Ludoj → Modifoj instalas modifo-administrilon kaj montras la paŝojn por aldoni modifojn el Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center montras, kio bezonas vin: strio supre de ĉiu paĝo kaj superrigardo sur la komenca paĝo."
 }

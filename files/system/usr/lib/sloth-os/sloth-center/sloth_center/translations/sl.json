@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Potrebuje pozornost: {names}",
   "Your files are saved every hour": "Tvoje datoteke se shranjujejo vsako uro",
   "All apps can start": "Vse aplikacije se lahko zaženejo",
-  "Can't start: {names}": "Se ne zažene: {names}"
+  "Can't start: {names}": "Se ne zažene: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Posnetki iger: Meta+Alt+G shrani zadnje trenutke igre, Meta+Alt+V jo snema. Vklopi v Sloth Center → Igre.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Modi preprosto: Igre → Modi namesti upravitelja modov in pokaže korake za dodajanje modov z Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center pokaže, kaj potrebuje tvojo pozornost: vrstico na vrhu vsake strani in pregled na začetni strani."
 }

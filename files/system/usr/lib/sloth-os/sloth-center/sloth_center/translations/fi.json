@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Vaatii huomiota: {names}",
   "Your files are saved every hour": "Tiedostosi tallennetaan tunnin välein",
   "All apps can start": "Kaikki sovellukset voivat käynnistyä",
-  "Can't start: {names}": "Ei käynnisty: {names}"
+  "Can't start: {names}": "Ei käynnisty: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Pelileikkeet: Meta+Alt+G tallentaa pelin viimeiset hetket, Meta+Alt+V tallentaa videota. Ota käyttöön kohdassa Sloth Center → Pelit.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Modit helposti: Pelit → Modit asentaa modienhallinnan ja näyttää vaiheet Nexus Modsin modien lisäämiseen.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center näyttää, mikä tarvitsee sinua: palkki jokaisen sivun yläreunassa ja yleiskatsaus aloitussivulla."
 }

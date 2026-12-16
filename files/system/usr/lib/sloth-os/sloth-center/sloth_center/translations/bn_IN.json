@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "নজর দরকার: {names}",
   "Your files are saved every hour": "আপনার ফাইল প্রতি ঘণ্টায় সংরক্ষিত হয়",
   "All apps can start": "সব অ্যাপ চালু হতে পারে",
-  "Can't start: {names}": "চালু হতে পারে না: {names}"
+  "Can't start: {names}": "চালু হতে পারে না: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "গেম ক্লিপ: Meta+Alt+G গেমের শেষ মুহূর্তগুলো সংরক্ষণ করে, Meta+Alt+V রেকর্ড করে। Sloth Center → গেমস-এ এটি চালু করুন।",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "সহজে মড: গেমস → মডস একটি মড ম্যানেজার ইনস্টল করে এবং Nexus Mods থেকে মড যোগ করার ধাপ দেখায়।",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center দেখায় কী আপনার মনোযোগ চায়: প্রতিটি পাতার উপরে একটি বার, আর শুরুর পাতায় একটি সারসংক্ষেপ।"
 }

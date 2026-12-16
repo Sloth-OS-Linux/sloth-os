@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "需要注意：{names}",
   "Your files are saved every hour": "你的文件每小时保存一次",
   "All apps can start": "所有应用都能启动",
-  "Can't start: {names}": "无法启动：{names}"
+  "Can't start: {names}": "无法启动：{names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "游戏片段：Meta+Alt+G 保存游戏的最后片刻，Meta+Alt+V 录制游戏。在 Sloth Center → 游戏 中开启。",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "轻松用模组：游戏 → 模组 会安装模组管理器，并显示从 Nexus Mods 添加模组的步骤。",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center 会显示需要你处理的事：每个页面顶部的提示条，以及起始页上的概览。"
 }

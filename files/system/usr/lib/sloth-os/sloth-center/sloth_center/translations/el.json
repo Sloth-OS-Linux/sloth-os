@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Χρειάζεται προσοχή: {names}",
   "Your files are saved every hour": "Τα αρχεία σας αποθηκεύονται κάθε ώρα",
   "All apps can start": "Όλες οι εφαρμογές μπορούν να ξεκινήσουν",
-  "Can't start: {names}": "Δεν ξεκινά: {names}"
+  "Can't start: {names}": "Δεν ξεκινά: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Κλιπ παιχνιδιών: το Meta+Alt+G αποθηκεύει τις τελευταίες στιγμές ενός παιχνιδιού, το Meta+Alt+V το καταγράφει. Ενεργοποιήστε το στο Sloth Center → Παιχνίδια.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Εύκολα mods: Παιχνίδια → Mods εγκαθιστά έναν διαχειριστή mods και δείχνει τα βήματα για mods από το Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Το Sloth Center δείχνει τι χρειάζεται την προσοχή σας: μια μπάρα στην κορυφή κάθε σελίδας και μια επισκόπηση στην αρχική σελίδα."
 }

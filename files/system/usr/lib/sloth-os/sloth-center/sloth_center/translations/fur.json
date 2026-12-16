@@ -1553,5 +1553,8 @@
   "Needs attention: {names}": "Al covente atenzion: {names}",
   "Your files are saved every hour": "I tiei files a vegnin salvâts ogni ore",
   "All apps can start": "Dutis lis aplicazions a puedin partî",
-  "Can't start: {names}": "No pues partî: {names}"
+  "Can't start: {names}": "No pues partî: {names}",
+  "Game clips: Meta+Alt+G saves the last moments of a game, Meta+Alt+V records it. Turn it on in Sloth Center → Games.": "Clips dai zûcs: Meta+Alt+G al salve i ultins moments di un zûc, Meta+Alt+V lu regjistre. Ative in Sloth Center → Zûcs.",
+  "Mods made easy: Games → Mods installs a mod manager and shows the steps to add mods from Nexus Mods.": "Mods facii: Zûcs → Mods al instale un gjestôr di mods e al mostre i passaçs par zontâ mods di Nexus Mods.",
+  "Sloth Center shows what needs you: a bar on top of every page, and an overview on the start page.": "Sloth Center al mostre ce che al à bisugne di te: une sbare in alt su ogni pagjine e une panoramiche te pagjine di inizi."
 }
