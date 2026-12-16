@@ -125,6 +125,15 @@ Sloth Center → Disks → "Where apps are stored":
       sloth-os-apps hidden, after moving the apps back the whole drive opened and the old entry went away; on the
       user's machine (manual binds) the flatpak folder is left out
 
+### UX touches (the user, 2026-12-16: "mehet a 3-as es a 4-es"; test branch)
+- [x] A bar on top of Sloth Center for what needs the user (attention.py): the apps' drive missing, a worn or failing
+      drive, the system disk getting full, apps that can't start; the button leads to the fix, "Later" hides it until
+      the next start, not shown on the page it leads to. Tested in the VM (a full disk, a broken app, Clean up…,
+      Later, the bar's width with the sidebar)
+- [x] Helpful empty pages: Games ("Get Steam and other game stores"), Apps (nothing is preinstalled), Windows
+      programs (Install a program…, and the message below the cards, not over them). Tested in the VM
+- [ ] Later, if wanted: an Overview start page (idea 1) and a UX walk-through of every page in the VM (idea 5)
+
 ### Sloth OS 2.3 (the user, 2026-12-10: "mehet a main-re, majd a release")
 - [x] Released 2026-12-10: main 10226748 (CI green: both images, install test, GUI install test), the ISO from
       :latest (run 48616799232, its GUI install test green; sha256 d860e4dd…), SourceForge 2.3/, website (the button

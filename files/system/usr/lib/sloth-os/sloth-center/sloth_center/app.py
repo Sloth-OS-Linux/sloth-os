@@ -164,6 +164,9 @@ def main():
     profiles = ProfilesController(display)
     settings_backup = SettingsBackupController()
     restore_points = RestorePointsController()
+    from .attention import AttentionController
+    attention = AttentionController()
+    engine.rootContext().setContextProperty("attention", attention)
     engine.rootContext().setContextProperty("updates", updates)
     engine.rootContext().setContextProperty("winUpdates", win_updates)
     engine.rootContext().setContextProperty("restorePoints", restore_points)

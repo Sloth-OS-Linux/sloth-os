@@ -707,6 +707,48 @@ Kirigami.ApplicationWindow {
         }
     }
 
+    // What needs the user (attention.py): a bar on top of every page while the problem lasts; "Later" hides it until
+    // Sloth Center starts again. Checked at the start and whenever the window gets the focus back.
+    // (Kirigami moves the header along with the page, by the sidebar's width: the bar inside is moved back to the
+    // window's left edge and spans the whole window)
+    header: Item {
+        id: attentionHost
+        visible: attention.items.some(i => i.page.split(":")[0] !== attentionBar.openId)
+        implicitHeight: visible ? attentionBar.implicitHeight : 0
+    ColumnLayout {
+        id: attentionBar
+        // the page it leads to is open: that page says it itself (e.g. Apps' own card about the broken apps)
+        readonly property string openId: root.shownIndex >= 0 && root.shownIndex < root.modules.length
+                                         ? root.modules[root.shownIndex].id : ""
+        x: -attentionHost.x
+        width: root.width
+        spacing: 0
+        Repeater {
+            model: attention.items
+            Kirigami.InlineMessage {
+                required property var modelData
+                Layout.fillWidth: true
+                Layout.maximumWidth: attentionBar.width
+                visible: modelData.page.split(":")[0] !== attentionBar.openId
+                position: Kirigami.InlineMessage.Position.Header
+                type: modelData.type === "error" ? Kirigami.MessageType.Error : Kirigami.MessageType.Warning
+                text: modelData.text
+                actions: [
+                    Kirigami.Action {
+                        text: modelData.action
+                        onTriggered: root.openModuleWithAction(modelData.page)
+                    },
+                    Kirigami.Action {
+                        text: L.t("Later")
+                        onTriggered: attention.hide(modelData.id)
+                    }
+                ]
+            }
+        }
+    }
+    }
+    onActiveChanged: if (active) attention.refresh()
+
     // The page to open: sloth-center --page <ID> (e.g. from the NVIDIA notification: drivers), or a KDE page:
     // sloth-center --kcm <page> (from `systemsettings <page>`, /usr/libexec/sloth-os/systemsettings-wrapper)
     Component.onCompleted: {
@@ -726,5 +768,6 @@ Kirigami.ApplicationWindow {
         }
         if (!guide.seen)
             openGuide();
+        attention.refresh();
     }
 }

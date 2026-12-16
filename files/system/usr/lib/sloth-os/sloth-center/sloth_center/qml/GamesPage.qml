@@ -70,6 +70,13 @@ Kirigami.ScrollablePage {
             icon.name: "input-gamepad"
             text: L.t("No games installed yet")
             explanation: L.t("Your Steam games and Windows games appear here. Is a Windows game missing? Mark it as a game in Programs.")
+            // nothing is preinstalled, not even Steam: the first step is picking the game stores in Sloth Welcome
+            helpfulAction: Kirigami.Action {
+                enabled: !games.steamInstalled
+                text: L.t("Get Steam and other game stores")
+                icon.name: "list-add"
+                onTriggered: installedApps.getMore()
+            }
         }
 
         // --- The library: every game with its cover; a click starts it, the gear opens its settings -------------

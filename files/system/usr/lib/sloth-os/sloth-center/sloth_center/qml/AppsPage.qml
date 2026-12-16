@@ -98,6 +98,7 @@ Kirigami.ScrollablePage {
             visible: installedApps.loaded && installedApps.apps.length === 0
             icon.name: "applications-other"
             text: L.t("No apps installed yet.")
+            explanation: L.t("Nothing comes preinstalled: you pick your apps in Sloth Welcome, and only those are installed.")
             helpfulAction: Kirigami.Action {
                 text: L.t("Get more apps")
                 icon.name: "list-add"

@@ -144,12 +144,19 @@ Kirigami.ScrollablePage {
         headerPositioning: ListView.InlineHeader
 
         Kirigami.PlaceholderMessage {
-            anchors.centerIn: parent
+            // below the cards on top of the list, not over them
+            anchors.horizontalCenter: parent.horizontalCenter
+            y: (list.headerItem ? list.headerItem.height : 0) + Kirigami.Units.gridUnit * 2
             width: parent.width - Kirigami.Units.gridUnit * 4
             visible: list.count === 0
             icon.name: "application-x-ms-dos-executable"
             text: L.t("No Windows programs installed yet")
             explanation: L.t("Double-click an .exe or .msi file (for example a downloaded installer), or use the Install a program… button, and it will show up here.")
+            helpfulAction: Kirigami.Action {
+                text: L.t("Install a program…")
+                icon.name: "download"
+                onTriggered: installDialog.open()
+            }
         }
 
         delegate: Kirigami.AbstractCard {
