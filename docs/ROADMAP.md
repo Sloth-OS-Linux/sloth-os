@@ -134,6 +134,13 @@ Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV 
     `b4f284c6b08892955d3194a9403539ba100119cc0817c15bda21ea5a9d05b9c2`. Then frs.sourceforge.net closed every SFTP
     connection before login (for hours; the website itself worked), so nothing went out: the website, the README and
     the download still say 2.3 (no broken links). Installed systems already get 2.4 as an update.
+  - **2026-12-17 morning, the work PC (not the home PC):** frs.sourceforge.net still closes every connection before
+    the SSH banner, from a second network and with the WSL client too, so it is SourceForge's side (deleting old
+    releases there did not help). The web uploader takes at most 500 MB, so the ISO cannot go up in the browser.
+    The user uploads it tomorrow. Ready on the work PC: `out/release-2.4/` (ISO renamed, checksum checked, .sha256,
+    .torrent, README.txt), README.md and docs/releases/2.4.md written by release-finish.py (not committed), the
+    website changes with the pill (not committed, `../sloth-os-linux.github.io`), the wiki commit 81166fb in
+    `out/wiki-2.4` (not pushed). On another computer: redo step 1, the pill and the wiki.
   - **NEXT (start here):**
     1. Get the ISO: on the home PC it is in `out/release-2.4/` with the .sha256, .torrent, README.txt (and NEXT.md,
        disc24.md: the Discussions post draft). Elsewhere: download the artifact of run 49934485270, unzip, compare the
