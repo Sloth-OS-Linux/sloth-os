@@ -129,6 +129,28 @@ Sloth Center → Disks → "Where apps are stored":
 Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV streaming stays hidden (Sunshine).
 - [ ] Release: the test branch build green, then main (the version, What's new in 50 languages, docs/releases/2.4.md,
       README), main's build, the ISO from :latest, SourceForge 2.4/, website, wiki, GitHub release, Discussions post
+  - **STOPPED HERE (2026-12-17 ~02:30): SourceForge.** Done: main 9c6cb377 (build green), the ISO built from :latest
+    and GUI-tested (ISO workflow run 49934485270, artifact `sloth-os-iso`, kept until 2026-12-23), SHA-256
+    `b4f284c6b08892955d3194a9403539ba100119cc0817c15bda21ea5a9d05b9c2`. Then frs.sourceforge.net closed every SFTP
+    connection before login (for hours; the website itself worked), so nothing went out: the website, the README and
+    the download still say 2.3 (no broken links). Installed systems already get 2.4 as an update.
+  - **NEXT (start here):**
+    1. Get the ISO: on the home PC it is in `out/release-2.4/` with the .sha256, .torrent, README.txt (and NEXT.md,
+       disc24.md: the Discussions post draft). Elsewhere: download the artifact of run 49934485270, unzip, compare the
+       checksum, then `python3 tools/release-finish.py 2.4 <sloth-os.iso> --site <website clone>`.
+    2. Upload the ISO (as .part, then rename), .sha256, .torrent and README.txt to SourceForge `2.4/` by SFTP
+       (`slothos@frs.sourceforge.net`, key `~/.ssh/sloth-os-sourceforge-rsa`, home PC only) or in the browser
+       (sourceforge.net/projects/sloth-os → Files → new folder 2.4 → Add File).
+    3. When `https://sourceforge.net/projects/sloth-os/files/2.4/sloth-os-2.4-x86_64.iso/download` works: commit and
+       push README.md + docs/releases/2.4.md (written by release-finish.py) to main and test/chunked-oci.
+    4. Website: release-finish.py's changes plus the pill in index.html: "Sloth OS 2.4: game clips, mods, what needs
+       you at a glance"; push, then run the website's mirror.yml (codecrafters.dk follows by itself).
+    5. Wiki: Release-history (2.4 above 2.3), Home (current release 2.4), Games-and-TV-mode (Game clips, Mods),
+       Sloth-Center (opens on System status at a glance, the bar on top). On the home PC: `out/wiki-2.4`, commit
+       8c60589, just push it.
+    6. `gh release create v2.4 --target main --title "Sloth OS 2.4" --notes-file docs/releases/2.4.md --latest`,
+       then the Discussions post (Announcements), like the 2.3 one (#36).
+    7. The user sets the SourceForge default download to 2.4.
 
 ### UX touches (the user, 2026-12-16: "mehet a 3-as es a 4-es"; test branch)
 - [x] A bar on top of Sloth Center for what needs the user (attention.py): the apps' drive missing, a worn or failing
