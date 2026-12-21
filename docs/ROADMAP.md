@@ -125,6 +125,18 @@ Sloth Center → Disks → "Where apps are stored":
       sloth-os-apps hidden, after moving the apps back the whole drive opened and the old entry went away; on the
       user's machine (manual binds) the flatpak folder is left out
 
+### Kernel tweaks for games, no own kernel (the user, 2026-12-21: "varjunk vele ujevig"; after New Year, test branch)
+An own kernel stays out: the prebuilt NVIDIA kmods follow Universal Blue's kernel, Secure Boot would need our own key
+enrolled on a MOK screen, and every security fix would be ours to build. These work on the stock Fedora kernel:
+- [ ] `ntsync`: check that the Fedora kernel has it (`CONFIG_NTSYNC`, 6.14+), that `/dev/ntsync` exists for the
+      user and Proton uses it; if not, load it with a `modules-load.d` file. Proton gets faster Windows sync for free.
+- [ ] `kernel.split_lock_mitigate=0` in a `sysctl.d` file: some games stutter because the kernel slows down a
+      program that does split locks; off, the worst case is a short slowdown, no risk to data (SteamOS does the same).
+- [ ] sched_ext with `scx_lavd`: fewer hitches in games under load; if it fails the kernel goes back to its own
+      scheduler by itself. First check that the package (`scx-scheds`) is in the Fedora repositories, then a switch in
+      Sloth Center → Games, or on by itself in game mode.
+- `vm.max_map_count`: nothing to do, Fedora has used 1048576 since Fedora 39.
+
 ### Sloth OS 2.4 (the user, 2026-12-16: "majd ha kesz a build akkor mehet egy ilyen 2.4-nek")
 Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV streaming stays hidden (Sunshine).
 - [ ] Release: the test branch build green, then main (the version, What's new in 50 languages, docs/releases/2.4.md,
