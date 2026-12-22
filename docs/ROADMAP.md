@@ -139,37 +139,14 @@ enrolled on a MOK screen, and every security fix would be ours to build. These w
 
 ### Sloth OS 2.4 (the user, 2026-12-16: "majd ha kesz a build akkor mehet egy ilyen 2.4-nek")
 Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV streaming stays hidden (Sunshine).
-- [ ] Release: the test branch build green, then main (the version, What's new in 50 languages, docs/releases/2.4.md,
-      README), main's build, the ISO from :latest, SourceForge 2.4/, website, wiki, GitHub release, Discussions post
-  - **STOPPED HERE (2026-12-17 ~02:30): SourceForge.** Done: main 9c6cb377 (build green), the ISO built from :latest
-    and GUI-tested (ISO workflow run 49934485270, artifact `sloth-os-iso`, kept until 2026-12-23), SHA-256
-    `b4f284c6b08892955d3194a9403539ba100119cc0817c15bda21ea5a9d05b9c2`. Then frs.sourceforge.net closed every SFTP
-    connection before login (for hours; the website itself worked), so nothing went out: the website, the README and
-    the download still say 2.3 (no broken links). Installed systems already get 2.4 as an update.
-  - **2026-12-17 morning, the work PC (not the home PC):** frs.sourceforge.net still closes every connection before
-    the SSH banner, from a second network and with the WSL client too, so it is SourceForge's side (deleting old
-    releases there did not help). The web uploader takes at most 500 MB, so the ISO cannot go up in the browser.
-    The user uploads it tomorrow. Ready on the work PC: `out/release-2.4/` (ISO renamed, checksum checked, .sha256,
-    .torrent, README.txt), README.md and docs/releases/2.4.md written by release-finish.py (not committed), the
-    website changes with the pill (not committed, `../sloth-os-linux.github.io`), the wiki commit 81166fb in
-    `out/wiki-2.4` (not pushed). On another computer: redo step 1, the pill and the wiki.
-  - **NEXT (start here):**
-    1. Get the ISO: on the home PC it is in `out/release-2.4/` with the .sha256, .torrent, README.txt (and NEXT.md,
-       disc24.md: the Discussions post draft). Elsewhere: download the artifact of run 49934485270, unzip, compare the
-       checksum, then `python3 tools/release-finish.py 2.4 <sloth-os.iso> --site <website clone>`.
-    2. Upload the ISO (as .part, then rename), .sha256, .torrent and README.txt to SourceForge `2.4/` by SFTP
-       (`slothos@frs.sourceforge.net`, key `~/.ssh/sloth-os-sourceforge-rsa`, home PC only) or in the browser
-       (sourceforge.net/projects/sloth-os → Files → new folder 2.4 → Add File).
-    3. When `https://sourceforge.net/projects/sloth-os/files/2.4/sloth-os-2.4-x86_64.iso/download` works: commit and
-       push README.md + docs/releases/2.4.md (written by release-finish.py) to main and test/chunked-oci.
-    4. Website: release-finish.py's changes plus the pill in index.html: "Sloth OS 2.4: game clips, mods, what needs
-       you at a glance"; push, then run the website's mirror.yml (codecrafters.dk follows by itself).
-    5. Wiki: Release-history (2.4 above 2.3), Home (current release 2.4), Games-and-TV-mode (Game clips, Mods),
-       Sloth-Center (opens on System status at a glance, the bar on top). On the home PC: `out/wiki-2.4`, commit
-       8c60589, just push it.
-    6. `gh release create v2.4 --target main --title "Sloth OS 2.4" --notes-file docs/releases/2.4.md --latest`,
-       then the Discussions post (Announcements), like the 2.3 one (#36).
-    7. The user sets the SourceForge default download to 2.4.
+- [x] Release (done 2026-12-22): main 9c6cb377, the ISO from :latest (ISO run 49934485270, SHA-256
+      `b4f284c6b08892955d3194a9403539ba100119cc0817c15bda21ea5a9d05b9c2`), SourceForge 2.4/, README and release notes
+      (8c5ac596), website (download, the pill, new screenshots), wiki, GitHub release v2.4, Discussions #37.
+  - Why it took five days: SourceForge's File Release System was down for everyone from 2026-12-16 until 2026-12-22
+    (support tickets #28564 and #28566: "the FRS service is currently unavailable", then "restored"). The symptom: TCP
+    to frs.sourceforge.net:22 connects, then closes before the SSH banner, from every network. Afterwards the upload
+    key was gone from the account and had to be added again (as at 1.3). The web uploader takes at most 500 MB.
+- [ ] The user sets the SourceForge default download to 2.4.
 
 ### UX touches (the user, 2026-12-16: "mehet a 3-as es a 4-es"; test branch)
 - [x] A bar on top of Sloth Center for what needs the user (attention.py): the apps' drive missing, a worn or failing
