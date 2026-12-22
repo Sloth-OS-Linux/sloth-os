@@ -146,7 +146,7 @@ Game clips, mods, the bar and the overview in Sloth Center, quieter updates; TV 
     (support tickets #28564 and #28566: "the FRS service is currently unavailable", then "restored"). The symptom: TCP
     to frs.sourceforge.net:22 connects, then closes before the SSH banner, from every network. Afterwards the upload
     key was gone from the account and had to be added again (as at 1.3). The web uploader takes at most 500 MB.
-- [ ] The user sets the SourceForge default download to 2.4.
+- [x] The SourceForge default download is 2.4 (the user, 2026-12-22; files/latest/download gives the 2.4 ISO).
 
 ### UX touches (the user, 2026-12-16: "mehet a 3-as es a 4-es"; test branch)
 - [x] A bar on top of Sloth Center for what needs the user (attention.py): the apps' drive missing, a worn or failing
