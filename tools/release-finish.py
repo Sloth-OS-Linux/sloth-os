@@ -8,7 +8,8 @@
    README.txt (a short description, then the release notes from docs/releases/<version>.md).
 2. README.md: the "Current release" paragraph points to the new ISO (the "Coming soon" one goes).
 3. docs/releases/<version>.md: the download line gets the links and the checksum.
-4. With --site: the website's download page (button, checksum, release notes on top), the home page and the FAQ.
+4. With --site: the website's download page (button, checksum, release notes on top), the home page, the FAQ,
+   the press page and the press kit's fact sheet (in its ZIP too).
 
 Nothing is uploaded or committed: at the end it prints the SourceForge upload and what to commit. The website's
 download button should go live only when the ISO's /download link answers (mirrors need a few minutes).
@@ -22,6 +23,7 @@ import html
 import re
 import sys
 import time
+import zipfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -240,6 +242,18 @@ def main():
             p = docs / page
             # only the current release's mentions ("Sloth OS 1.0 was the first public release" stays)
             write(p, re.sub(rf"Sloth OS {re.escape(old)}(?![0-9.])", f"Sloth OS {v}", read(p)))
+        # the press page, the press kit's fact sheet and the copy of it inside the kit's ZIP
+        replace_once(docs / "press.html", r"<th>Current version</th><td>[0-9.]+, [^(<]+\(",
+                     f"<th>Current version</th><td>{v}, {date} (")
+        sheet = docs / "press/kit/sloth-os-fact-sheet.txt"
+        replace_once(sheet, r"^Current: +[0-9.]+, .*$", f"Current:       {v}, {date}", re.M)
+        kit = docs / "press/sloth-os-press-kit.zip"
+        tmp = kit.with_suffix(".tmp")
+        with zipfile.ZipFile(kit) as old_zip, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as new_zip:
+            for info in old_zip.infolist():
+                data = sheet.read_bytes() if info.filename.endswith("/" + sheet.name) else old_zip.read(info)
+                new_zip.writestr(info, data)
+        tmp.replace(kit)
 
     print(f"""
 Done: {name} ({size})
